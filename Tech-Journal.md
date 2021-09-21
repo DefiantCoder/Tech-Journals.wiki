@@ -9,26 +9,36 @@ ping = allows you to send a hello and see what is connected
 
 tracert = allows us to see the number of hops (ip and sometimes description) between the computer and the searched site and the time taken
   Enter tracert + url in question
+
 nslookup = allows us to discover the number of IP address owned by that name and its true name
   enter nslookup, press enter then enter the site in question
+
 deploy workstations and switches in Packet Tracer
 -To do this you select the workstation or Switch option and choose from the displayed options then drag and drop the selection
+
 How do you connect these devices with cables?
 -By selecting the cable of choice you click on one device, and choose the desired connection option, then repeat the process for the other device
+
 How do you access the command-line terminal on a Packet Tracer PC?
 -You select the pc then go to desktop ⇒ command prompt and there you go
+
 What is a MAC address and its components?
 -The MAC address is the unique identifier for the device and is divided into two parts, the first 6 characters denote the manufacturer whereas the last 6 
  identifies the specific device used
+
 How to get a MAC address
 -If it is the current terminal type ipconfig/all
+
 What is Wireshark & how to use it
 -Wireshark tracks the incoming and outgoing packet traffic for the device, and can be used to denote what websites, how often, the mac addresses and 
  other information
+
 Finding a protocol in Wireshark
 -There is a search bar at the top of the terminal that can be used to find specific protocols
-how to dump your arp cache in linux
+
+How to dump your arp cache in linux
 -ip -s -s neigh flush all
+
 How to Dump an arp cache
 -Arp -d
  This is useful to slim traffic and find your the specific arp you are looking for.
