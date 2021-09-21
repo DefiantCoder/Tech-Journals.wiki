@@ -22,6 +22,9 @@ How do you connect these devices with cables?
 How do you access the command-line terminal on a Packet Tracer PC?
 -You select the pc then go to desktop ⇒ command prompt and there you go
 
+Assigning IP address to a PC in **Packet Tracer**
+select the PC ==> config ==> FastEthernet ==> enter your IP address
+
 What is a MAC address and its components?
 -The MAC address is the unique identifier for the device and is divided into two parts, the first 6 characters denote the manufacturer whereas the last 6 
  identifies the specific device used
@@ -42,4 +45,17 @@ How to dump your arp cache in linux
 How to Dump an arp cache
 -Arp -d
  This is useful to slim traffic and find your the specific arp you are looking for.
+
+9-25-21
+How do you set the gateway address on a workstation in Packet Tracer?
+-select the PC ==> config ==> settings ==> gateway textbox
+
+How do you set the IP and subnet mask on different interfaces of a multilayer switch?
+-Select the switch ==> config ==> FastEthernet 0/x x == the desired interface
+
+How do you enter simulation mode in Packet Tracer?
+-On the bottom right corner select the simulation option 
+
+How do you set which types of packets you want to see in Simulation Mode?
+-The edit filters option allows you to customize what you will see in the simulation. 
 
