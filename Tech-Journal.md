@@ -59,3 +59,6 @@ How do you enter simulation mode in Packet Tracer?
 How do you set which types of packets you want to see in Simulation Mode?
 -The edit filters option allows you to customize what you will see in the simulation. 
 
+How do you find the MAC address table?
+-click on switch => CLI => type enable to enable admin mode (exit will exit it) => type 'show mac-address-table'
+
