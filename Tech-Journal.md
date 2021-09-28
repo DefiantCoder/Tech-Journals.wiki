@@ -62,3 +62,14 @@ How do you set which types of packets you want to see in Simulation Mode?
 How do you find the MAC address table?
 -click on switch => CLI => type enable to enable admin mode (exit will exit it) => type 'show mac-address-table'
 
+Document the use of "Simulation Mode"
+-Simulation mode can be used to discover issues, track traffic and visualize what is happening in your network
+
+Document how to save configurations on routers
+-From Router=> Config Tab => Save NVRAM
+
+Enter useful Packet Tracer Tips/Tricks you pick up
+- Fast foward is useful, the lightning bolt speeds up connecting devices, use blank switches to keep track of everything
+##ALWAYS MAKE SURE DEVICES & PORTS ARE ON##
+
+ 
