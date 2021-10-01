@@ -1,3 +1,53 @@
+7.Application ⇒ 6.Presentation ⇒ 5.Session ⇒ 4.Transport ⇒ 3. Network ⇒ 2. Datalink⇒ 1. Physical
+Application layer
+Network: The data being sent/received by the computer
+
+Presentation layer
+Network: Compression, encryption, other encoding
+
+Session Layer
+Network: Session setup and teardown
+
+Transport Layer
+Network: Port numbers tell receiver what application the data is for
+
+Network Layer
+Network: IP address of sender and receiver
+
+Datalink Layer
+Network: Defines how the packets get onto the media
+Switches work at this level
+
+Physical Layer
+Network: Physically send the bits over media
+
+Devices on LAN can only communicate “NIC-to-NIC”
+
+NICs will only pay attention to packets with it’s own MAC address as the Destination MAC
+ Topology is the network architecture
+
+The first 6 identify the manufacturer (organizational Unit Identifier) and the last 6 are unique identifiers of the device (Unique Device Number)
+
+IP address is a 32-bit number
+
+Hubs are “dumb” Layer 1 Devices that don't read packet addresses
+
+Address Resolution Protocol (ARP), Layer 2 protocol is used to resolve an ip address to a hardware address for final delivery of data packets to the destination.
+
+Operating systems use ARP Cache to store the MAC address of recently resolved IP addresses
+
+arp = command will show info on the cashe
+
+                The systems send an ARP request to the Default Gateway
+The Layer 2 Header (Source and Destination MAC) are always addressed for direct NIC-to-NIC communication
+       So even if the packet is intended for Google, the destination MAC will always be the next NIC
+     As a packet crosses networks - the Layer 3 Header (IP) stays the same but
+  The Layer 2 Header (MAC) is re-written as it crosses each router
+
+Subnet mask 255.255.255.0 - the octet goes up to 255
+	a 32 bits address used to distinguish between a network address and a host address in IP address, it is not shown in data packets traversing the 
+        internet
+
 #9/3/21 ipconfig, ping, tracert, nslookup
 To find the command prompt you can search it in the bottom search bar or windows key + x
 
