@@ -122,4 +122,9 @@ Enter useful Packet Tracer Tips/Tricks you pick up
 - Fast foward is useful, the lightning bolt speeds up connecting devices, use blank switches to keep track of everything
 ##ALWAYS MAKE SURE DEVICES & PORTS ARE ON##
 
+How did you connect to a router?
+- by using the auto connect cables and setting the correct ip addresses on it in conjunction with the correct default gateways it successfully connected
+
+
+
  
