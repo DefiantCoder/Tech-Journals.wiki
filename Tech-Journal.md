@@ -125,6 +125,20 @@ Enter useful Packet Tracer Tips/Tricks you pick up
 How did you connect to a router?
 - by using the auto connect cables and setting the correct ip addresses on it in conjunction with the correct default gateways it successfully connected
 
+***Subnetting Basics:***
+- The first IP in a subnet is the Network Address & the last is the Broadcast Address.
+- The first USABLE IP is one after the Net Address & the last USABLE IP is one before the Broadcast
+- the range starts at 0 then goes to 31 or 63 or 95 (this makes 32, 64, 96 IPs total)
+- the size of the subnets is determined by the number of subnets required
+- The CIDR can help us know the number of Total hosts & Usable hosts
 
+10/9/21 Lab 6-1
+- RIP defines how routers should share information when moving traffic among an interconnected group of LANs
+- Serial Connections need the same clock speed to work
 
+How to use Simple PDU?
+- This function can be executed by selecting the closed envelope icon and selecting the sender and receiver, this is a quicker way to ping and test your 
+  connections
+
+ your difficulties with it and those new items covered to include configuration specifics of classful subnetting, RIP, Serial Connections and any IOS commands you experimented with.
  
