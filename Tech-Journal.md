@@ -140,5 +140,8 @@ How to use Simple PDU?
 - This function can be executed by selecting the closed envelope icon and selecting the sender and receiver, this is a quicker way to ping and test your 
   connections
 
- your difficulties with it and those new items covered to include configuration specifics of classful subnetting, RIP, Serial Connections and any IOS commands you experimented with.
+When connecting two routers make sure both are on and on the same settings.
+make sure to double check the addresses in case of mistype.
+
+
  
