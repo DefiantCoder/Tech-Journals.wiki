@@ -143,5 +143,11 @@ How to use Simple PDU?
 When connecting two routers make sure both are on and on the same settings.
 make sure to double check the addresses in case of mistype.
 
-
+How to enter Config Mode?
+- Select the router / go to CLI / type 'enable', then 'config terminal'
  
+What is Show IP route?
+- command 'show ip route' can be done on a router that does not have the command 'enabled' on and will show what is connected and through what port those connections are made
+
+ip route- (EX. ip route 192.168.30.0 255.255.255.0 10.10.10.1)
+- This command can make connections for the router through the interface
