@@ -160,3 +160,6 @@ Ip route default gateway subnet mask (router’s) router IP
 
 Static routing tip
 When connecting routers together make sure the correct ip's are entered in and everything is properly filled in.
+
+Enabling rip
+- enable => configure terminal => router rip => version 2 => network xx.xx.xx.xx (default gateway) => network xx.xx.xx.xx (ip for the router)
