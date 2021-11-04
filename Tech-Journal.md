@@ -151,3 +151,12 @@ What is Show IP route?
 
 ip route- (EX. ip route 192.168.30.0 255.255.255.0 10.10.10.1)
 - This command can make connections for the router through the interface
+
+connecting routers (in CLI)
+Enable
+Configure terminal
+Interface serial2/0
+Ip route default gateway subnet mask (router’s) router IP
+
+Static routing tip
+When connecting routers together make sure the correct ip's are entered in and everything is properly filled in.
