@@ -1,1 +1,2 @@
 * Lab 1 - lusrmgr.msc is a simple way to get to the local users and group manager.
+tracert /h (number of hops wanted) (what site/ ip you are trying to reach) this can show the number of hops specified and their information between the device and location in question. whoami == account, hostname == machine name.
