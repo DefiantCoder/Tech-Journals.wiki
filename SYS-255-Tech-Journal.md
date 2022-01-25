@@ -1,2 +1,4 @@
 * Lab 1 - lusrmgr.msc is a simple way to get to the local users and group manager.
 tracert /h (number of hops wanted) (what site/ ip you are trying to reach) this can show the number of hops specified and their information between the device and location in question. whoami == account, hostname == machine name.
+
+* Lab 2 - When adding my users to ad01 I accidently added them to the adam.local domain. In testing you can right click on the users and select move to move the users to the proper User folder. In testing I found that dragging and dropping will move it but not mend the directory path potentially leading to issues. Through this mistake I had some fun experimenting with active directories. 
