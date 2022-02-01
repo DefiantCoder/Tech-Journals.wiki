@@ -2,3 +2,11 @@
 tracert /h (number of hops wanted) (what site/ ip you are trying to reach) this can show the number of hops specified and their information between the device and location in question. whoami == account, hostname == machine name.
 
 * Lab 2 - When adding my users to ad01 I accidently added them to the adam.local domain. In testing you can right click on the users and select move to move the users to the proper User folder. In testing I found that dragging and dropping will move it but not mend the directory path potentially leading to issues. Through this mistake I had some fun experimenting with active directories. 
+
+*Lab 3 nmap- displays what ports are open on various nodes of a network
+cd .. - goes back one level of the directory
+pwd - shows current directory
+kill - kills current process
+man - used in conjunction with a command to show all potential commands ie: ip man
+In this lab I ran into issues which stemmed from typos or typing the wrong name, always make sure to check the commands and imputed data for mistakes when issues arise.
+If you have an issue with intercommunication between devices on a DNS but they can communicate to the internet check the DNS settings for the machine, mistakes there can cause these issues to arise.
