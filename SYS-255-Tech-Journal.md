@@ -10,3 +10,7 @@ kill - kills current process
 man - used in conjunction with a command to show all potential commands ie: ip man
 In this lab I ran into issues which stemmed from typos or typing the wrong name, always make sure to check the commands and imputed data for mistakes when issues arise.
 If you have an issue with intercommunication between devices on a DNS but they can communicate to the internet check the DNS settings for the machine, mistakes there can cause these issues to arise.
+
+*Lab4 - **always double check syntax**, don't forget the d for daemons, this is a simple mistake that can be frustrating.
+you need to restart things when you make changes, changing dhcpd, firewall ... other or the changes will not be run.
+in wireshark you can search by port or by searching the protocol. (you can also search IP)
