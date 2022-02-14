@@ -14,3 +14,8 @@ If you have an issue with intercommunication between devices on a DNS but they c
 *Lab4 - **always double check syntax**, don't forget the d for daemons, this is a simple mistake that can be frustrating.
 you need to restart things when you make changes, changing dhcpd, firewall ... other or the changes will not be run.
 in wireshark you can search by port or by searching the protocol. (you can also search IP)
+
+*Lab 5 - To create a group: groupadd [options] groupname , 
+to add users to a group: usermod -aG groupname username ,
+to change ownership of files/ dir: chown ownername filename
+to change privilages: chmod xxx filename    r=4 w=2 x=1 ,
