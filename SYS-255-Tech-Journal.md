@@ -15,7 +15,10 @@ If you have an issue with intercommunication between devices on a DNS but they c
 you need to restart things when you make changes, changing dhcpd, firewall ... other or the changes will not be run.
 in wireshark you can search by port or by searching the protocol. (you can also search IP)
 
-*Lab 5 - To create a group: groupadd [options] groupname , 
+*Lab 4 pt2 - To create a group: groupadd [options] groupname , 
 to add users to a group: usermod -aG groupname username ,
 to change ownership of files/ dir: chown ownername filename
 to change privilages: chmod xxx filename    r=4 w=2 x=1 ,
+
+*Lab 5 Preparation for Assessment: 
+To Prepare for this assignment I will look over my previous notes both on the tech journal as well as other notes, I am also creating a note sheet specifically for this assignment I am creating a note sheet which contains the links to all the labs, a general list of what needs to be done as well as some tips that will assist me when tackling the lab.
