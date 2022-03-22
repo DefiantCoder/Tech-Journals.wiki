@@ -11,7 +11,7 @@ man - used in conjunction with a command to show all potential commands ie: ip m
 In this lab I ran into issues which stemmed from typos or typing the wrong name, always make sure to check the commands and imputed data for mistakes when issues arise.
 If you have an issue with intercommunication between devices on a DNS but they can communicate to the internet check the DNS settings for the machine, mistakes there can cause these issues to arise.
 
--F '[**insert something**]' this can be used to separate 
+
 
 *Lab4 - **always double check syntax**, don't forget the d for daemons, this is a simple mistake that can be frustrating.
 you need to restart things when you make changes, changing dhcpd, firewall ... other or the changes will not be run.
@@ -24,3 +24,6 @@ to change privilages: chmod xxx filename    r=4 w=2 x=1 ,
 
 *Lab 5 Preparation for Assessment: 
 To Prepare for this assignment I will look over my previous notes both on the tech journal as well as other notes, I am also creating a note sheet specifically for this assignment I am creating a note sheet which contains the links to all the labs, a general list of what needs to be done as well as some tips that will assist me when tackling the lab. I will also create a spot for all passwords and ips to go to
+
+-F '[**insert something**]' this can be used to separate 
+Ping sweeper: https://linuxsecurityblog.com/2019/08/21/write-a-ping-sweeper-in-4-lines-of-bash/
