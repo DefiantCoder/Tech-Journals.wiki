@@ -6,3 +6,4 @@ AD01: 10.0.5.5
 
 * lusrmgr.msc is a quick search when dealing with users and groups
 * dragging and dropping ethernet0's icon allows for quick and easy access to the network
+* *sconfig* brings you to the server configurations 
