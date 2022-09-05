@@ -6,6 +6,7 @@ Year 2
 [SEC-335](https://github.com/DefiantCoder/NET-150/wiki/SEC-335)
 
 [NET-330](https://github.com/DefiantCoder/NET-150/wiki/NET-330-Tech-Journal)
+
 [SYS-265](https://github.com/DefiantCoder/NET-150/wiki/SYS-265-Tech-Journal)
 
 Year 1
