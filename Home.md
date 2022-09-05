@@ -1,1 +1,4 @@
-Welcome to the NET-150 wiki!
+# Lamb's Tech Journal
+
+
+## Class Journals
