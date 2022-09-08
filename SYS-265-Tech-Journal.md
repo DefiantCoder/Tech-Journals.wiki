@@ -4,6 +4,8 @@ Wan gateway (DNS): 10.0.17.2
 WAN interface: 10.0.5.2
 AD01: 10.0.5.5
 
+nmon01: user: adam-adm pass: P@ssword1
+
 * lusrmgr.msc is a quick search when dealing with users and groups
 * dragging and dropping ethernet0's icon allows for quick and easy access to the network
 * *sconfig* brings you to the server configurations 
