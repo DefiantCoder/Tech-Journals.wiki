@@ -33,3 +33,5 @@
 * [Disable Root Login](https://github.com/DefiantCoder/Tech-Journals/wiki/Disable-Root-Login)
 
 * [Install SNMPD](https://github.com/DefiantCoder/Tech-Journals/wiki/Install-SNMPD)
+
+* [Open Firewall ports CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Open-Firewall-ports-CentOS)
