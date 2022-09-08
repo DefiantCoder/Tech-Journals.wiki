@@ -1,0 +1,1 @@
+`sudo yum install net-snmp-utils net-snmp`
