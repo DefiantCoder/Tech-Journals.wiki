@@ -25,3 +25,4 @@
 
 * Packet Tracer
    * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335)
+*[Disable Root Login](https://github.com/DefiantCoder/Tech-Journals/wiki/Disable-Root-Login)
