@@ -1,10 +1,17 @@
 Adam's WAN IP : 10.0.17.104
+
 WKS01: Temp IP 10.0.5.100
+
 Wan gateway (DNS): 10.0.17.2
+
 WAN interface: 10.0.5.2
+
 AD01: 10.0.5.5
+
 pfSense: admin P@ssword1
-nmon01: user: adam-adm pass: P@ssword1
+
+nmon01: 10.0.5.11 user: adam-adm pass: P@ssword1
+
 web01: adam-adm pass: P@ssword1
 
 * lusrmgr.msc is a quick search when dealing with users and groups
