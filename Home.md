@@ -31,3 +31,5 @@
 * [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
 
 * [Disable Root Login](https://github.com/DefiantCoder/Tech-Journals/wiki/Disable-Root-Login)
+
+* [Install SNMPD](https://github.com/DefiantCoder/Tech-Journals/wiki/Install-SNMPD)
