@@ -28,4 +28,6 @@
 ### Windows
 * [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
 ### CentOS
+* [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
+
 * [Disable Root Login](https://github.com/DefiantCoder/Tech-Journals/wiki/Disable-Root-Login)
