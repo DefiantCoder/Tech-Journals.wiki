@@ -25,6 +25,7 @@
 
 * Packet Tracer
    * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335)
-
+### Windows
+* [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
 ### CentOS
 * [Disable Root Login](https://github.com/DefiantCoder/Tech-Journals/wiki/Disable-Root-Login)
