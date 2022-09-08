@@ -8,3 +8,30 @@ AD01: 10.0.5.5
 * dragging and dropping ethernet0's icon allows for quick and easy access to the network
 * *sconfig* brings you to the server configurations 
 *Lookout for changes in pathing where you will need cd to change your directory to continue
+
+### SNMP
+* Simple Network Management Protocol
+   *Usually the least common denominator for Network Management.
+   * Version 1 & 2 are not secure
+   * A community string is basically a password, sent in clear text & defaulted to "public", is used to access Read-Only resources
+   *
+### Database Driven
+* Three Components
+   * Managed Device
+   * SNMP Service/Agent (Runs on the Device)
+   * Network Management System
+
+*Management Information Base (MIB)
+   * Contains a Hierarchical List of Object Identifiers (OIDs)
+   * SNMP Compliant systems map OIDS to system parameters such that someone can Query the System Location OID on multiple devices and the device will know which data to return.
+
+### Ports and Protocols
+* ex
+   * pfSense supports SNMP
+   * When enabled, it will listen for requests to port 161/UDP
+   * An external system (typically management system) will use an SNMP client to query fw01 for SNMP based information
+   * 
+### Traps
+   * An alternative is to set a condition on the SNMP enabled device, where when a certain threshold is reached (ex: CPU temp)
+   * The device will send an SNMP TRap to a management system listening on UDP/162 for a more proactive response
+   * SNMP Trap/Inform
