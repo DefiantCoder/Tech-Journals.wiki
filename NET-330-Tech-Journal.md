@@ -1,9 +1,12 @@
-*When setting multiple VLANs these commands greatly speed up the process, In config mode, entered with *config*
+### Lab 2-1 Subnet Design
+*When setting multiple VLANs these commands greatly speed up the process, In config mode, entered with `config`
 
-interface range FastEthernet0 (ports x - y) ex. interface range FastEthernet0/4-12
+`enable`
 
-switchport access vlan (The vlan #)  ex. switchport access vlan 140
+`interface range FastEthernet0` (ports x - y) ex. interface range FastEthernet0/4-12
 
-*(config)ip routing (turns on routing on multilayer switches)
-(config)interface vlan (x the vlan) (brings you into vlan interface config mode)
-(config-if)ip address xxx.xxx.xxx.xx 255.255.255.0 (what the VLANs subnet is) 
+`switchport access vlan` (The vlan #)  ex. switchport access vlan 140
+
+*(config)`ip routing` (turns on routing on multilayer switches)
+(config)`interface vlan` (x the vlan) (brings you into vlan interface config mode)
+(config-if)`ip address xxx.xxx.xxx.xx 255.255.255.0` (what the VLANs subnet is) 
