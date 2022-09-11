@@ -8,5 +8,7 @@
 `switchport access vlan` (The vlan #)  ex. switchport access vlan 140
 
 *(config)`ip routing` (turns on routing on multilayer switches)
+
 (config)`interface vlan` (x the vlan) (brings you into vlan interface config mode)
+
 (config-if)`ip address xxx.xxx.xxx.xx 255.255.255.0` (what the VLANs subnet is) 
