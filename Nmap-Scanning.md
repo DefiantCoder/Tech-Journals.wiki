@@ -1,0 +1,1 @@
+command = `sudo nmap xx.xx.xx.xx -p (port number)`
