@@ -1,0 +1,1 @@
+when in bash `| grep "" |` make sure to put quotes around your grep field to make sure you don't invoke a command such as `for`
