@@ -10,9 +10,13 @@ AD01: 10.0.5.5
 
 pfSense: admin P@ssword1
 
+mgmt01: usrs adam.lamb, adam.lamb-adm, adam-adm, adam-adm@adam.local
+
 nmon01: 10.0.5.11 user: adam-adm pass: P@ssword1
 
 web01: adam-adm pass: P@ssword1
+
+Domain: adam.local
 
 * lusrmgr.msc is a quick search when dealing with users and groups
 * dragging and dropping ethernet0's icon allows for quick and easy access to the network
