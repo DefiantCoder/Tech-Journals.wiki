@@ -27,6 +27,8 @@
    * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335)
 ### Windows
 * [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
+
+* [Adding Windows Machine to Domain](https://github.com/DefiantCoder/Tech-Journals/wiki/Adding-Windows-Machine-to-Domain)
 ### CentOS
 * [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
 
