@@ -12,3 +12,6 @@
 (config)`interface vlan` (x the vlan) (brings you into vlan interface config mode)
 
 (config-if)`ip address xxx.xxx.xxx.xx 255.255.255.0` (what the VLANs subnet is) 
+
+### Lab 4-2
+* [DHCP-server-creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation/_edit)
