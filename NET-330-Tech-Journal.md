@@ -5,7 +5,7 @@
 
 `interface range FastEthernet 0/x-y` (ports x - y) ex. interface range FastEthernet0/4-12
 
-`switchport access vlan` (The vlan #)  ex. switchport access vlan 140
+`switchport access vlan x` (The vlan #)  ex. switchport access vlan 140
 
 *(config)`ip routing` (turns on routing on multilayer switches)
 
