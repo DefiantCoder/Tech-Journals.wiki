@@ -24,7 +24,7 @@
 * Networking
 
 * Packet Tracer
-   * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335)
+   * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/NET-330-Tech-Journal)
 ### Windows
 * [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
 
