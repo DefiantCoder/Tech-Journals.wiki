@@ -42,5 +42,5 @@
 ### Kali
 * [nmap scanning](https://github.com/DefiantCoder/Tech-Journals/wiki/Nmap-Scanning)
 
-### Unbuntu
-*
+### Ubuntu
+* [Ubuntu adding root-user](https://github.com/DefiantCoder/Tech-Journals/wiki/Unbuntu-add-root-user)
