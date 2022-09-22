@@ -44,3 +44,4 @@
 
 ### Ubuntu
 * [Ubuntu adding root-user](https://github.com/DefiantCoder/Tech-Journals/wiki/Unbuntu-add-root-user)
+* [Static-ip-with-netplan](https://github.com/DefiantCoder/Tech-Journals/wiki/Static-ip-with-netplan)
