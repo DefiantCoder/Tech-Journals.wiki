@@ -1,5 +1,7 @@
 `cd /etc/netplan`
+
 `ls`
+
 `sudo vi 00-installer-config.yaml` (or the file you find)
 
 `sudo netplan apply`
