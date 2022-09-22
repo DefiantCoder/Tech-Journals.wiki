@@ -8,6 +8,8 @@ WAN interface: 10.0.5.2
 
 AD01: 10.0.5.5
 
+docker01: 10.0.5.12 adam-adm
+
 pfSense: admin P@ssword1
 
 mgmt01: usrs adam.lamb, adam.lamb-adm, adam-adm, adam-adm@adam.local
