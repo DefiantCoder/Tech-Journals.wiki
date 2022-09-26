@@ -26,7 +26,9 @@
 * Packet Tracer
    * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/NET-330-Tech-Journal)
 
-   *[DHCP server creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation)
+   * [DHCP server creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation)
+
+   * [IP Helper Address](https://github.com/DefiantCoder/Tech-Journals/wiki/IP-helper-address)
 ### Windows
 * [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
 
