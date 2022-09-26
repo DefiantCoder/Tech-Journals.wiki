@@ -14,7 +14,9 @@
 (config-if)`ip address xxx.xxx.xxx.xx 255.255.255.0` (what the VLANs subnet is) 
 
 ### Lab 3-3
-*[Server Pool](https://github.com/DefiantCoder/Tech-Journals/wiki/Server-Pool)
+* [Server Pool](https://github.com/DefiantCoder/Tech-Journals/wiki/Server-Pool)
+
+* [IP Helper Address](https://github.com/DefiantCoder/Tech-Journals/wiki/IP-helper-address)
 
 ### Lab 4-2
 * [DHCP-server-creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation/_edit)
