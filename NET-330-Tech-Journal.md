@@ -17,6 +17,7 @@
 * [Server Pool](https://github.com/DefiantCoder/Tech-Journals/wiki/Server-Pool)
 
 * [IP Helper Address](https://github.com/DefiantCoder/Tech-Journals/wiki/IP-helper-address)
-
+### Lab 4-1
+* [Cisco Multi-Layer Switch Config](https://github.com/DefiantCoder/Tech-Journals/wiki/Cisco-Multi-Layer-Switch-Config)
 ### Lab 4-2
 * [DHCP-server-creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation/_edit)
