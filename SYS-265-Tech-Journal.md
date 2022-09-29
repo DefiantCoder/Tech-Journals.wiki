@@ -1,6 +1,6 @@
 Adam's WAN IP : 10.0.17.104
 
-WKS01: Temp IP 10.0.5.100 (Administrator P@ssword1 should get over anything)
+WKS01: Temp IP 10.0.5.100 (Administrator P@ssword1 should get over anything) adam.local\adam.lamb
 
 Wan gateway (DNS): 10.0.17.2
 
