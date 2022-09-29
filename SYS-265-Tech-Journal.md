@@ -4,7 +4,7 @@ WKS01: Temp IP 10.0.5.100
 
 Wan gateway (DNS): 10.0.17.2
 
-WAN interface: 10.0.5.2
+WAN interface **DNS and default gateway** : 10.0.5.2
 
 AD01: 10.0.5.5
 
