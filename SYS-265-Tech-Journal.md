@@ -6,7 +6,7 @@ Wan gateway (DNS): 10.0.17.2
 
 WAN interface **DNS and default gateway** : 10.0.5.2
 
-AD01: 10.0.5.5
+AD01: 10.0.5.5 (To manage with mgmt01 ADAM\adam-adm P@ssword1)
 
 docker01: 10.0.5.12 adam-adm
 
