@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/90061680/193680077-81b2d7f4-e9a3-4a6f-9921-ecbdc511de99.png)
+
 ### 1. Your Router interfaces must be configured
 
 EX: make sure your have your Fast Ethernet ports configured and your serial set
