@@ -1,7 +1,7 @@
 
 
 ### On one Router
-Router>enable
+Router>`enable`
 
 Router#`configure terminal`
 
