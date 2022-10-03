@@ -21,3 +21,6 @@
 * [Cisco Multi-Layer Switch Config](https://github.com/DefiantCoder/Tech-Journals/wiki/Cisco-Multi-Layer-Switch-Config)
 ### Lab 4-2
 * [DHCP-server-creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation/_edit)
+
+### Lab 6-1
+* [NAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
