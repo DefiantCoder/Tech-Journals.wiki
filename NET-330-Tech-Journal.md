@@ -26,3 +26,5 @@
 * [NAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
 
 * [Define Inside Outside](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
+### Lab 6-2 
+* [PAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/PAT-Configuration)
