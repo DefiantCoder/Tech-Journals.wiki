@@ -24,3 +24,5 @@
 
 ### Lab 6-1
 * [NAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
+
+* [Define Inside Outside](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
