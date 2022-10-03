@@ -1,6 +1,10 @@
 
+The web server is using the Privat IP of 10.0.0.2
 
-### On one Router
+## Configuration of Router Interfaces:
+
+### Configure interfaces on Router 1 (R1):
+
 Router>`enable`
 
 Router#`configure terminal`
@@ -24,8 +28,7 @@ R1(config-if)#`no shutdown`
 R1(config-if)#`exit`
 
 
-### On the Other Router
-Router>`enable`
+###  Configure Interfaces on Router 0 (R0)Router>`enable`
 
 Router#`configure terminal`
 
@@ -51,9 +54,13 @@ R0(config-if)#`no shutdown`
 
 R0(config-if)#`exit`
 
+## Configure Routing
 
+### Router 1
 
 R1(config)#`ip route 30.0.0.0 255.0.0.0 20.0.0.1`
+
+### Router 0
 
 R0(config)#`ip route 50.0.0.0 255.0.0.0 20.0.0.2`
 
@@ -62,7 +69,7 @@ R0(config)#`ip route 50.0.0.0 255.0.0.0 20.0.0.2`
 
 ### Define "Inside" and "Outside" on your NAT interfaces:
 
-This will create a route from 10.0.0.2 to the 30.0.0.0 network (10.0.0.2 is the server and 30.0.0.0 is the network the computers are attached to)
+This will create a route from 10.0.0.2 (the web server private IP) to the 30.0.0.0 network (10.0.0.2 is the server and 30.0.0.0 is the network the computers are attached to)
 
 R1(config)#`interface fastEthernet 0/0`
 
@@ -78,4 +85,4 @@ R1(config-if)#`exit`
 
 ### Create the Static Rule:
 
-R1(config)#`ip nat inside source static 10.0.0.2 50.0.0.1`
+R1(config)#`ip nat inside source static 10.0.0.2 50.0.0.1` (50.0.0.1 is the static "mapping address of the  **Public **IP address for the server)
