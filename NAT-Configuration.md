@@ -62,7 +62,7 @@ R0(config)#`ip route 50.0.0.0 255.0.0.0 20.0.0.2`
 
 ### Define "Inside" and "Outside" on your NAT interfaces:
 
-This will create a route from 10.0.0.2 to the 30.0.0.0 network
+This will create a route from 10.0.0.2 to the 30.0.0.0 network (10.0.0.2 is the server and 30.0.0.0 is the network the computers are attached to)
 
 R1(config)#`interface fastEthernet 0/0`
 
