@@ -32,7 +32,11 @@
 
    * [NAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
 
+   * [PAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/PAT-Configuration)
+
    * [Define Inside Outside](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
+
+
 
 ### Windows
 * [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
