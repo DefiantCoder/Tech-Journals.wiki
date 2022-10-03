@@ -57,9 +57,12 @@ R1(config)#`ip route 30.0.0.0 255.0.0.0 20.0.0.1`
 
 R0(config)#`ip route 50.0.0.0 255.0.0.0 20.0.0.2`
 
+
 # Configuring Static NAT ### ( ex on router 1)
 
 ### Define "Inside" and "Outside" on your NAT interfaces:
+
+This will create a route from 10.0.0.2 to the 30.0.0.0 network
 
 R1(config)#`interface fastEthernet 0/0`
 
