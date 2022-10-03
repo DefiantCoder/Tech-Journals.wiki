@@ -28,7 +28,9 @@ R1(config-if)#`no shutdown`
 R1(config-if)#`exit`
 
 
-###  Configure Interfaces on Router 0 (R0)Router>`enable`
+###  Configure Interfaces on Router 0 
+
+(R0)Router>`enable`
 
 Router#`configure terminal`
 
