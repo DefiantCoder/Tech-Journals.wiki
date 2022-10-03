@@ -1,5 +1,8 @@
 
-The web server is using the Privat IP of 10.0.0.2
+The web server is using the Private IP of 10.0.0.2
+
+![image](https://user-images.githubusercontent.com/90061680/193679997-6dac37e5-552e-4a0a-95b8-d0dd4260e65e.png)
+
 
 ## Configuration of Router Interfaces:
 
