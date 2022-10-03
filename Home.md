@@ -23,12 +23,15 @@
 
 * Networking
 
-* Packet Tracer
+###  Packet Tracer
    * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/NET-330-Tech-Journal)
 
    * [DHCP server creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation)
 
    * [IP Helper Address](https://github.com/DefiantCoder/Tech-Journals/wiki/IP-helper-address)
+
+   * [NAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
+
 ### Windows
 * [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
 
