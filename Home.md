@@ -45,6 +45,7 @@
 
 * [DHCP-with-Windows-Server-Manager](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-with-Windows-Server-Manager)
 ### CentOS
+
 * [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
 
 * [Disable Root Login](https://github.com/DefiantCoder/Tech-Journals/wiki/Disable-Root-Login)
@@ -52,6 +53,9 @@
 * [Install SNMPD](https://github.com/DefiantCoder/Tech-Journals/wiki/Install-SNMPD)
 
 * [Open Firewall ports CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Open-Firewall-ports-CentOS)
+
+* [Debian-Single-user-mode-Hack](https://github.com/DefiantCoder/Tech-Journals/wiki/Debian-Single-user-mode-Hack)
+
 ### Kali
 * [nmap scanning](https://github.com/DefiantCoder/Tech-Journals/wiki/Nmap-Scanning)
 
