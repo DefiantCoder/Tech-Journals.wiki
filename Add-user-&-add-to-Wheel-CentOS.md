@@ -1,7 +1,7 @@
 `sudo adduser (username)`
 
-`sudo passwd (username`  
+`sudo passwd (username)`  
 
-(your new password)
+(`your new password`)
 
-usermod -a -G wheel (username)
+`usermod -a -G wheel (username)`
