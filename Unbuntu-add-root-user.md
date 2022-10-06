@@ -4,7 +4,7 @@ to add a user:
 
 to test that you are sudoed
 
-`su - username`
+`su username`
 
 `sudo whoami`
 
