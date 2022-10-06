@@ -54,18 +54,17 @@ Domain: adam.local
 ### Docker Lab
 
 * to configure netplan
+
 $ sudo netplan generate
+
 sudo vim /etc/netplan/00-installer-config.yaml
 
-network:
-  ethernets:
-    ens160:
-      dhcp4: n
-      addresses: [10.0.5.12/24]
-      gateway4: 10.0.5.2
+![image](https://user-images.githubusercontent.com/90061680/194206244-2c4a198b-b326-41b0-acc1-da5fe835acd7.png)
+
 sudo netplan apply
 
 * To add a sudo user in unbuntu
 
 usermod -aG sudo username
+
 sudo whoami
