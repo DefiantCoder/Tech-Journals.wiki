@@ -51,3 +51,21 @@ Domain: adam.local
    * An alternative is to set a condition on the SNMP enabled device, where when a certain threshold is reached (ex: CPU temp)
    * The device will send an SNMP TRap to a management system listening on UDP/162 for a more proactive response
    * SNMP Trap/Inform
+### Docker Lab
+
+* to configure netplan
+$ sudo netplan generate
+sudo vim /etc/netplan/00-installer-config.yaml
+
+network:
+  ethernets:
+    ens160:
+      dhcp4: n
+      addresses: [10.0.5.12/24]
+      gateway4: 10.0.5.2
+sudo netplan apply
+
+* To add a sudo user in unbuntu
+
+usermod -aG sudo username
+sudo whoami
