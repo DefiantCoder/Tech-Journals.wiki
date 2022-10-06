@@ -1,24 +1,26 @@
 Adam's WAN IP : 10.0.17.104
 
-WKS01: Temp IP 10.0.5.100 (Administrator P@ssword1 should get over anything) adam.local\adam.lamb
+  WKS01: Temp IP 10.0.5.100 (Administrator P@ssword1 should get over anything) adam.local\adam.lamb
 
 Wan gateway (DNS): 10.0.17.2
 
 WAN interface **DNS and default gateway** : 10.0.5.2
 
-AD01: 10.0.5.5 (To manage with mgmt01 ADAM\adam-adm P@ssword1)
+  AD01: 10.0.5.5 (To manage with mgmt01 ADAM\adam-adm P@ssword1)
 
 docker01: 10.0.5.12 adam-adm
 
 pfSense: admin P@ssword1
 
-mgmt01: usrs adam.lamb, adam.lamb-adm, adam-adm, adam-adm@adam.local
+  mgmt01: usrs adam.lamb, adam.lamb-adm, adam-adm, adam-adm@adam.local
 
 nmon01: 10.0.5.11 user: adam-adm pass: P@ssword1
 
-web01: adam-adm pass: P@ssword1
+  web01: adam-adm pass: P@ssword1
 
-Domain: adam.local
+ansible01: 10.0.5.91   ansible02: 10.0.5.92 controller: 10.0.5.90 
+
+Domain: adam.local 
 
 * lusrmgr.msc is a quick search when dealing with users and groups
 * dragging and dropping ethernet0's icon allows for quick and easy access to the network
