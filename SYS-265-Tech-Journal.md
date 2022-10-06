@@ -59,7 +59,7 @@ $ sudo netplan generate
 
 sudo vim /etc/netplan/00-installer-config.yaml
 
-![image](https://user-images.githubusercontent.com/90061680/194206244-2c4a198b-b326-41b0-acc1-da5fe835acd7.png)
+![image](https://user-images.githubusercontent.com/90061680/194206325-20733917-048e-49a3-b450-bf3a34adb04b.png)
 
 sudo netplan apply
 
