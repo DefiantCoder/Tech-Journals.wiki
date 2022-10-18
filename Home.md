@@ -61,6 +61,8 @@
 
 * [PHP Web Server one liner](https://github.com/DefiantCoder/Tech-Journals/wiki/PHP-Web-Server-one-liner)
 
+* [Making an executable file](https://github.com/DefiantCoder/Tech-Journals/wiki/Making-an-executable-file)
+
 ### Ubuntu
 * [Ubuntu adding root-user](https://github.com/DefiantCoder/Tech-Journals/wiki/Unbuntu-add-root-user)
 
