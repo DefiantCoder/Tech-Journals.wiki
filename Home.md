@@ -59,6 +59,8 @@
 ### Kali
 * [nmap scanning](https://github.com/DefiantCoder/Tech-Journals/wiki/Nmap-Scanning)
 
+* [PHP Web Server one liner](https://github.com/DefiantCoder/Tech-Journals/wiki/PHP-Web-Server-one-liner)
+
 ### Ubuntu
 * [Ubuntu adding root-user](https://github.com/DefiantCoder/Tech-Journals/wiki/Unbuntu-add-root-user)
 
