@@ -2,11 +2,11 @@ Adam's WAN IP : 10.0.17.104
 
   WKS01: Temp IP 10.0.5.100 (Administrator P@ssword1 should get over anything) adam.local\adam.lamb
 
-Wan gateway (DNS): 10.0.17.2
+Wan gateway (): 10.0.17.2
 
-WAN interface **DNS and default gateway** : 10.0.5.2
+default gateway  : 10.0.5.2
 
-  AD01: 10.0.5.5 (To manage with mgmt01 ADAM\adam-adm P@ssword1)
+  AD01: 10.0.5.5 (DNS)  (To manage with mgmt01 ADAM\adam-adm P@ssword1)
 
 docker01: 10.0.5.12 adam-adm
 
