@@ -20,6 +20,8 @@ nmon01: 10.0.5.11 user: adam-adm pass: P@ssword1
 
 ansible01: 10.0.5.91   ansible02: 10.0.5.92 controller: 10.0.5.90 
 
+dfs01: 10.0.5.21     dfs02: 10.0.5.22
+
 Domain: adam.local 
 
 * lusrmgr.msc is a quick search when dealing with users and groups
