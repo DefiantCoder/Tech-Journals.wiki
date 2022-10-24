@@ -36,6 +36,8 @@
 
    * [Define Inside Outside](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
 
+   * [OSPF Setup](https://github.com/DefiantCoder/Tech-Journals/wiki/OSPF-Setup)
+
 
 
 ### Windows
