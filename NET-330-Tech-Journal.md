@@ -28,3 +28,6 @@
 * [Define Inside Outside](https://github.com/DefiantCoder/Tech-Journals/wiki/NAT-Configuration)
 ### Lab 6-2 
 * [PAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/PAT-Configuration)
+
+## Lab 8-1 
+* [OSPF Setup](https://github.com/DefiantCoder/Tech-Journals/wiki/OSPF-Setup)
