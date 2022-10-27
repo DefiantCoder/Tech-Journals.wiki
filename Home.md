@@ -20,7 +20,7 @@
 
 ## General Topics
 
-* 
+* [Traversing Lines Quickly command line](https://github.com/DefiantCoder/Tech-Journals/wiki/Traversing-Lines-Quickly-command-line)
 
 ### VM's
 
