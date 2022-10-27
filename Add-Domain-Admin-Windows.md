@@ -1,0 +1,1 @@
+In server manager right click the Domain server (AD01 in this case) select `AD Users and Computers` double click your domain then users (`adam.local ==> Users` ) right click and select `Add to a group` enter `Domain Admin` and select `Check Names` it should be successful and click `ok`.
