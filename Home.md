@@ -46,6 +46,9 @@
 * [Adding Windows Machine to Domain](https://github.com/DefiantCoder/Tech-Journals/wiki/Adding-Windows-Machine-to-Domain)
 
 * [DHCP-with-Windows-Server-Manager](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-with-Windows-Server-Manager)
+
+* [Add Domain Admin in Windows](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-Domain-Admin-Windows)
+
 ### CentOS
 
 * [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
