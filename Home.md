@@ -19,6 +19,11 @@
 
 
 ## General Topics
+
+### VM's
+
+*[Copy and Paste on VMs](https://www.ubackup.com/enterprise-backup/how-to-copy-and-paste-on-virtual-machine.html)
+
 * Active Directory
 
 * Networking
