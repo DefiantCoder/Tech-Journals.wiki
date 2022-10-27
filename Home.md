@@ -49,6 +49,8 @@
 
 * [Add Domain Admin in Windows](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-Domain-Admin-Windows)
 
+* [Manual Hostname File](https://github.com/DefiantCoder/Tech-Journals/wiki/Manual-host-name-file)
+
 ### CentOS
 
 * [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
