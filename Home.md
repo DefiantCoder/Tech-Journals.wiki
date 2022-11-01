@@ -22,7 +22,7 @@
 
 * [Traversing Lines Quickly command line](https://github.com/DefiantCoder/Tech-Journals/wiki/Traversing-Lines-Quickly-command-line)
 
-* [DNS Manual Hostname File](https://github.com/DefiantCoder/Tech-Journals/wiki/Manual-host-name-file)
+* [DNS Manual Hostname File](https://github.com/DefiantCoder/Tech-Journals/wiki/DNS-Manual-host-name-file)
 
 ### VM's
 
