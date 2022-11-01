@@ -22,6 +22,8 @@
 
 * [Traversing Lines Quickly command line](https://github.com/DefiantCoder/Tech-Journals/wiki/Traversing-Lines-Quickly-command-line)
 
+* [DNS Manual Hostname File](https://github.com/DefiantCoder/Tech-Journals/wiki/Manual-host-name-file)
+
 ### VM's
 
 *[Copy and Paste on VMs](https://www.ubackup.com/enterprise-backup/how-to-copy-and-paste-on-virtual-machine.html)
@@ -55,8 +57,6 @@
 * [DHCP-with-Windows-Server-Manager](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-with-Windows-Server-Manager)
 
 * [Add Domain Admin in Windows](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-Domain-Admin-Windows)
-
-* [Manual Hostname File](https://github.com/DefiantCoder/Tech-Journals/wiki/Manual-host-name-file)
 
 ### CentOS
 
