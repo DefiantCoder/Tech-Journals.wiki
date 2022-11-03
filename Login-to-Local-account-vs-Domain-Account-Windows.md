@@ -1,6 +1,6 @@
 Local Account:
 
-Username: `.\(Username)` or `(hostname)\(username` ex: wks01-adam\adam
+Username: `.\(Username)` or `(hostname)\(username` ex: `wks01-adam\adam`
 
 Password: `xxxx`
 
