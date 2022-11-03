@@ -62,6 +62,8 @@
 
 * [Download-long-command-(Installing-Chrome-Example)](https://github.com/DefiantCoder/Tech-Journals/wiki/Download-long-comman-(Installing-Chrome-Example))
 
+* [Login-to-Local-account-vs-Domain-Account-Windows](https://github.com/DefiantCoder/Tech-Journals/wiki/Login-to-Local-account-vs-Domain-Account-Windows)
+
 ### CentOS
 
 * [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
