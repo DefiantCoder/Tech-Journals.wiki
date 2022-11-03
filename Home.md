@@ -60,6 +60,8 @@
 
 *[Deleting a Protect object from accidental deletion item](https://github.com/DefiantCoder/Tech-Journals/wiki/Deleting-a-Protect-object-from-accidental-deletion-item)
 
+* [Download-long-command-(Installing-Chrome-Example)](https://github.com/DefiantCoder/Tech-Journals/wiki/Download-long-comman-(Installing-Chrome-Example))
+
 ### CentOS
 
 * [Add User & Add user to Wheel on CentOS](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-user-&-add-to-Wheel-CentOS)
