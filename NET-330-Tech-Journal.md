@@ -33,4 +33,4 @@
 * [OSPF Setup](https://github.com/DefiantCoder/Tech-Journals/wiki/OSPF-Setup)
 
 ### Lab 9
-*
+* [BGP](https://github.com/DefiantCoder/Tech-Journals/wiki/BGP)
