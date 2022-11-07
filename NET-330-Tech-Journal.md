@@ -29,5 +29,8 @@
 ### Lab 6-2 
 * [PAT Configuration](https://github.com/DefiantCoder/Tech-Journals/wiki/PAT-Configuration)
 
-## Lab 8-1 
+### Lab 8-1 
 * [OSPF Setup](https://github.com/DefiantCoder/Tech-Journals/wiki/OSPF-Setup)
+
+### Lab 9
+*
