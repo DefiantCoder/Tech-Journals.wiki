@@ -1,6 +1,6 @@
 dns-resolver.sh file
 
-command: `./dns-Reslover.sh 10.0.5 10.0.5.22` `./dns-Reslover.sh _first.3.IP dns.server.ip.addres_`
+command: `./dns-Reslover.sh 10.0.5 10.0.5.22` `./dns-Reslover.sh _first.3.IP dns.server.ip.address_`
 ```
 #!/bin/bash
 
