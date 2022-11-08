@@ -30,7 +30,7 @@
 
 *[Copy and Paste on VMs](https://www.ubackup.com/enterprise-backup/how-to-copy-and-paste-on-virtual-machine.html)
 
-* https://github.com/DefiantCoder/Tech-Journals/wiki/Download-long-comman-(Installing-Chrome-Example)
+* [Download commands into VMs](https://github.com/DefiantCoder/Tech-Journals/wiki/Download-long-comman-(Installing-Chrome-Example))
 
 * Active Directory
 
