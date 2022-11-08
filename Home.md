@@ -24,9 +24,13 @@
 
 * [DNS Manual Hostname File](https://github.com/DefiantCoder/Tech-Journals/wiki/DNS-Manual-host-name-file)
 
+* 
+
 ### VM's
 
 *[Copy and Paste on VMs](https://www.ubackup.com/enterprise-backup/how-to-copy-and-paste-on-virtual-machine.html)
+
+* https://github.com/DefiantCoder/Tech-Journals/wiki/Download-long-comman-(Installing-Chrome-Example)
 
 * Active Directory
 
