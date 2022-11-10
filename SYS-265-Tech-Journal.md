@@ -74,3 +74,5 @@ usermod -aG sudo username
 sudo whoami
 
 * [Docker Commands](https://github.com/DefiantCoder/Tech-Journals/wiki/Docker-Commands)
+
+* [AD-GPO-sys265](https://github.com/DefiantCoder/Tech-Journals/wiki/AD-GPO-sys265)
