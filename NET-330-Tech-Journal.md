@@ -34,3 +34,6 @@
 
 ### Lab 9
 * [BGP](https://github.com/DefiantCoder/Tech-Journals/wiki/BGP)
+
+### Lab 10
+* [10.1-IPSEC](https://github.com/DefiantCoder/Tech-Journals/wiki/10.1-IPSEC)
