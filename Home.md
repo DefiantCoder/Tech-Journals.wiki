@@ -37,6 +37,9 @@
 * Networking
 
 ###  Packet Tracer
+
+   * [Setting IP's Template](https://github.com/DefiantCoder/Tech-Journals/wiki/Setting-IP's-Template)
+
    * [Setting Multiple VLANs](https://github.com/DefiantCoder/Tech-Journals/wiki/NET-330-Tech-Journal)
 
    * [DHCP server creation](https://github.com/DefiantCoder/Tech-Journals/wiki/DHCP-server-creation)
