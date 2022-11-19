@@ -28,7 +28,7 @@
 
 ### VM's
 
-*[Copy and Paste on VMs](https://www.ubackup.com/enterprise-backup/how-to-copy-and-paste-on-virtual-machine.html)
+* [Copy and Paste on VMs](https://www.ubackup.com/enterprise-backup/how-to-copy-and-paste-on-virtual-machine.html)
 
 * [Download commands into VMs](https://github.com/DefiantCoder/Tech-Journals/wiki/Download-long-comman-(Installing-Chrome-Example))
 
