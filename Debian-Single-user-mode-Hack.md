@@ -20,3 +20,6 @@
 10. `sync`
 
 11. `umount /`
+
+
+*** if your hardirive is full find out through `df -h` you can find out what is taking up the space with `ls -lh` and you can clear the file using `echo > filename`***
