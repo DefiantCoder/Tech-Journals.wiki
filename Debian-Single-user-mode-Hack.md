@@ -1,8 +1,9 @@
 1. First restart the machine
 
 2. during the restart press spacebar to enter the menu
+   * Go to the advanced options and press enter
 
-3. select the first option with `e`
+3. select the first option using the `e` key
 
 4. Look for the line `linux ... quiet spash`
 
