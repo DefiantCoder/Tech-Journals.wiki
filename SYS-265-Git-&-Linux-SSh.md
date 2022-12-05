@@ -1,12 +1,12 @@
  sudo yum install git
 
-git add [the file path]
-git add .
-git status
-git config user.name <YourUsername>
-git config user.email <YourEmail>
-git commit -m "this is where you enter a message about the commit"
-git push
+* git add [the file path]
+* git add .
+* git status
+* git config user.name <YourUsername>
+* git config user.email <YourEmail>
+* git commit -m "this is where you enter a message about the commit"
+* git push
 
 
 git pull
