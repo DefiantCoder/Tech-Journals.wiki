@@ -76,3 +76,5 @@ sudo whoami
 * [Docker Commands](https://github.com/DefiantCoder/Tech-Journals/wiki/Docker-Commands)
 
 * [AD-GPO-sys265](https://github.com/DefiantCoder/Tech-Journals/wiki/AD-GPO-sys265)
+
+* [SYS-265-Git-&-Linux-SSh](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS-265-Git-&-Linux-SSh)
