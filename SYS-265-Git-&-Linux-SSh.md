@@ -18,8 +18,8 @@ git pull
 5. commit the files using command git commit -m "message"
 6. finally push the files to the remote repo with the command git push
 
-git add : add the files which are going to be committed
-git commit -m "enter your comment here": commit the added files
-git push : after commiting, push the changes to the remote repo
-git pull : pull down the remote repo
-git status : check the status of any files added or not added git checkout [file from remote repo] : can be used to recover files from remote repo if deleted from the local repo
+* git add : add the files which are going to be committed
+* git commit -m "enter your comment here": commit the added files
+* git push : after commiting, push the changes to the remote repo
+* git pull : pull down the remote repo
+* git status : check the status of any files added or not added git checkout [file from remote repo] : can be used to recover files from remote repo if deleted from the local repo
