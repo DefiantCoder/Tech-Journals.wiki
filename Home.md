@@ -2,7 +2,9 @@
 
 
 ## Class Journals
-### Year 2
+### Year 2 Spring
+
+### Year 2 Fall
 
 [SEC-335 Eth Hack & Penn Testing](https://github.com/DefiantCoder/NET-150/wiki/SEC-335)
 
