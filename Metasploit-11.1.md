@@ -22,8 +22,25 @@ this makes sure your current settings can run the exploit
 ```
 check
 ```
-
+this will execute the above parameters on the target
 ```
+exploit
+```
+views all active sessions
+```
+sessions -i
+```
+uses a particular session
+```
+sessions -i <id number>
+```
+accesses the shell
+```
+shell
+```
+uses a neater version of the shell
+```
+python -c 'import pty; pty.spawn("/bin/bash")'
 ```
 
 
