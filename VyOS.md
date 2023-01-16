@@ -25,7 +25,7 @@ exit
 ### Commands
 ```Show Interfaces```
 shows interfaces and connections
-``` ```
+```set interfaces ethernet eth<X> address <IPADDRESS/MASK> ```
 
 
 
