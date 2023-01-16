@@ -1,4 +1,4 @@
-###[Home](https://github.com/DefiantCoder/Tech-Journals/wiki)
+### [Home](https://github.com/DefiantCoder/Tech-Journals/wiki)
 
 ### Setting Hostname
 
