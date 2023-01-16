@@ -34,7 +34,9 @@ mgmt02(windows)
 ca 
  * MGMT/28: 172.16.200.12
 
+### Lab 1.1
+[VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/VyOS)
 
-
+[SYSLOG](https://github.com/DefiantCoder/Tech-Journals/wiki/SYSLOG)
 
 
