@@ -37,7 +37,7 @@ Deletes an interface
 ```
 delete interfaces ehternet eth<0> address <CurrentAddress/ or dhcp>
 ```
-## Configure NAT & DNS Forwarding
+### Configure NAT & DNS Forwarding
 ```
 configure
 set nat source rule 10 description "NAT FROM DMZ to WAN"
@@ -48,6 +48,14 @@ commit
 save
 ```
 
+### Configure DNS forwarding
+```
+set service dns forwarding listen-address <172.16.50.2>
+set service dns forwarding allow-from <172.16.50.0/29>
+set service dns forwarding system
+commit
+save
+```
 
 
 
