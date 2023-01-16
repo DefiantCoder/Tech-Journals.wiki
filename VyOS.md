@@ -22,8 +22,10 @@ commit
 save
 exit
 ```
-
-
+### Commands
+```Show Interfaces```
+shows interfaces and connections
+``` ```
 
 
 
