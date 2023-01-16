@@ -23,10 +23,15 @@ save
 exit
 ```
 ### Commands
-```Show Interfaces```
+```
+Show Interfaces
+```
 shows interfaces and connections
-```set interfaces ethernet eth<X> address <IPADDRESS/MASK> ```
 
+```
+set interfaces ethernet eth<X> address <IPADDRESS/MASK> 
+```
+Sets the Interfaces IP address
 
 
 
