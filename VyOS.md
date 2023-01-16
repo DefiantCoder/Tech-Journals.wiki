@@ -23,15 +23,21 @@ save
 exit
 ```
 ### Commands
+
+shows interfaces and connections
 ```
 Show Interfaces
 ```
-shows interfaces and connections
 
+Sets the Interfaces IP address
 ```
 set interfaces ethernet eth<X> address <IPADDRESS/MASK> 
 ```
-Sets the Interfaces IP address
+Deletes an interface
+```
+delete interfaces ehternet eth<0> address <CurrentAddress/ or dhcp>
+```
+
 
 
 
