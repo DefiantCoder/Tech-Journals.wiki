@@ -105,3 +105,5 @@
 * [Static-ip-with-netplan](https://github.com/DefiantCoder/Tech-Journals/wiki/Static-ip-with-netplan)
 
 * [Unbuntu set Hostname](https://github.com/DefiantCoder/Tech-Journals/wiki/Unbuntu-set-Hostname)
+
+### VyOS
