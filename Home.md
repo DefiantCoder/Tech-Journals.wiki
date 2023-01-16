@@ -6,6 +6,9 @@
 [SEC-350 Enterprise and Network Security Controls](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Enterprise-and-Network-Security-Controls)
 
 [SEC-480 Advanced DevOps](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Advanced-DevOps)
+
+[SYS-320 Automation and Scripting](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS-320-Automation-and-Scripting)
+
 ### Year 2 Fall
 
 [SEC-335 Eth Hack & Penn Testing](https://github.com/DefiantCoder/NET-150/wiki/SEC-335)
