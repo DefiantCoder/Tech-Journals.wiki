@@ -1,2 +1,29 @@
 ### [Home](https://github.com/DefiantCoder/Tech-Journals/wiki)
 # SEC-350: Enterprise and Network Security Controls
+
+fw01:
+ * WAN/24: 10.0.17.112
+ * DMZ/29: 172.16.50.2
+ * LAN/24: 172.16.150.2
+web01:
+ * DMZ/29: 172.16.50.3
+log01:
+ * DMZ/29: 172.16.50.5
+jump:
+ * DMZ/29: 172.16.50.4
+rw01:
+ * WAN/24: 10.0.17.12
+wks01: 
+ * LAN/24: 172.16.150.50
+fw-mgmt:
+ * LAN/24: 172.16.150.3
+ * MGMT/28: 172.16.200.2
+mgmt01(linux):
+ * LAN/24: 172.16.150.10
+mgmt02(windows)
+ * sec350.local: 172.16.200.11
+ca 
+ * MGMT/28: 172.16.200.12
+
+
+
