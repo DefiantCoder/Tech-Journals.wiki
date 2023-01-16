@@ -1,3 +1,5 @@
+### [Home](https://github.com/DefiantCoder/Tech-Journals/wiki)
+
 ### Lab 2-1 Subnet Design
 *When setting multiple VLANs these commands greatly speed up the process, In config mode, entered with `config`
 
