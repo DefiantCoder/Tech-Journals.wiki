@@ -14,7 +14,7 @@ exit
 _Repeat exit until you get to a login prompt. Then you should see your new hostname, so go ahead and log in back to configure._
 
 ### Adding a description
-This is important to allow you to differentiate between connecitons
+This is important to allow you to differentiate between connections
 ```
 configure
 set interfaces ethernet eth0 description <NameOfConnection>
