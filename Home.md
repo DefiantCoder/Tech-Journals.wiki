@@ -107,3 +107,4 @@
 * [Unbuntu set Hostname](https://github.com/DefiantCoder/Tech-Journals/wiki/Unbuntu-set-Hostname)
 
 ### VyOS
+* [VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/VyOS)
