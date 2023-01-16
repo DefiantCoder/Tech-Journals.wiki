@@ -9,7 +9,7 @@ commit
 save
 exit 
 ```
-
+_Repeat exit until you get to a login prompt. Then you should see your new hostname, so go ahead and log in back to configure._
 
 
 
