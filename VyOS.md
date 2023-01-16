@@ -2,7 +2,7 @@
 
 _Changes are made to the running configuration by entering “configure” mode.  These changes are applied to the running configuration via “commit”.  The changes persist after reload only if you “save” them.  You leave configuration mode via the “exit” command._
 
-### Setting Hostname
+## Setting Hostname
 
 ```
 configure
@@ -13,7 +13,7 @@ exit
 ```
 _Repeat exit until you get to a login prompt. Then you should see your new hostname, so go ahead and log in back to configure._
 
-### Adding a description
+## Adding a description
 This is important to allow you to differentiate between connections
 ```
 configure
@@ -22,7 +22,7 @@ commit
 save
 exit
 ```
-### Commands
+## Commands
 
 shows interfaces and connections
 ```
@@ -37,7 +37,16 @@ Deletes an interface
 ```
 delete interfaces ehternet eth<0> address <CurrentAddress/ or dhcp>
 ```
-
+## Configure NAT & DNS Forwarding
+```
+configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface eth<0>
+set nat source rule 10 source address <172.16.50.0/29>
+set nat source rule 10 translation address <masquerade>
+commit
+save
+```
 
 
 
