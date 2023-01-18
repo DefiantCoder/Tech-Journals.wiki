@@ -15,6 +15,7 @@ Once you reach the following screen select the first hard drive for the setup, y
 ![image](https://user-images.githubusercontent.com/90061680/213242680-04b3a41f-a44f-499f-9a62-84923a24c347.png)
 
 select your preferred language
+
 ![image](https://user-images.githubusercontent.com/90061680/213242884-f7f15cfc-6c37-45b3-8726-79b969bdb9cd.png)
 
 At this point you need to set your root password and make sure to record it for future use
