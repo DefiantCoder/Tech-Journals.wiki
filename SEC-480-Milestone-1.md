@@ -1,6 +1,7 @@
 # ESXi Setup
 Using the ip address for your server (192.168.7.29 in my case) use the login: ADMIN and the PWD password on the server
 ![image](https://user-images.githubusercontent.com/90061680/213236891-48bac207-f565-4096-83e6-9ad5b567c18e.png)
+
 From here go to Remote Control > IKVVM/HTML5 and launch the console
 ![image](https://user-images.githubusercontent.com/90061680/213238668-4d0801ea-269f-4061-b443-61d0df5eae13.png)
 During the boot press F11 on the second SuperMicro screen to enter boot setup
