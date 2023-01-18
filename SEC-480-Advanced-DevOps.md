@@ -3,6 +3,7 @@
 
 [Network Assignments](https://docs.google.com/spreadsheets/d/12AtQA0BSkbu2t7zwyTk9PmxbdpZ7wXWYE0rvLDQ_8SY/edit#gid=0)
 
+* Name super19.cyber.local
 * Server IPMI 192.168.7.159
 * Server IP: `192.168.7.29` /24
 * Default Gateway: 192.168.7.250
