@@ -42,4 +42,6 @@ ca
 ### Lab 2.1
 [Loggers & Time Settings](https://github.com/DefiantCoder/Tech-Journals/wiki/Loggers-&-Time-Settings)
 
+### Lab 2.2
+[SEC-335-Lab-2.2](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335-Lab-2.2)
 
