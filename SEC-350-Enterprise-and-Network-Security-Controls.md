@@ -25,7 +25,7 @@ fw-mgmt:
  * LAN/24: 172.16.150.3
  * MGMT/28: 172.16.200.2
 
-mgmt01(linux):
+mgmt01(linux): User: adam-adm
  * LAN/24: 172.16.150.10
 
 mgmt02(windows)
