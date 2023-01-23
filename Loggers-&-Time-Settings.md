@@ -1,5 +1,5 @@
 
-Creates a time logger:
+# Creates a time logger:
 ```
 logger -t test whattimeisit
 sudo cat /var/log/syslog | grep whattimeisit
@@ -19,6 +19,7 @@ logger -t test whattimeisit
 sudo cat /var/log/syslog | grep whattimeisit
 ```
 
+### The following is for Web01
 ```
 logger -t test time1onweb01
 sudo cat /var/log/messages | grep time1onweb01
@@ -34,6 +35,7 @@ sudo cat /var/log/messages | grep time2onweb01
 ![image](https://user-images.githubusercontent.com/90061680/214089737-4c1fec81-4829-40ec-9907-a6a3d19e993b.png)
 
 
+### The following is for Log01
 ```
 logger -t test time10nlog01
 sudo cat /var/log/messages | grep time10
