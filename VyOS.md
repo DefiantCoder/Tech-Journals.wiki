@@ -3,6 +3,20 @@
 
 _Changes are made to the running configuration by entering “configure” mode.  These changes are applied to the running configuration via “commit”.  The changes persist after reload only if you “save” them.  You leave configuration mode via the “exit” command._
 
+## Edit settings
+```
+configure
+
+commit
+save
+exit 
+```
+## Discard settings
+* In edit if you don't want to save your changes 
+```
+exit discard
+```
+
 ## Setting Hostname
 
 ```
