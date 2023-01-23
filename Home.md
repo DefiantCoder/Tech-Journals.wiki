@@ -33,7 +33,7 @@
 
 * [DNS Manual Hostname File](https://github.com/DefiantCoder/Tech-Journals/wiki/DNS-Manual-host-name-file)
 
-* 
+* [Add Users  /  Create Administrator](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-Users---create-administrator)
 
 ### VM's
 
