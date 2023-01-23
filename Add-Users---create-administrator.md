@@ -1,5 +1,10 @@
+### CentOS
+```
+sudo adduser <username>
+sudo passwd <username>
+sudo usermod -aG wheel <username>
 
-
+```
 
 
 
