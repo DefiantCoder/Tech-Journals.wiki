@@ -39,4 +39,7 @@ ca
 
 [SYSLOG](https://github.com/DefiantCoder/Tech-Journals/wiki/SYSLOG)
 
+### Lab 2.1
+[Loggers & Time Settings](https://github.com/DefiantCoder/Tech-Journals/wiki/Loggers-&-Time-Settings)
+
 
