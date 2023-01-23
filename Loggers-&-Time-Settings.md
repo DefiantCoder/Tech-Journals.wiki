@@ -34,7 +34,17 @@ sudo cat /var/log/messages | grep time2onweb01
 ![image](https://user-images.githubusercontent.com/90061680/214089737-4c1fec81-4829-40ec-9907-a6a3d19e993b.png)
 
 
+```
+logger -t test time10nlog01
+sudo cat /var/log/messages | grep time10
+sudo vi /etc/rsyslog.conf
+# comment out the RSYSLOG_Traditional_Format
 
+
+sudo systemctl restart rsyslog
+logger -t test time10nlog01
+sudo cat /var/log/messages | grep time10
+```
 
 
 
