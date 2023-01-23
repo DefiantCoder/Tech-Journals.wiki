@@ -65,7 +65,9 @@ save
 
 ### Configure DNS forwarding
 ```
+# This is the dns server / gateway for this network
 set service dns forwarding listen-address <172.16.50.2>
+# This is the Netmask for that network
 set service dns forwarding allow-from <172.16.50.0/29>
 set service dns forwarding system
 commit
