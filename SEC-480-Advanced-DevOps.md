@@ -11,6 +11,8 @@
 * DNS Suffix: cyber.local
 * PWD: in photos
 
+*VyOS login: vyos   your password
+
 [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-1)
 
 
