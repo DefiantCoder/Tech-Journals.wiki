@@ -52,6 +52,12 @@ Deletes an interface
 ```
 delete interfaces ehternet eth<0> address <CurrentAddress/ or dhcp>
 ```
+
+Set password
+```
+set system login user <username> authentication plaintext-password <newpassword>
+```
+
 ### Configure NAT & DNS Forwarding
 ```
 configure
