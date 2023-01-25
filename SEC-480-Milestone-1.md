@@ -175,7 +175,28 @@ set interfaces ethernet eth1 address 10.0.17.2/24
 ```
 ![image](https://user-images.githubusercontent.com/90061680/214614150-fca76ed1-2312-4df7-b73f-2ff531713b21.png)
 
-DNS Forwarding
+### DNS Forwarding
+
+![image](https://user-images.githubusercontent.com/90061680/214615411-9aa1b01e-1911-4037-9474-b7a04d82b479.png)
+
+![image](https://user-images.githubusercontent.com/90061680/214616176-3ab66e9a-27b6-4fcd-bdb3-b54b949bfc23.png)
+
+* At this point ping `google.com` to test for successful DNS resolution
+
+![image](https://user-images.githubusercontent.com/90061680/214616424-f506aaac-9240-46bb-925b-adc42b998746.png)
+
+# xubuntu
+
+
+
+
+
+
+
+
+
+
+
 
 
 
