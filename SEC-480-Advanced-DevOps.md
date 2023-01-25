@@ -9,7 +9,7 @@
 * Default Gateway: 192.168.7.250
 * DNS: 192.168.4.4  /  192.168.4.5
 * DNS Suffix: cyber.local
-* PWD: TQKRNOIDRS
+* PWD: in photos
 
 [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-1)
 
