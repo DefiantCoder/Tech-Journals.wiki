@@ -88,6 +88,7 @@ commit
 save
 ```
 
+[Forward Authentication events from VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335-Lab-2.2#forward-authentication-events-from-vyos)
 
 
 
