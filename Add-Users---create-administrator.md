@@ -17,3 +17,19 @@ sudo adduser <username>
 sudo usermod -aG sudo <username>
 
 ```
+
+### Ubuntu
+
+```
+adduser <username> 
+# adds user to admin group
+sudo usermod -aG sudo <username>
+```
+* to test that you are sudoed
+```
+su username
+sudo whoami
+```
+* If the output is root you have succeeded
+
+
