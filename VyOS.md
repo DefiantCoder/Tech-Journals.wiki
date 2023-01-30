@@ -28,6 +28,14 @@ exit
 ```
 _Repeat exit until you get to a login prompt. Then you should see your new hostname, so go ahead and log in back to configure._
 
+## setting a new password
+```
+configure
+set system login user [username] authentication plaintext-password [password]
+commit
+save
+```
+
 ## Adding a description
 This is important to allow you to differentiate between connections
 ```
