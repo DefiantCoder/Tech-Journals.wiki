@@ -65,6 +65,16 @@ Set password
 ```
 set system login user <username> authentication plaintext-password <newpassword>
 ```
+### Set the gateway next-hop & name server
+```
+configure
+# sets the default gateway to the gateway firewall
+set protocols static route <0.0.0.0/0> next-hop <10.0.17.2>
+# sets the DNS server to the gateway firewall
+set system name-server <10.0.17.2>
+commit
+save
+```
 
 ### Configure NAT & DNS Forwarding
 ```
