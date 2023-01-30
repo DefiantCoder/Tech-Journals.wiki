@@ -97,6 +97,20 @@ set service dns forwarding system
 commit
 save
 ```
+###  Setting RIP
+
+*(On fw01) enables RIP on the eth2 interface (LAN in this case) and advertises it on the 50.0/29 network (DMZ network in this case)
+```
+set protocols rip interface eth2
+# share routes to the DMZ
+set protocols rip network 172.16.50.0/29
+```
+* (On fw-mgmt) enables RIP on eth0 interface (LAN in this case) and advertise the .200.0/28 netowork (MGMT network in this case)
+```
+set protocols rip interface eth0
+# share routes to the management network
+set protocols rip network '172.16.200.0/28'
+```
 
 [Forward Authentication events from VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335-Lab-2.2#forward-authentication-events-from-vyos)
 
