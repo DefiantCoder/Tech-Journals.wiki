@@ -35,6 +35,8 @@
 
 * [Add Users  /  Create Administrator](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-Users---create-administrator)
 
+* [Linux](https://github.com/DefiantCoder/Tech-Journals/wiki/Linux)
+
 ### VM's
 
 * [Copy and Paste on VMs](https://www.ubackup.com/enterprise-backup/how-to-copy-and-paste-on-virtual-machine.html)
