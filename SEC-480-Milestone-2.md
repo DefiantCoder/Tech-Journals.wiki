@@ -23,3 +23,42 @@ wget http://192.168.3.120:8000/SW_DVD9_Win_Server_STD_CORE_2019_1909.4_64Bit_Eng
 
 * make sure to choose the following during setup
 ![image](https://user-images.githubusercontent.com/90061680/216085179-1ebeb694-6074-45c0-b062-a8326cd331a0.png)
+
+
+![image](https://user-images.githubusercontent.com/90061680/216085802-e18af5aa-0985-431e-8de1-227441847932.png)
+
+* once setup is finished use the command `Ctl + Shift + F3` to enter Audit mode
+
+* From powershell enter `sconfig`
+  * Press 5 to edit updates and choose `M` for manual
+  * Press 9 to edit date & time and change timzone to ETC -5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
