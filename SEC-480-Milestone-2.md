@@ -32,9 +32,49 @@ wget http://192.168.3.120:8000/SW_DVD9_Win_Server_STD_CORE_2019_1909.4_64Bit_Eng
 * From powershell enter `sconfig`
   * Press 5 to edit updates and choose `M` for manual
   * Press 9 to edit date & time and change timzone to ETC -5
+  * Press 6 and Apply all updates
+     * you many need to run this multiple times
 
+* Next on dc1 you will install vmware tools and run setup
+![image](https://user-images.githubusercontent.com/90061680/216100859-2310f37f-8f61-447d-be1c-4c4363488ce8.png)
 
+![image](https://user-images.githubusercontent.com/90061680/216101207-e207b6d4-fef2-4020-9786-12230bd8d8ed.png)
 
+*After that setup is complete we will install Open ssh through the following
+
+[https://tinyurl.com/480sysprep](https://tinyurl.com/480sysprep)
+
+```
+wget https://tinyurl.com/480sysprep -OutFile windows-prep.ps1
+notepad .\windows-prep.ps1
+```
+
+* You will need to uncomment and comment as shown below
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+# a good time to complete via remote ssh
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+Write-Host "Create a deployer user: Enter Password"
+$pw = Read-Host -AsSecureString
+New-LocalUser -Name deployer -Password $pw -AccountNeverExpires -PasswordNeverExpires:$true
+Add-LocalGroupMember -Group Administrators -Member deployer
+Write-Host "Pull down unattend.xml and then sysprep the box"
+wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/unattend.xml -Outfile C:\Unattend.xml
+C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
+#Write-Host "Set Power to High Performance"
+#powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
+```
+* Save the file and then run the following commands
+
+```
+Unblock-File .\windows-prep.ps1
+Set-ExecutionPolicy RemoteSigned
+.\windows-prep.ps1
+```
 
 
 
