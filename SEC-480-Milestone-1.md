@@ -242,13 +242,35 @@ sudo apt autoremove -y
 echo > /etc/machine-id
 ```
 
+* Next remove the CD from the xubuntu vm and refresh the vm
 
+![image](https://user-images.githubusercontent.com/90061680/216070008-249d8be7-9673-4857-9ca1-1ad022c98609.png)
 
+* From here take a snapshot called xubuntu base and then change the network adapter to `480-WAN`
 
+![image](https://user-images.githubusercontent.com/90061680/216070782-fce80eda-14f9-42d7-acbc-6876b5e22bea.png)
 
+* Add a new sudo user called user then login as that account to delete champuser
 
+```
+sudo adduser user
+sudo usermod -aG sudo user
+```
+```
+sudo killall -u champuser
+sudo userdel champuser
+# or you can force delete with
+sudo userdel -f username
+```
 
+* From here we will edit the IPv4 settings to enable internet connection and will be set as follows
 
+![image](https://user-images.githubusercontent.com/90061680/216072866-a1bf03af-5630-4c34-9c12-4f00d91209d1.png)
+
+* Finally we will test for the requirements of milestone 1
+![image](https://user-images.githubusercontent.com/90061680/216074367-69c1939f-a6dc-42c7-9846-93c6d518a259.png)
+
+![image](https://user-images.githubusercontent.com/90061680/216074413-11d30876-16c8-4c31-9a23-39ea2b56400c.png)
 
 
 
