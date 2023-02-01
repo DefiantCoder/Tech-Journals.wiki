@@ -75,6 +75,8 @@ wget http://192.168.3.120:8000/vyos-1.4-rolling-202301111512-amd64.iso
 
 repeat the process for the xubuntu iso and for the VCSA iso
 ```
+# you need to be in the correct directory to install the isos
+cd /vmfs/volumes/datastore1-super1/iso
 wget http://192.168.3.120:8000/xubuntu-22.04.1-desktop-amd64.iso
 
 wget http://192.168.3.120:8000/VMware-VCSA-all-8.0.0-20519528.iso
