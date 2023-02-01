@@ -6,6 +6,7 @@ cd /vmfs/volumes/datastore1-super1/iso
 wget http://192.168.3.120:8000/SW_DVD9_Win_Server_STD_CORE_2019_1909.4_64Bit_English_DC_STD_MLF_X22-29333.ISO
 ```
 * You should see the iso here
+
 ![image](https://user-images.githubusercontent.com/90061680/216083460-9f925dfd-de60-41d7-8358-038b93e2be5a.png)
 
 * Using the iso we will create a new image and configure as follows
