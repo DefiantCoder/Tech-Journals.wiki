@@ -15,6 +15,7 @@
 
 [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-1)
 
+[Milestone 2](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-2)
 
 
 [VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/VyOS)
