@@ -50,3 +50,5 @@ ca
 ### Lab 2.2
 [SEC-335-Lab-2.2](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335-Lab-2.2)
 
+###  Lab 3.1
+[SEC-350-Lab-3.1-Segmentation](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-3.1-Segmentation)
