@@ -23,9 +23,23 @@ linux
 
 Run this command on your web01 server
 
+![image](https://user-images.githubusercontent.com/90061680/216885455-331e6cd6-459b-49dc-8d7d-4d6c6ec498e8.png)
+
 
 Start the Wazuh agent on web01
 
+```
+sudo systmectl deamon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+```
 
-```
-```
+* Wazuh config files information is in `/var/ossec`. 
+  * The main config is `/var/ossec/etc/shared/agent.conf`
+
+![image](https://user-images.githubusercontent.com/90061680/216887087-695cf238-ebb6-4852-b462-99216ce50eac.png)
+
+
+
+
+
