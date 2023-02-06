@@ -60,6 +60,11 @@ commit
 save
 ```
 
+* Zones
+```
+set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
+set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
+```
 
 
 
