@@ -114,7 +114,13 @@ set protocols rip network '172.16.200.0/28'
 
 [Forward Authentication events from VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-335-Lab-2.2#forward-authentication-events-from-vyos)
 
-
+### Configuring Firewalls
+```
+set firewall name <WAN-to-DMZ> default-action drop
+set firewall name <DMZ-to-WAN> default-action drop
+set firewall name <WAN-to-DMZ> enable-default-log 
+set firewall name <DMZ-to-WAN> enable-default-log
+```
 
 
 
