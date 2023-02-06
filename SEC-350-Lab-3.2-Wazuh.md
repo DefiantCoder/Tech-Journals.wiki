@@ -5,7 +5,16 @@ curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-in
 ```
 * Make sure to save your password. if you miss it it is in the `wazuh-install-files.tar` file. You will need the login `wazuh `and that password to access your Wazuh
 
+On log01-adam
 
+```
+firewall-cmd --add-port 1515/tcp --permanent
+firewall-cmd --add-port 1514/tcp --permanent
+firewall-cmd --add-port 514/tcp --permanent
+firewall-cmd --add-port 514/udp --permanent
+firewall-cmd --add-port 55000/tcp --permanent
+firewall-cmd --add-port 443/tcp --permanent
+```
 
 ## web01 Wazuh setup
 
@@ -23,7 +32,7 @@ linux
 
 Run this command on your web01 server
 
-![image](https://user-images.githubusercontent.com/90061680/216885455-331e6cd6-459b-49dc-8d7d-4d6c6ec498e8.png)
+![image](https://user-images.githubusercontent.com/90061680/216890401-c5608467-8e4c-4bce-b3ef-327bbeb90560.png)
 
 
 Start the Wazuh agent on web01
