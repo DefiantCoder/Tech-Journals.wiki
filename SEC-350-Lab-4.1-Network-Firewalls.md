@@ -71,9 +71,9 @@ set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
 
 
 
+[fw-mgmt config Week 4](https://github.com/DefiantCoder/Tech-Journals/blob/main/fw-mgmt.txt)
 
-
-
+[fw01 config Week 4](https://github.com/DefiantCoder/Tech-Journals/blob/main/fw01-config.txt)
 
 
 
