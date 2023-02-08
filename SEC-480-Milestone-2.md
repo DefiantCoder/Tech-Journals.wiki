@@ -76,7 +76,16 @@ Set-ExecutionPolicy RemoteSigned
 .\windows-prep.ps1
 ```
 
+![image](https://user-images.githubusercontent.com/90061680/217560299-b401f129-0b32-4d2e-a04b-3432b47f34ea.png)
 
+## ADDS Setup
+
+* Using a Powershell instance run as Administrator execute the following lines 
+```
+> Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+
+> Install-ADDSForest -DomainName adam.local -InstallDNS
+```
 
 
 
