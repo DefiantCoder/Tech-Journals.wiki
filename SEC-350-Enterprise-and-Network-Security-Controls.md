@@ -34,7 +34,7 @@ mgmt02(windows)
  * sec350.local: 172.16.200.11
 
 wazuh (ubuntu)
- * MGMT: 172.16.200.10/28
+ * MGMT: 172.16.200.10 /28
 
 ca 
  * MGMT/28: 172.16.200.12
