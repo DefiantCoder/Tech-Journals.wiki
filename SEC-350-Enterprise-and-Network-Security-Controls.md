@@ -55,3 +55,5 @@ ca
 
 ### Lab 4.1
 [SEC-350-Lab-4.1-Network-Firewalls](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-4.1-Network-Firewalls)
+### Lab 5.1
+[Lab 5.1 Wazuh WAF](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-5.1-Wazuh-WAF)
