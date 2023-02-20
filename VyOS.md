@@ -45,23 +45,26 @@ commit
 save
 exit
 ```
-## Commands
+# Commands
 
-* shows interfaces and connections
+# shows interfaces and connections
 ```
-Show Interfaces
+show interfaces
+```
+```
+show service
 ```
 
-* Sets the Interfaces IP address
+# Sets the Interfaces IP address
 ```
-* set interfaces ethernet eth<X> address <IPADDRESS/MASK> 
+set interfaces ethernet eth<X> address <IPADDRESS/MASK> 
 ```
-* Deletes an interface
+# Deletes an interface
 ```
 delete interfaces ehternet eth<0> address <CurrentAddress/ or dhcp>
 ```
 
-* Set password
+# Set password
 ```
 set system login user <username> authentication plaintext-password <newpassword>
 ```
