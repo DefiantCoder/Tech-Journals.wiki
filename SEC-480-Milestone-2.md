@@ -19,9 +19,11 @@ wget http://192.168.3.120:8000/SW_DVD9_Win_Server_STD_CORE_2019_1909.4_64Bit_Eng
 ![image](https://user-images.githubusercontent.com/90061680/216084560-5221ae37-e58a-4032-a241-a7de0574e766.png)
 
 ![image](https://user-images.githubusercontent.com/90061680/216084647-e6e96be6-630f-45d1-b47d-07c48bd0af26.png)
+
 * When you boot up make sure to press `any key` to launch from cd
 
 * make sure to choose the following during setup
+
 ![image](https://user-images.githubusercontent.com/90061680/216085179-1ebeb694-6074-45c0-b062-a8326cd331a0.png)
 
 
@@ -36,6 +38,7 @@ wget http://192.168.3.120:8000/SW_DVD9_Win_Server_STD_CORE_2019_1909.4_64Bit_Eng
      * you many need to run this multiple times
 
 * Next on dc1 you will install vmware tools and run setup
+
 ![image](https://user-images.githubusercontent.com/90061680/216100859-2310f37f-8f61-447d-be1c-4c4363488ce8.png)
 
 ![image](https://user-images.githubusercontent.com/90061680/216101207-e207b6d4-fef2-4020-9786-12230bd8d8ed.png)
@@ -78,14 +81,90 @@ Set-ExecutionPolicy RemoteSigned
 
 ![image](https://user-images.githubusercontent.com/90061680/217560299-b401f129-0b32-4d2e-a04b-3432b47f34ea.png)
 
+![image](https://user-images.githubusercontent.com/90061680/221381961-8c9b9c50-393d-4db4-989a-a53006239c0f.png)
+
+
 ## ADDS Setup
 
 * Using a Powershell instance run as Administrator execute the following lines 
 ```
-> Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
-
-> Install-ADDSForest -DomainName adam.local -InstallDNS
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 ```
+
+![image](https://user-images.githubusercontent.com/90061680/221382216-fc26c33a-2f31-41c9-a427-cb20ef85fd7d.png)
+
+```
+Install-ADDSForest -DomainName adam.local -InstallDNS
+```
+![image](https://user-images.githubusercontent.com/90061680/221383181-f2f32ff1-58c3-46ca-88c6-c990445a11a5.png)
+
+```
+New-ADUser -Name adam-adm -AccountPassword(Read-Host -AsSecureString "InputPassword") | Enable-ADAccount
+Add-ADGroupMember -Identity "Domain Admins" -Members adam-adm
+```
+
+![image](https://user-images.githubusercontent.com/90061680/221383166-b1bac2d3-d9e3-49be-a4ae-94ac05f96a57.png)
+
+### Reverse Zone & PTR creation
+
+```
+Add-DnsServerPrimaryZone -NetworkId 10.0.17.0/24 -ReplicationScope Domain
+
+Add-DnsServerResourceRecordA -Name vcenter01 -IPv4Address 10.0.17.3 -ZoneName adam.local 
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name vcenter01 -PTRDomainName vcenter01.cyber.local
+
+Add-DnsServerResourceRecordA -Name 480-fw -IPv4Address 10.0.17.2 -ZoneName adam.local 
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name 480-fw -PTRDomainName 480-fw.cyber.local
+
+Add-DnsServerResourceRecordA -Name xubuntu-wan -IPv4Address 10.0.17.100 -ZoneName adam.local 
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name xubuntu-wan -PTRDomainName xubuntu-wan.cyber.local
+
+Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name dc1 -PTRDomainName dc1.cyber.local
+```
+![image](https://user-images.githubusercontent.com/90061680/221384823-50bce9b3-1a59-42f2-9eed-13a768111ecf.png)
+
+![image](https://user-images.githubusercontent.com/90061680/221384771-d5c2db05-e761-4d92-8ef4-e01b8aa199b4.png)
+
+```
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
