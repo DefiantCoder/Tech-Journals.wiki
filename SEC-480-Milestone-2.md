@@ -1,3 +1,5 @@
+# SysPrep
+
 * First we will download the iso onto the server by ssh ing into your server
 ```
 ssh root@super19
@@ -78,6 +80,8 @@ Unblock-File .\windows-prep.ps1
 Set-ExecutionPolicy RemoteSigned
 .\windows-prep.ps1
 ```
+
+# DC1 Configuration
 
 ![image](https://user-images.githubusercontent.com/90061680/217560299-b401f129-0b32-4d2e-a04b-3432b47f34ea.png)
 
@@ -164,9 +168,25 @@ Get-DhcpServerInDC
 
 
 
+### Demo Commands
+```
+# On xubuntu-wan
+ip a
+nslookup adam.local
+ping -c 1 480-fw
+nslookup 10.0.17.3
+nslookup dc1
 
-
-
+```
+* dc1
+```
+# on dc1
+ssh adam-adm.lamb.local@10.0.17.4
+whoami
+Get-DnsServerResourceRecord -ZoneName adam.local -RRType A | Format-Table
+Get-DnsServerResourceRecord -ZoneName 17.0.10.in-addr.arpa -RRType PTR | Format-Table
+Get-DhcpServerv4Scope
+```
 
 
 
