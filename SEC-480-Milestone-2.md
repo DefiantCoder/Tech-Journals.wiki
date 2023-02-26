@@ -126,17 +126,39 @@ Add-DNSServerResourceRecordPTR -ZoneName 17.0.10.in-addr.arpa -Name dc1 -PTRDoma
 ![image](https://user-images.githubusercontent.com/90061680/221384771-d5c2db05-e761-4d92-8ef4-e01b8aa199b4.png)
 
 ```
-
+Add-DnsServerForwarder -IPAddress 8.8.8.8 -PassThru
+Test-DnsServer -IPAddress 10.0.17.4 -ZoneName "adam.local"
 ```
 
+![image](https://user-images.githubusercontent.com/90061680/221384901-668da1b1-abd2-4ecd-a341-cb87e8b769db.png)
 
 
+### Enable RDP via Powershell
 
+```
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server'-name "fDenyTSConnections" -Value 0
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
 
+## DHCP Installation and Setup
 
+* Switch to your 
 
+```
+Install-WindowsFeature DHCP -IncludeManagementTools
+netsh dhcp add securitygroups
+Restart-Service dhcpserver
+Add-DHCPServerv4Scope -Name “Scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain adam.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+Add-DhcpServerInDC -DnsName adam.local -IPAddress 10.0.17.4
 
+Restart-Service dhcpserver
 
+Get-DhcpServerv4Scope
+Get-DhcpServerInDC
+```
+
+![image](https://user-images.githubusercontent.com/90061680/221385308-3b52a1cb-ed08-4561-86e1-8deca8998d2a.png)
 
 
 
