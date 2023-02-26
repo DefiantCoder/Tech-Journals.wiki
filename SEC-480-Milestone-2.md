@@ -175,7 +175,7 @@ ip a
 nslookup adam.local
 ping -c 1 480-fw
 nslookup 10.0.17.3
-nslookup dc1
+nslookup dc1-adam
 
 ```
 * dc1
