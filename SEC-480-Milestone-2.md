@@ -104,7 +104,7 @@ Install-ADDSForest -DomainName adam.local -InstallDNS
 
 ```
 New-ADUser -Name adam-adm -AccountPassword(Read-Host -AsSecureString "InputPassword") | Enable-ADAccount
-Add-ADGroupMember -Identity "Domain Admins" -Members adam-adm
+Add-ADGroupMember -Identity "Domain Admins" -Members adam-adm.lamb.local
 ```
 
 ![image](https://user-images.githubusercontent.com/90061680/221383166-b1bac2d3-d9e3-49be-a4ae-94ac05f96a57.png)
