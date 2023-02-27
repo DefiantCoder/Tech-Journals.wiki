@@ -14,6 +14,7 @@ sudo adduser --disabled-password adam-jump
 ```
 
 ## Key based ssh to jump box
+![image](https://user-images.githubusercontent.com/90061680/221635914-a3c60602-97d8-492b-988a-c0ce796fd02d.png)
 
 * By running `ssh-keygen` on rw01 you create your key, you then must transfer this to the desired box for passwordless ssh, this can be done through scp or copy and paste. Next make sure there is ~/.ssh directory with 700 permissions. Make sure to run the command `chown -R jump-adam:jump-adam /home/jump-adam.ssh` to have your jump user own the directory and the file you will make. Next create an authorized_keys file where you will input your public key. It should be given 600 permissions. Now you can cat or copy and paste your pub key into authorized_keys and run the command, `echo "PubkeyAuthentication yes" >> /etc/ssh/sshd_config` before using `systemctl restart sshd` to ready yourself for paswordless sshing
 
