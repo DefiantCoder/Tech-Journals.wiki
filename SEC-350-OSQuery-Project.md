@@ -1,8 +1,12 @@
 ## What is OSQuery
 [osquery](https://osquery.readthedocs.io/en/latest/)
+
 [introsec](https://istrosec.com/blog/osquery/)
+
 [zercurity](https://zercurity.medium.com/what-is-osquery-ea90270d10de)
+
 [OSQuery for Ubuntu](https://hackertarget.com/osquery-linux-tutorial/)
+
 [Local configuration](https://documentation.wazuh.com/current/user-manual/reference/ossec-conf/index.html)
 
 # OSQuery Web01 Installation
