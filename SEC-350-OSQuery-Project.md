@@ -91,7 +91,7 @@ sudo systemctl restart wazuh-agent.service
 
 # OSQuery demonstration
 
-![image](https://user-images.githubusercontent.com/90061680/221468632-3c9070d6-d96a-408b-a2de-930329af9194.png)
+![image](https://user-images.githubusercontent.com/90061680/221616108-388ae268-db00-421b-a918-ec9f06f82ee0.png)
 
 * THe alerts show that the OSQuery is successfully integrated into Wazuh
 
