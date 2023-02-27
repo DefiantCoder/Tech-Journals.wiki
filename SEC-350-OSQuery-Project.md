@@ -92,8 +92,16 @@ sudo systemctl restart wazuh-agent.service
 
 # OSQuery demonstration
 
+![image](https://user-images.githubusercontent.com/90061680/221468632-3c9070d6-d96a-408b-a2de-930329af9194.png)
+
+* THe alerts show that the OSQuery is successfully integrated into Wazuh
+
 # Pros & Cons
 
+* Overall the amount of input required is minimal as OSQuery provides good documentation for setup and even some trial configs to test your setup
+  * OSQuery is already compatible with wazuh with even dedicated settings for integrated use making the experience smooth for a user
+
+* The biggest con is that documentation goes against what we should do when it comes to using systemctl
 
 
 
