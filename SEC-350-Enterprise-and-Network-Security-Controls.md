@@ -58,7 +58,6 @@ ca
 ### Lab 5.1
 [Lab 5.1 Wazuh WAF](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-5.1-Wazuh-WAF)
 ### OSQuery
-[OSQuery Project](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-OSQuery)
 [OSQuery Project](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-OSQuery-Project)
 ### Lab 6.1
 [Port-Forwarding-&-Jump-Boxes](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-6.1-Port-Forwarding-&-Jump-Boxes)
