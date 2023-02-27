@@ -43,11 +43,9 @@ sudo yum install osquery
         "query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",
         "interval": 60
         },
-        "test_file_presence": {
-        "query": "SELECT * FROM file WHERE path = '/home/adam/osquery.txt';",
-        "interval": 30,
-        "description": "osquery.txt test flag file exists."
-        }
+        "processes_binding_to_ports": {
+    	"query": "SELECT DISTINCT [process.name](http://process.name/), listening.port, listening.address, process.pid FROM processes AS process JOIN listening_ports AS listening ON process.pid = listening.pid;",
+    	"interval": 60
     	},
         "high_load_average": {
         "query": "SELECT period, average, '70%' AS 'threshold' FROM load_average WHERE period = '15m' AND average > '0.7';",
@@ -70,7 +68,7 @@ sudo yum install osquery
     }
 }
 ```
-* Citing Reed Simon for "test_file_presence" script
+* Citing Abijah Buttendorf for processes_binding_to_ports script
 
 # OSQuery Wazuh Integration 
 [OSQuery Wazuh Integration Documentation](https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html)
