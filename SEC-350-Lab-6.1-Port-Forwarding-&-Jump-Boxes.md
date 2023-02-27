@@ -24,8 +24,9 @@ sudo adduser --disabled-password adam-jump
 
 ```
 curl -so wazuh-agent-4.3.10.deb https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.3.10-1_amd64.deb
-scp wazuh-agent-4.3.10.deb adam@172.16.50.4:wazuh_installer.deb
+scp -i .ssh/jump-key wazuh-agent-4.3.10.deb jump@10.0.17.112
 ```
+![image](https://user-images.githubusercontent.com/90061680/221640514-98113c99-a1e8-41b2-b159-076dc07cb097.png)
 
 * On jump as your named sudo user run the following to install and start wazuh
 
