@@ -26,7 +26,6 @@ sudo yum install osquery
 ```
 
 # OSQuery Web01Configuration
-[wodle "osquery" Config](https://documentation.wazuh.com/current/user-manual/reference/ossec-conf/wodle-osquery.html)
 * Once the Installation is complete we move onto the setup on web01.
 * We begin with configuring the `/etc/osquery/osquery.conf` file to create a testing script which will be useful for our testing documentation
   * I edited the script as shown below to better suit it to our testing purposes 
