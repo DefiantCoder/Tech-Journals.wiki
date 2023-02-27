@@ -75,6 +75,8 @@ sudo yum install osquery
 # OSQuery Wazuh Integration 
 [OSQuery Wazuh Integration Documentation](https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html)
 
+[wodle "osquery" Config](https://documentation.wazuh.com/current/user-manual/reference/ossec-conf/wodle-osquery.html)
+
 * Before starting Integration make sure to enable Osquery in wazuh by naviating to `settings > modules > Threat Detection & Response` and enabling OSQuery
 
 * Navigate to `var/ossec/etc/ossec.conf` as root and change disabled to no
