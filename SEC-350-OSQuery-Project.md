@@ -103,7 +103,7 @@ sudo systemctl restart wazuh-agent.service
 * The biggest con is that documentation goes against what we should do when it comes to using systemctl
 
 
-[Project Recording](https://drive.google.com/file/d/1B4llUR-0EihzG9iHYKHxUyxxJD5sLBOs/view?usp=share_link)
+## [Project Recording](https://drive.google.com/file/d/1B4llUR-0EihzG9iHYKHxUyxxJD5sLBOs/view?usp=share_link)
 
 
 
