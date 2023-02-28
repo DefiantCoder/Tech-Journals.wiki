@@ -13,6 +13,8 @@
 
 *VyOS 192.168.7.59 login: vyos   your password
 
+administrator@vsphere.local
+
 [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-1)
 
 [Milestone 2](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-2)
