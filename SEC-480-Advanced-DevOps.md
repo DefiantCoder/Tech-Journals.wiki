@@ -13,7 +13,9 @@
 
 *VyOS 192.168.7.59 login: vyos   your password
 
-administrator@vsphere.local
+vsphere username: administrator@vsphere.local
+
+Domain username: adam.lamb-adm
 
 [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-1)
 
