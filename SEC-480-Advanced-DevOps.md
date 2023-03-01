@@ -15,6 +15,7 @@
 
 vsphere username: administrator@vsphere.local
 
+Domain: vcenter01.adam.local
 Domain username: adam.lamb-adm
 
 [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-1)
