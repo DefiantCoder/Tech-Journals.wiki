@@ -7,13 +7,13 @@
 Install-WindowsFeature Adcs-Cert-Authority -IncludeManagementTools
 Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -HashAlgorithmName SHA1
 ```
-![image](https://user-images.githubusercontent.com/90061680/221672730-3f8459ee-728a-4e08-af57-c83729dd89fb.png)
+![image](https://user-images.githubusercontent.com/90061680/222180583-4a5e0f6a-1776-4ee6-a07c-030a09f2cf1e.png)
 
-![image](https://user-images.githubusercontent.com/90061680/221676191-a9bb7be2-cfc7-4248-a07a-5888c091315b.png)
 
 * Once that is done check to see that you have Listeners 
 
-![image](https://user-images.githubusercontent.com/90061680/221678931-21c0a986-68c9-4ec2-b443-15d35e5d5705.png)
+![image](https://user-images.githubusercontent.com/90061680/222180923-7d5444ef-adb0-4246-b907-b335048b9347.png)
+
 
 * Following this Navigate to ADCS in the Server Manager where you will right click and navigate to your Certificate Authority to check for success
 
@@ -62,14 +62,52 @@ Navigate to the `Setting Bar > Administration > Configuration > Active Directory
 
 ![image](https://user-images.githubusercontent.com/90061680/222175547-8bf2a8fe-2677-46be-be9e-33f2f654c8a2.png)
 
+```
+openssl s_client -connect dc1-adam:636 -showcerts
+```
+* unfortunately I was unable to get a successful result from this output so after trying several different methods I relented and decided to use the GUI to install my certificate.
+
+![image](https://user-images.githubusercontent.com/90061680/222187283-757ac9f8-8685-4d9d-aeca-91f2d57b36e1.png)
+
+## Redoing AD CS
+### Step 1 Removing current Creds
+
+* Navigate to remove Roles & Features From the Manage bar and select `Active Directory Certificate Services` and select remove
+
+![image](https://user-images.githubusercontent.com/90061680/222188945-6c2abdda-3e4b-4ee1-8f83-e8bc9758aff0.png)
 
 
+### Step 2 GUI AD CS installation
 
+* To re-add the AD CS go through `Manage > Add Roles & features < Active Directory Certificate Services`
 
+![image](https://user-images.githubusercontent.com/90061680/222189791-8fdec135-aec0-4c36-8e1b-dc4d517204f1.png)
 
+* Once the installation is finished you can configure your AD CS
 
+### AD CS GUI configuration
 
+* Set the CA settings as shown
 
+![image](https://user-images.githubusercontent.com/90061680/222191208-c9f1dafc-1220-42e8-a6ff-62060dee533a.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222191305-5d8ff35f-d592-44c7-915a-4a867be3a74c.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222191351-7d78e0fd-59e4-4f4d-9a3b-ff33bd904382.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222191395-cafdf2fc-ba4b-425f-a3d6-0e6f0acebecf.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222191453-fc1f253d-8b24-4d95-a39b-d8d311a00dd0.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222191632-6cac0c42-4eed-4602-b91f-ef247ceeca6e.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222191705-db31bdc8-fc11-4bfd-8803-94346b7e8bb7.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222191773-e620666a-8e01-48c5-b125-a831a1707f7a.png)
+
+* The final result in `dc1 > Certificate Authority` should look as shown
+
+![image](https://user-images.githubusercontent.com/90061680/222192014-4be0b52b-9808-48a7-833f-fcbc2a0f56ab.png)
 
 
 
