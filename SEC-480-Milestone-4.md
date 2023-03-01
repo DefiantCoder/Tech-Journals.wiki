@@ -1,14 +1,11 @@
 # Acitve Directory LDAPs SSO Provider
-[ADCS installation](https://learn.microsoft.com/en-us/powershell/module/adcsdeployment/install-adcscertificationauthority?view=windowsserver2022-ps)
-  & [Credentials](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/get-credential?view=powershell-7.3)
+ [ADCS Installation & Cert Authority](https://learn.microsoft.com/en-us/powershell/module/adcsdeployment/install-adcscertificationauthority?view=windowsserver2022-ps)
 
 * First navigate to powershell on dc1 and input the following commands to get LDAPS running
 
 ```
-Add-WindowsFeature Adcs-Cert-Authority -IncludeManagementTools
-$c = Get-Credential
-Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -Credential $c -CryptoProviderName "ECDSA_P256#Microsoft Software Key Storage Provider" -KeyLength 256 -HashAlgorithmName SHA256
-y
+Install-WindowsFeature Adcs-Cert-Authority -IncludeManagementTools
+Install-AdcsCertificationAuthority -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -HashAlgorithmName SHA1
 ```
 ![image](https://user-images.githubusercontent.com/90061680/221672730-3f8459ee-728a-4e08-af57-c83729dd89fb.png)
 
@@ -46,12 +43,64 @@ Navigate to the `Setting Bar > Administration > Configuration > Active Directory
 
 ![image](https://user-images.githubusercontent.com/90061680/222170650-50047906-834e-4be8-8ab3-4d42b7ebfb21.png)
 
+* A successful reboot should look like the image below
+
+![image](https://user-images.githubusercontent.com/90061680/222173427-e62cf322-9a80-4aaa-9d3e-f7cadf1fdda2.png)
+
+
 * Navigate to server manager on dc1 then go to `AD DS > (right click)  Active Directory Users and Computers > (right click) adam.local > new > Organizational Unit` & name the OU 480
 ![image](https://user-images.githubusercontent.com/90061680/221740700-8b5bdb4d-785e-4fee-84d6-dbc03c5db72f.png)
 
 * Make two more nested OU's as shown below inside 480
 
 ![image](https://user-images.githubusercontent.com/90061680/222172809-d18aedd3-1bef-4f42-86d9-1d06b1e6b4c8.png)
+
+* In your `ServiceAccounts `OU create a new user called `vcenterldap`
+  * Add a description as shown below for your new `vcenterldap `user
+
+![image](https://user-images.githubusercontent.com/90061680/222174683-9da6e608-d7a8-463c-af9f-e9b8f3fb873c.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222175547-8bf2a8fe-2677-46be-be9e-33f2f654c8a2.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
