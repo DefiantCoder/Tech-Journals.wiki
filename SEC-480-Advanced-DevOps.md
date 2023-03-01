@@ -21,6 +21,8 @@ administrator@vsphere.local
 
 [Milestone 3](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-3-vCenter)
 
+[Milestone 4](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-4)
+
 [VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/VyOS)
 
 
