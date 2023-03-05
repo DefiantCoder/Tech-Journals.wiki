@@ -88,9 +88,15 @@ openssl s_client -connect dc1-adam:636 -showcerts
 
 Navigate to `Settings > Administration > Configuration` and  `Add` and input as shown
 
-![image](https://user-images.githubusercontent.com/90061680/222934289-098a5d97-b88f-4003-86ff-cb6a6d9b3566.png)
+![image](https://user-images.githubusercontent.com/90061680/222942403-79849c2a-aafc-4ca4-9879-994b185b4f73.png)
 
+* Next navigate to `Users & Groups > Groups > Admins`  and add members and configure the user as follows
 
+![image](https://user-images.githubusercontent.com/90061680/222942455-3a183a8c-e2bc-486c-88ae-d63d0115d865.png)
+
+* Log out of vSphere and then login as your **Domain User**
+
+![image](https://user-images.githubusercontent.com/90061680/222942554-82a37ddd-8bc3-4c79-8df9-43e0cb268e1d.png)
 
 
 # Milestone 4.2: Powershell, PowerCLI and Our First Clone
