@@ -11,6 +11,8 @@
 * DNS Suffix: cyber.local
 * PWD: in photos
 
+* to get to powershell in linux use `pwsh`
+
 *VyOS 192.168.7.59 login: vyos   your password
 
 vsphere username: administrator@vsphere.local
