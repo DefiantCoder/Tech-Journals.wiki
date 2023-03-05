@@ -65,50 +65,79 @@ Navigate to the `Setting Bar > Administration > Configuration > Active Directory
 ```
 openssl s_client -connect dc1-adam:636 -showcerts
 ```
-* unfortunately I was unable to get a successful result from this output so after trying several different methods I relented and decided to use the GUI to install my certificate.
+![image](https://user-images.githubusercontent.com/90061680/222933633-9238efba-705c-4a7c-ba57-51ab42d9b43d.png)
 
-![image](https://user-images.githubusercontent.com/90061680/222187283-757ac9f8-8685-4d9d-aeca-91f2d57b36e1.png)
-
-## Redoing AD CS
-### Step 1 Removing current Creds
-
-* Navigate to remove Roles & Features From the Manage bar and select `Active Directory Certificate Services` and select remove
-
-![image](https://user-images.githubusercontent.com/90061680/222188945-6c2abdda-3e4b-4ee1-8f83-e8bc9758aff0.png)
-
-
-### Step 2 GUI AD CS installation
-
-* To re-add the AD CS go through `Manage > Add Roles & features < Active Directory Certificate Services`
-
-![image](https://user-images.githubusercontent.com/90061680/222189791-8fdec135-aec0-4c36-8e1b-dc4d517204f1.png)
-
-* Once the installation is finished you can configure your AD CS
-
-### AD CS GUI configuration
-
-* Set the CA settings as shown
-
-![image](https://user-images.githubusercontent.com/90061680/222191208-c9f1dafc-1220-42e8-a6ff-62060dee533a.png)
-
-![image](https://user-images.githubusercontent.com/90061680/222191305-5d8ff35f-d592-44c7-915a-4a867be3a74c.png)
-
-![image](https://user-images.githubusercontent.com/90061680/222191351-7d78e0fd-59e4-4f4d-9a3b-ff33bd904382.png)
-
-![image](https://user-images.githubusercontent.com/90061680/222191395-cafdf2fc-ba4b-425f-a3d6-0e6f0acebecf.png)
-
-![image](https://user-images.githubusercontent.com/90061680/222191453-fc1f253d-8b24-4d95-a39b-d8d311a00dd0.png)
-
-![image](https://user-images.githubusercontent.com/90061680/222191632-6cac0c42-4eed-4602-b91f-ef247ceeca6e.png)
-
-![image](https://user-images.githubusercontent.com/90061680/222191705-db31bdc8-fc11-4bfd-8803-94346b7e8bb7.png)
-
-![image](https://user-images.githubusercontent.com/90061680/222191773-e620666a-8e01-48c5-b125-a831a1707f7a.png)
+* Copy the certificate and past it into a file called cert.perm
 
 * The final result in `dc1 > Certificate Authority` should look as shown
 
 ![image](https://user-images.githubusercontent.com/90061680/222192014-4be0b52b-9808-48a7-833f-fcbc2a0f56ab.png)
 
+## Moving Users to new OU
+
+* select your domain admin and choose the move option to nest the user in `480 > Accounts`
+
+![image](https://user-images.githubusercontent.com/90061680/222933667-7f46e213-2079-4970-b0e1-527327bb16f7.png)
+
+* Once that is complete add a new group into the 480 > Accounts OU called vcenter-admins and add your domain admin to this group
+  * Make sure to add your Domain Admin to this group which can be done through the users properties or the groups properties
+
+![image](https://user-images.githubusercontent.com/90061680/222933697-b172ab05-b121-4492-bec2-6763997aa11c.png)
+
+## Secondary SSO provider Configuration
+
+Navigate to `Settings > Administration > Configuration` and  `Add` and input as shown
+
+![image](https://user-images.githubusercontent.com/90061680/222934289-098a5d97-b88f-4003-86ff-cb6a6d9b3566.png)
+
+
+
+
+# Milestone 4.2: Powershell, PowerCLI and Our First Clone
+
+## Xubuntu dependencies for powercli and ansible
+
+### Ansible
+
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+
+cat >> ~/.ansible.cfg << EOF                                                               
+[defaults]
+host_key_checking = false
+EOF
+```
+
+### PowerCLI & Powershell Install
+
+```
+sudo snap install powershell --classic
+pwsh
+Write-Host $PSVersionTable
+```
+![image](https://user-images.githubusercontent.com/90061680/222939146-311dbe4b-f923-471e-a808-ddc4fa506c6f.png)
+
+
+```
+Install-Module VMware.PowerCLI -Scope CurrentUser
+Get-Module VMware.PowerCLI -ListAvailable
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+```
+
+* Test Connectivity
+```
+Connect-VIServer -Server 192.168.7.29
+Get-VM
+```
+
+![image](https://user-images.githubusercontent.com/90061680/222939321-9bd8830c-787d-404c-be51-02fbdee61cd1.png)
+
+![image](https://user-images.githubusercontent.com/90061680/222939345-f50b9f68-9775-4f27-9fc4-28cb0e0b140d.png)
 
 
 
@@ -140,5 +169,22 @@ openssl s_client -connect dc1-adam:636 -showcerts
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Reflection:
+
+I ran into a huge difficulty trying to add the second SSO which I now know to be due to a misnamed cert file .perm instead of .pem which caused hours of struggle for a very simple issue. Shout out to Reed Simon for helping me realize the issue.
 
 
