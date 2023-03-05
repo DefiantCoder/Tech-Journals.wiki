@@ -15,7 +15,7 @@
 
 *VyOS 192.168.7.59 login: vyos   your password
 
-vsphere username: administrator@vsphere.local
+vsphere username: administrator@vsphere.local `OR` adam-adm@adam.local
 
 Domain: vcenter01.adam.local
 Domain username: adam.lamb-adm
