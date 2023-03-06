@@ -129,13 +129,13 @@ set zone-policy zone WAN interface 'eth0'
 ### Main Setup
 ```
 set service ssh listen-address '0.0.0.0'
-set interfaces ethernet eth0 address '10.0.17.127/24'
+set interfaces ethernet eth0 address '10.0.17.112/24'
 ```
 
 ### Traveler config
 ```
 wget -O vyos_config "https://raw.githubusercontent.com/ChampPG/Tech-Journals/main/SEC-350/Assessment%20Prep/vyos_config"
-scp vyos_config vyos@10.0.17.127:
+scp vyos_config vyos@10.0.17.112:
 ```
 ### load config
 ```
@@ -335,7 +335,7 @@ set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
 set firewall name WAN-to-DMZ rule 20 destination port '22'
 set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
 ```
-## Traveler (10.0.17.27)
+## Traveler (10.0.17.12)
 ### User & hostname
 ```
 $Password = Read-Host -AsSecureString
