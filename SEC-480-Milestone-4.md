@@ -135,25 +135,68 @@ Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
 Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 ```
 
-* Test Connectivity
+* Test Connectivity With either method
 ```
 Connect-VIServer -Server 192.168.7.29
 Get-VM
 ```
+```
+$vcenter="vcenter.adam.local"
+Connect-VIServer -Server $vcenter
+```
 
 ![image](https://user-images.githubusercontent.com/90061680/222939321-9bd8830c-787d-404c-be51-02fbdee61cd1.png)
 
-![image](https://user-images.githubusercontent.com/90061680/222939345-f50b9f68-9775-4f27-9fc4-28cb0e0b140d.png)
+![image](https://user-images.githubusercontent.com/90061680/222992485-4eab4e5f-2939-45b6-86e3-4198aa2dc5e9.png)
 
 
+```
+Get-VM
+$vm = Get-VM -Name dc1
+$vm
+```
+![image](https://user-images.githubusercontent.com/90061680/222992580-c1bd6359-5dd2-4c5a-b290-4b72d3767d2e.png)
 
+### Make a Base Snapshot from VM using CLI & make Standalone VM
 
+```
+$snapshot = Get-Snapshot -VM $vm -Name "Base"
+Get-VMHost
+$vmhost = Get-VMHost -Name "192.168.7.29"
+$vmhost
+Get-DataStore
+$ds = Get-DataStore -Name "datastore1-super1"
+$ds
+```
+![image](https://user-images.githubusercontent.com/90061680/222992881-40ad6732-3f0a-4822-9aa0-8b747eb4a3be.png)
 
+* Creates Linked Clone
 
+```
+$linkedClone = "{0}.linked" -f $vm.name
+$linkedClone
+$linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+```
+![image](https://user-images.githubusercontent.com/90061680/222994096-e7c9651f-5696-43e3-b43f-c7248b7a8952.png)
 
+* Creates New Independent vm from the Linked Clone
 
+```
+$newvm = New-VM -Name "server.2019.gui.base" -VM $linkedVM -VMHost $vmhost -Datastore $ds
+$newvm
+$newvm | New-Snapshot -Name "Base"
+```
+![image](https://user-images.githubusercontent.com/90061680/222994440-5bc4671d-9f7f-4ec8-983e-4ecee258eecf.png)
 
+```
+Get-VM
+$linkedvm | Remove-VM
+Get-VM
+```
 
+![image](https://user-images.githubusercontent.com/90061680/222994488-ef2b8950-8561-42d0-bfe4-71aef0f80fb2.png)
+
+[cloner.ps1](https://github.com/DefiantCoder/Tech-Journals/blob/main/480/cloner.ps1)
 
 
 
