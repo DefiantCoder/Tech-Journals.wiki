@@ -1,4 +1,6 @@
-Firewall Config
+Firewall Config fw01
+
+* Deliverable 1 [ fw config code](https://github.com/DefiantCoder/Tech-Journals/tree/main/SEC350)
 ```
 show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
 ```
@@ -120,3 +122,35 @@ set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'
 set zone-policy zone WAN interface 'eth0'
 
 ```
+
+* Deliverable 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
