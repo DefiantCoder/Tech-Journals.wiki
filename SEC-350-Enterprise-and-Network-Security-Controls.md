@@ -3,12 +3,12 @@
 
 ![SEC-350_AL_Network](https://user-images.githubusercontent.com/90061680/215383888-8a5d7501-efa9-4afb-be7d-7be0d61da52a.jpg)
 
-fw01:
+edge01 / fw01:
  * WAN/24: 10.0.17.112
  * DMZ/29: 172.16.50.2
  * LAN/24: 172.16.150.2
 
-web01:
+nginx:
  * DMZ/29: 172.16.50.3
 
 log01:
@@ -17,7 +17,7 @@ log01:
 jump:
  * DMZ/29: 172.16.50.4
 
-rw01:
+traveler:
  * WAN/24: 10.0.17.12
 
 wks01: 
