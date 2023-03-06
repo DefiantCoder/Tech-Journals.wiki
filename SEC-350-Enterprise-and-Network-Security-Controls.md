@@ -61,3 +61,6 @@ ca
 [OSQuery Project](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-OSQuery-Project)
 ### Lab 6.1
 [Port-Forwarding-&-Jump-Boxes](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-6.1-Port-Forwarding-&-Jump-Boxes)
+
+### Assessment Prep
+[SEC-350-Assessment-Prep](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Assessment-Prep)
