@@ -352,6 +352,180 @@ Rename-Computer -NewName "traveler-adam" -Restart
 Get-Netadapter
 New-NetIPAddress -InterfaceIndex <IfIndex> -IPAddress 10.0.17.12 -PrefixLength 24 -DefaultGateway 10.0.17.2
 ```
+* IP: 19.9.17.12
+  * Subnet /24
+  * Default Gateway: 10.0.17.2
+  * DNS: 10.0.17.2
+
+* Run as Admin:
+```
+# Install OpenSSH , does not install if "ssh" folder exists
+if (!(Test-Path "C:\ProgramData\ssh\ssh_host_rsa_key")) {
+    Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+}
+
+# Start now and on startup
+Start-Service sshd
+Set-Service -Name sshd -StartupType Automatic
+```
+
+* Run as User:
+```
+# Generate Keys
+ssh-keygen.exe -f .\ssh-keys 
+```
+
+* MGMT pass keys to jump
+```
+#!/bin/bash
+WINDOWSUSER="adam"
+WINDOWSIP="10.0.17.12"
+JUMPUSER="adam-jump"
+JUMPIP="172.16.50.4"
+
+sftp $WINDOWSUSER@$WINDOWSIP:ssh-keys.pub
+scp ssh-keys.pub adam@$JUMPIP:travel.pub
+
+ssh paul@$JUMPIP <<END
+  sudo -i
+  cat /home/adam/travel.pub >> /home/$JUMPUSER/.ssh/authorized_keys
+END
+```
+
+## NGINX (172.16.50.3)
+### User and Hostname Setup:
+```
+sudo adduser adam
+sudo usermod -aG sudo adam
+sudo hostnamectl set-hostname nginx-adam
+
+sudo reboot
+sudo deluser champuser
+```
+### Network Setup:
+```
+#Set Networking
+
+# If nmtui
+nmtui
+#Address = 172.16.50.3
+#Gateway = 172.16.50.2
+#DNS Server = 172.16.50.2
+
+# If Netplan
+/bin/cat << EOM >/etc/netplan/00-installer-config.yaml
+  network:
+    ethernets:
+      <adapter>:
+        addresses: [172.16.50.3/29]
+        gateway4: 172.16.50.2
+        namerservers:
+          addresses: [172.16.50.2]
+    version: 2
+EOM
+
+sudo netplan try
+```
+### Nginx Service Setup:
+```
+sudo apt update
+sudo apt install nginx -y
+
+cd /var/www/html
+touch index.html
+
+/bin/cat << EOM >index.html
+  Paul Gleason nginx
+EOM
+
+sudo systemctl enable nginx
+sudo systemctl start nginx
+sudo systemctl status nginx
+```
+
+### Wazuh Agent Setup:
+* MGMT
+```
+scp wazuh-agent-4.3.10.deb adam@172.16.50.3:
+```
+On NGINX
+```
+sudo WAZUH_MAsudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='linux' dpkg -i ./wazuh-agent-4.3.10.deb
+sudo systemctl daemon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+```
+
+## DHCP (172.16.150.5)
+### User and Hostname Setup:
+```
+sudo adduser adam
+sudo usermod -aG sudo adam
+sudo hostnamectl set-hostname dhcp-adam
+
+sudo reboot
+sudo deluser champuser
+```
+
+### Network Setup:
+```
+#Set Networking
+
+# If nmtui
+nmtui
+#Address = 172.16.150.5
+#Gateway = 172.16.150.2
+#DNS Server = 172.16.150.2
+
+# If Netplan
+/bin/cat << EOM >/etc/netplan/00-installer-config.yaml
+  network:
+    ethernets:
+      <adapter>:
+        addresses: [172.16.150.5/24]
+        gateway4: 172.16.150.2
+        namerservers:
+          addresses: [172.16.150.2]
+    version: 2
+EOM
+
+sudo netplan try
+```
+### DHCP Setup:
+```
+sudo apt update
+sudo apt install isc-dhcp-server -y
+
+cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.backup
+
+FILE="/etc/dhcp/dhcpd.conf"
+/bin/cat << EOM >$FILE
+subnet 172.16.150.0 netmask 255.255.255.0 {
+    option routers 172.16.150.2;
+    option subnet-mask 255.255.255.0;
+    option domain-name-servers 172.16.150.2;
+    range 172.16.150.100 172.16.150.150;
+    default-lease-time 3600;
+    max-lease-time 14400;
+}
+EOM
+
+systemctl enable isc-dhcp-server
+systemctl start isc-dhcp-server
+systemctl status isc-dhcp-server
+```
+### Wazuh Agent Setup:
+* MGMT
+```
+scp wazuh-agent-4.3.10.deb adam@172.16.150.5:
+```
+* NGINX
+```
+sudo WAZUH_MAsudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='linux' dpkg -i ./wazuh-agent-4.3.10.deb
+sudo systemctl daemon-reload
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+```
 
 ```
 ```
@@ -370,11 +544,6 @@ New-NetIPAddress -InterfaceIndex <IfIndex> -IPAddress 10.0.17.12 -PrefixLength 2
 
 ```
 ```
-
-```
-```
-
-
 
 
 
