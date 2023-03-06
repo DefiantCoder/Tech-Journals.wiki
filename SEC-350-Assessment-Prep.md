@@ -339,7 +339,7 @@ set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
 ### User & hostname
 ```
 $Password = Read-Host -AsSecureString
-New-LocalUser "paul" -Password $Password -FullName "adam" -Description "Hello"
+New-LocalUser "adam" -Password $Password -FullName "adam" -Description "Hello"
 Add-LocalGroupMember -Group "Administrators" -Member "adam"
 
 Rename-Computer -NewName "traveler-adam" -Restart
@@ -386,7 +386,7 @@ JUMPIP="172.16.50.4"
 sftp $WINDOWSUSER@$WINDOWSIP:ssh-keys.pub
 scp ssh-keys.pub adam@$JUMPIP:travel.pub
 
-ssh paul@$JUMPIP <<END
+ssh adam@$JUMPIP <<END
   sudo -i
   cat /home/adam/travel.pub >> /home/$JUMPUSER/.ssh/authorized_keys
 END
@@ -435,7 +435,7 @@ cd /var/www/html
 touch index.html
 
 /bin/cat << EOM >index.html
-  Paul Gleason nginx
+  Adam L nginx
 EOM
 
 sudo systemctl enable nginx
