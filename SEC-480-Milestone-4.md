@@ -198,21 +198,48 @@ Get-VM
 
 [cloner.ps1](https://github.com/DefiantCoder/Tech-Journals/blob/main/480/cloner.ps1)
 
+* Cloner.ps1 in action
+![image](https://user-images.githubusercontent.com/90061680/222999719-6289ae72-ccb5-4177-8d61-b6b9a94a08eb.png)
+
+# Milestone 4.3 Ubuntu Server Base VN & Linked Clone
+
+* In vSphere
+
+* In your 480-Devops create two VM & Template Folders `PROD `& `BASEVM`
+![image](https://user-images.githubusercontent.com/90061680/223001980-17e849d5-85a9-4e60-8aed-9e8684e6eec3.png)
+
+* Organize your VM's as shown
+
+![image](https://user-images.githubusercontent.com/90061680/223002262-a36db291-29fd-4ca3-8c80-546c973353d2.png)
 
 
+## Create Ubuntu Server
+
+https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
+
+### Download ISO
+
+![image](https://user-images.githubusercontent.com/90061680/223013310-70fd6a66-bddb-419f-8a29-b54ed21ab844.png)
+
+### Create Xubuntu base
+* virtual machines > Create VM 
+  * Configure as shown 
+
+![image](https://user-images.githubusercontent.com/90061680/223014063-6a3ecd6f-fdfb-4c08-80ab-1f590edabb9e.png)
+
+![image](https://user-images.githubusercontent.com/90061680/223014475-0868de15-b3e5-49b1-a818-9b4edbb54256.png)
+
+![image](https://user-images.githubusercontent.com/90061680/223014511-17c6e1dc-729f-41ac-9759-44d99fff8e2f.png)
 
 
+* Power on your xubuntu server and launch it
+  * Choose defaults for setup 
 
+* Creat a rangeuser
 
+![image](https://user-images.githubusercontent.com/90061680/223015302-c820046a-744a-44cf-96c2-9705186594d0.png)
 
-
-
-
-
-
-
-
-
+* install OpenSSH
 
 
 
