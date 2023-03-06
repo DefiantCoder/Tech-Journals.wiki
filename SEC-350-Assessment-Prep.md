@@ -126,24 +126,25 @@ set zone-policy zone WAN interface 'eth0'
 * Deliverable 2
 
 
-
+### Main Setup
 ```
 set service ssh listen-address '0.0.0.0'
 set interfaces ethernet eth0 address '10.0.17.127/24'
 ```
 
+### Traveler config
 ```
 wget -O vyos_config "https://raw.githubusercontent.com/ChampPG/Tech-Journals/main/SEC-350/Assessment%20Prep/vyos_config"
 scp vyos_config vyos@10.0.17.127:
 ```
-
+### load config
 ```
 configure
 load vyos_config
 commit
 save
 ```
-
+### SSH, Hostname, Route, and Server name
 ```
 set system host-name 'edge01-adam'
 set system name-server '10.0.17.2'
@@ -333,6 +334,35 @@ set firewall name WAN-to-DMZ rule 20 description 'Allow SSH from WAN to DMZ'
 set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
 set firewall name WAN-to-DMZ rule 20 destination port '22'
 set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
+```
+## Traveler (10.0.17.27)
+### User & hostname
+```
+$Password = Read-Host -AsSecureString
+New-LocalUser "paul" -Password $Password -FullName "adam" -Description "Hello"
+Add-LocalGroupMember -Group "Administrators" -Member "adam"
+
+Rename-Computer -NewName "traveler-adam" -Restart
+```
+### Network Config
+```
+#SET Network
+
+# look at what the ifIndex is
+Get-Netadapter
+New-NetIPAddress -InterfaceIndex <IfIndex> -IPAddress 10.0.17.12 -PrefixLength 24 -DefaultGateway 10.0.17.2
+```
+
+```
+```
+
+```
+```
+
+```
+```
+
+```
 ```
 
 ```
