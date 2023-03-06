@@ -1,6 +1,7 @@
 Firewall Config
-
-
+```
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+```
 ```
 set firewall name DMZ-toWAN rule 1 action 'accept'
 set firewall name DMZ-toWAN rule 1 state established 'enable'
