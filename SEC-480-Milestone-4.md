@@ -67,7 +67,7 @@ openssl s_client -connect dc1-adam:636 -showcerts
 ```
 ![image](https://user-images.githubusercontent.com/90061680/222933633-9238efba-705c-4a7c-ba57-51ab42d9b43d.png)
 
-* Copy the certificate and past it into a file called cert.perm
+* Copy the certificate and past it into a file called cert.pem
 
 * The final result in `dc1 > Certificate Authority` should look as shown
 
@@ -283,6 +283,9 @@ use * ./cloner.ps1 to create awx from your xubuntu-base
 ![image](https://user-images.githubusercontent.com/90061680/223302886-2fa68357-530e-4c33-a50b-1b4cd0935486.png)
 
 * Set awx to 480-WAN
+```
+Get-NetworkAdapter awx
+```
 
 ![image](https://user-images.githubusercontent.com/90061680/223303706-24d699bf-476e-481e-adf6-e124b06dbbd6.png)
 
