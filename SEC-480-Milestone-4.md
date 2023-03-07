@@ -256,17 +256,35 @@ sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
 sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 ```
 
+![image](https://user-images.githubusercontent.com/90061680/223300862-a5dfc759-0743-4470-b499-5ccae9004c7e.png)
+
+
 * Next Run the following script 
 ```
 sudo -i
 wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh
+
+chmod +x ./ubuntu-server.sh
+sudo ./ubuntu-server.sh
 ```
+* Restart your host and remove the iso from the cd port, Take a snapshot, and move the vm to the base folder
+
+* On xubuntu-wan
+
+```
+pwsh
+$vcenter="vcenter.adam.local"
+Connect-VIServer -server $vcenter
+Get-VM
+```
+use * ./cloner.ps1 to create awx from your xubuntu-base
 
 
+![image](https://user-images.githubusercontent.com/90061680/223302886-2fa68357-530e-4c33-a50b-1b4cd0935486.png)
 
+* Set awx to 480-WAN
 
-
-
+![image](https://user-images.githubusercontent.com/90061680/223303706-24d699bf-476e-481e-adf6-e124b06dbbd6.png)
 
 
 
