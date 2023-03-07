@@ -241,7 +241,26 @@ https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 
 * install OpenSSH
 
+![image](https://user-images.githubusercontent.com/90061680/223015407-a9e2e08d-1430-4b30-aae5-0d24cdfd1934.png)
 
+![image](https://user-images.githubusercontent.com/90061680/223015500-ff0199b6-b504-42d9-a7b4-17912fc8790a.png)
+
+* Reboot once install is complete
+
+![image](https://user-images.githubusercontent.com/90061680/223015567-9533eb03-a2f2-44b6-b0e7-0c61b77e219a.png)
+
+* Once you are in make sure to disable IPv6 using the following
+```
+sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
+sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
+sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
+```
+
+* Next Run the following script 
+```
+sudo -i
+wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh
+```
 
 
 
