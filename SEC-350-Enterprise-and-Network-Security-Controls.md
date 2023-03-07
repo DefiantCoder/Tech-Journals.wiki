@@ -11,7 +11,7 @@ edge01 / fw01:
 nginx:
  * DMZ/29: 172.16.50.3
 
-log01:
+dhcp / log01:
  * DMZ/29: 172.16.50.5
 
 jump:
