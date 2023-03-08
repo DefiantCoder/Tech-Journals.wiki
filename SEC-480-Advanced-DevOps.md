@@ -30,6 +30,8 @@ xubuntu-base: rangeuser
 
 [Milestone 4](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-4)
 
+[Milestone 5](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-480-Milestone-5-Powershell-Module)
+
 [VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/VyOS)
 
 
