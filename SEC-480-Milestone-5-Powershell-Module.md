@@ -25,13 +25,36 @@ sudo snap install code --classic
 
 
 
+```
+/home/user/Tech-Journals/480/480-utils
+```
+
+```
+New-ModuleManifest -Path .\480-utils.psd1 -Author 'adam' -CompanyName 'Adam Cyber' -RootModule '480-utils.psm1' -Description 'vsphere automation module for 480-DevSecOps'
+
+touch 480-utils.psm1
+
+code .
+```
+
+![image](https://user-images.githubusercontent.com/90061680/226919536-08546768-6162-4985-8c57-e5dcabeb8260.png)
 
 
+```
+cd modules
+$profile
+code $profile
+```
 
+* add the following code
 
+```
+$env:PSModulePath = $env:PSModulePath + ":/home/user/Tech-Journals/480/modules"
+```
 
+```
 
-
+```
 
 
 
