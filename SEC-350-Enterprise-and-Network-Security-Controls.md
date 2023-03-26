@@ -47,6 +47,7 @@
 [SEC-350-Assessment-Prep](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Assessment-Prep)
 
 ### Lab 9.1
+[Lab 9.1 RDP over SSH](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-9.1-----*-RDP-over-SSH-*)
 
 ###  Lab 10.1
  
