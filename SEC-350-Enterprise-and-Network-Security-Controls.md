@@ -1,7 +1,7 @@
 ### [Home](https://github.com/DefiantCoder/Tech-Journals/wiki)
 # SEC-350: Enterprise and Network Security Controls
 
-![SEC-350_AL_Network](https://user-images.githubusercontent.com/90061680/215383888-8a5d7501-efa9-4afb-be7d-7be0d61da52a.jpg)
+
 
 edge01 / fw01:
  * WAN/24: 10.0.17.112
@@ -64,3 +64,14 @@ ca
 
 ### Assessment Prep
 [SEC-350-Assessment-Prep](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Assessment-Prep)
+
+
+
+
+
+
+
+
+# Old Network
+
+![SEC-350_AL_Network](https://user-images.githubusercontent.com/90061680/215383888-8a5d7501-efa9-4afb-be7d-7be0d61da52a.jpg)
