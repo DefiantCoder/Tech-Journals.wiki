@@ -65,7 +65,19 @@ ca
 ### Assessment Prep
 [SEC-350-Assessment-Prep](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Assessment-Prep)
 
+### 
 
+### 
+
+### 
+
+### 
+
+### 
+
+### 
+
+### 
 
 
 
