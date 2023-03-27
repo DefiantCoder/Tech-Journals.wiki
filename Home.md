@@ -108,5 +108,7 @@
 
 * [Unbuntu set Hostname](https://github.com/DefiantCoder/Tech-Journals/wiki/Unbuntu-set-Hostname)
 
+* [Ubuntu-Passwordless-SSH](https://github.com/DefiantCoder/Tech-Journals/wiki/Ubuntu-Passwordless-SSH)
+
 ### VyOS
 * [VyOS](https://github.com/DefiantCoder/Tech-Journals/wiki/VyOS)
