@@ -49,6 +49,7 @@
 ### Lab 9.1
 [Lab 9.1 RDP over SSH](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-9.1-----*-RDP-over-SSH-*)
 
+[Project-2-VPN](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Project-2-VPN)
 ###  Lab 10.1
  
 ###  Lab 11.1
