@@ -52,13 +52,50 @@ code $profile
 $env:PSModulePath = $env:PSModulePath + ":/home/user/Tech-Journals/480/modules"
 ```
 
+![image](https://user-images.githubusercontent.com/90061680/230090883-d1f884e1-0982-4bc7-babd-1c6fbc1b9831.png)
+
+* Add the following to 480-utils.psm1
+```
+function 480Connect([string] $server){
+    $conn = $global:DefaultVIServer
+    #are we already connected
+    if ($conn){
+        $msg = 'Already Connected to: {0}' -f $conn
+
+        Write-Host -ForegroundColor Green $msg
+    }
+    else{
+        $conn = Connect-VIServer -Server $server
+        #if this fails, let Connect-VIServer handle the encryption
+    }
+}
+```
+* Run the following to check for success
+
+```
+Import-Module '480-utils' -Force
+480Connect -server 'vcenter.adam.local'
+
+480Connect -server 'vcenter.adam.local'
+480Banner
 ```
 
+![image](https://user-images.githubusercontent.com/90061680/230092419-e9c993a8-74a6-49a9-87af-f9950ec962cf.png)
+
+* Make the following files
+
+```
+touch 480driver.ps1
+touch 480.json
 ```
 
+* In 480driver.ps1 input the following
 
-
-
+```
+Import-Module '480-utils' -Force
+#Call the banner function
+480Banner
+```
 
 
 
