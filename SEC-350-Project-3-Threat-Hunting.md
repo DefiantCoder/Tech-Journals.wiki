@@ -1,8 +1,6 @@
 # Threat actor & TTPs
 * APT 28: Fancy Bear - 
 
-Introduce your threat actor and the specific TTPs you are looking for.  Who are they and what is their attribution and motivation.  Provide an overview of a specific incident attributed to this attacker. (5 Points)
-
 - Attributed to Russia's GRU (General Staff Main Intelligence Directorate) they are attributed with compromising the Hillary Campaign, the Democratic National Committee, and the Democratic Congressional Campaign Committee in 2016 which used spear phishing. Their goals are to benefit Russian interests and weaken opposition, including the United States. The Attack exfiltrated large volumes of data from the DNC and began in 2015 carrying through to late 2016.
 
 - The TTP's I will be search for are known malicious domains used by APT28 by adding them to Wazuh's monitored domains list, use the FIM scan to search for known malware signatures. 
