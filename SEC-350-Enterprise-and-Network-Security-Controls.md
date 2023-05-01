@@ -52,11 +52,8 @@
 [Project-2-VPN](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Project-2-VPN)
 ###  Lab 10.1
  [Lab-10.1-Wazuh-Windows-Logging](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-10.1-Wazuh-Windows-Logging)
-###  Lab 11.1
 
-###  Lab 12.1
-
-###  Lab 13.1
+### [Project 3 Threat Hunting](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Project-3-Threat-Hunting)
 
 
 
