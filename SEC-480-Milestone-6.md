@@ -32,8 +32,36 @@ ansible vyos -m ping -i inventories/fw-blue1-vars.txt --user vyos --ask-pass
 ```
 ![image](https://user-images.githubusercontent.com/90061680/235428768-535d0bee-f87a-4803-b13a-0b26f45a3ae7.png)
 
+```
+# This playbook performs the initial configuration of the bluex-fw
+- name: vyos network config
+  hosts: vyos
+  vars_prompt:
+  - name: password
+    prompt: enter your new vyos password
+    private: true
+  tasks:
+    - name: set the password hash fact
+      set_fact:
+        password_hash: "{{ password | password_hash('sha512') }}"
+    - name: load vyos config from template
+      become: yes
+      template:
+        src: config.boot.j2
+        dest: /config/config.boot
+        mode: "0775"
+        owner: root
+        group: vyattacfg
+    - name: bounce and end
+      become: yes
+      shell: nohup bash -c "/usr/bin/sleep 5 && /usr/sbin/shutdown -r now" &
+      ignore_errors: yes
 
+```
 
+```
+ansible-playbook -i ansible/inventories/fw-blue1-vars.txt --user vyos --ask-pass ansible/vyos-config.yml
+```
 
 
 
