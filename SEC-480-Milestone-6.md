@@ -63,6 +63,113 @@ ansible vyos -m ping -i inventories/fw-blue1-vars.txt --user vyos --ask-pass
 ansible-playbook -i ansible/inventories/fw-blue1-vars.txt --user vyos --ask-pass ansible/vyos-config.yml
 ```
 
+![image](https://user-images.githubusercontent.com/90061680/235431650-0973c9b3-30aa-4712-b582-40dd5017173f.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
+interfaces {
+    ethernet eth0 {
+        address {{ wan_ip }}/24
+    }
+    ethernet eth1 {
+        address {{ lan_ip }}/24
+    }
+    loopback lo {
+
+    }
+}
+nat {
+    source {
+        rule 10 {
+            outbound-interface eth0
+            source {
+                address {{ lan }}
+            }
+            translation {
+                address masquerade
+            }
+        }
+    }
+}
+protcols {
+    static {
+        route 0.0.0.0/0 {
+            next-hop {{ gateway }} {
+            }
+        }
+    }
+}
+service {
+    dns {
+        forwarding {
+            allow-from {{ lan }}
+            listen-address {{ lan_ip }}
+            name-server {{ name_server }}
+            system
+        }
+    }
+    ssh {
+        listen-address 0.0.0.0
+    }
+}
+system {
+    config-management {
+        commit-revisions 100
+    }
+    conntrack {
+        modules {
+            ftp
+            h323
+            nfs
+            pptp
+            sip
+            sqlnet
+            tftp
+        }
+    }
+    console {
+        device ttyS0 {
+            speed 115200
+        }
+    }
+    host-name {{ hostname }}
+    login {
+        user vyos {
+            authentication {
+                encrypted-password {{ password_hash }}
+                plaintext-password ""
+            }
+        }
+    }
+    name-server {{ name_server }}
+    ntp {
+        server 0.pool.ntp.org {
+        }
+        server 1.pool.ntp.org {
+        }
+        server 2.pool.ntp.org {
+        }
+    }
+}
+```
+
+
+
+
+
 
 
 Reflection: I had difficulties in creating the portgroup part of 480 utils and ultimately decided to scrap it for time reasons, a minor difficulty I had was forgetting my dns records which I had to go back and configure for blue fw. this lab was a great way to increase my experience with ansible something i'm sure I will use in the future.
