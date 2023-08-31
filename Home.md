@@ -3,10 +3,14 @@
 
 ## Class Journals
 ### Year 3 Fall
-[SEC-440]
-[SYS-350]
-[SEC-345]
-[FOR-120]
+[SEC-440 Systems Security](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Systems-Security)
+
+[SYS-350 Enterprise Virtualization](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS%E2%80%90350-Enterprise-Virtualization)
+
+[SEC-345 Information Assurance](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90345-Information-Assurance)
+
+[FOR-120 Intro to Digital Forensics Analysis](https://github.com/DefiantCoder/Tech-Journals/wiki/FOR%E2%80%90120-Intro-to-Digital-Forensics-Analysis)
+
 ### Year 2 Spring
 [SEC-350 Enterprise and Network Security Controls](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Enterprise-and-Network-Security-Controls)
 
