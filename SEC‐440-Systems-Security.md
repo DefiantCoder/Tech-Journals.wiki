@@ -1,39 +1,23 @@
 ### [Home](https://github.com/DefiantCoder/Tech-Journals/wiki)
 ----------------------------------------------------------------------
 
-* xubuntu-wan(wan)/24 - 10.0.17.49
-
-* vyos1-eth0(wan)/24  - 10.0.17.19 
-
-* vyos01-eth1(lan)/24  - 10.0.5.2/24
-
-* vyos2-eth0(wan)/24  - 10.0.17.79 
-
-* vyos2-eth1 (lan)/24  - 10.0.5.3/24
-
-* Virtual IP(wan)/24  - 10.0.17.109
-
-* Virtual IP(lan)/24  - 10.0.5.1 
-
-* web01(lan)/24  - 10.0.5.100 
-
-* web02(lan)/24  - 10.0.5.101 
-
-* xubuntu-lan(lan)/24  - 10.0.5.6 
-
-* mgmt01(lan)/24  - 10.0.5.5 
-
-* wks1(lan)  - range(.150-.200)
-
-* fs01(lan)/24  - 10.0.5.7 
-
-* vridfor vyos-eth0  - 159 
-
-* vrrp groupfor vyos-eth0  - wangroup9 
-
-
-
-
+| Network  | Address |
+| ------------- | ------------- |
+|  xubuntu-wan(wan)/24 |  10.0.17.49 |
+| vyos1-eth0(wan)/24  |  10.0.17.19 |
+|  vyos01-eth1(lan)/24 |  10.0.5.2/24 |
+|  vyos2-eth0(wan)/24 | 10.0.17.79   |
+| vyos2-eth1 (lan)/24  | 10.0.5.3/24 |
+| Virtual IP(wan)/24  |  10.0.17.109 |
+| Virtual IP(lan)/24  | 10.0.5.1  |
+| web01(lan)/24  | 10.0.5.100   |
+|  web02(lan)/24 | 10.0.5.101   |
+|  xubuntu-lan(lan)/24 | 10.0.5.6   |
+| mgmt01(lan)/24  | 10.0.5.5   |
+| wks1(lan)  | range(.150-.200)  |
+| fs01(lan)/24  |  10.0.5.7  |
+| vrid for vyos-eth0  |  159  |
+| vrrp groupfor vyos-eth0  | wangroup9   |
 
 
 
