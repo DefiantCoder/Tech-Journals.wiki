@@ -16,6 +16,13 @@ exit
 ```
 exit discard
 ```
+## Add User
+
+```
+configure
+set system login user [username] full-name ["full name"]
+set system login user [username] authentication plaintext-password [password]
+```
 
 ## Setting Hostname
 
