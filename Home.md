@@ -85,7 +85,7 @@
 
 * [Add Domain Admin in Windows](https://github.com/DefiantCoder/Tech-Journals/wiki/Add-Domain-Admin-Windows)
 
-*[Deleting a Protect object from accidental deletion item](https://github.com/DefiantCoder/Tech-Journals/wiki/Deleting-a-Protect-object-from-accidental-deletion-item)
+* [Deleting a Protect object from accidental deletion item](https://github.com/DefiantCoder/Tech-Journals/wiki/Deleting-a-Protect-object-from-accidental-deletion-item)
 
 * [Download-long-command-(Installing-Chrome-Example)](https://github.com/DefiantCoder/Tech-Journals/wiki/Download-long-comman-(Installing-Chrome-Example))
 
