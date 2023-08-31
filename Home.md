@@ -2,6 +2,11 @@
 
 
 ## Class Journals
+### Year 3 Fall
+[SEC-440]
+[SYS-350]
+[SEC-345]
+[FOR-120]
 ### Year 2 Spring
 [SEC-350 Enterprise and Network Security Controls](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Enterprise-and-Network-Security-Controls)
 
