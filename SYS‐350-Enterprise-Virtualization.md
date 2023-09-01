@@ -7,7 +7,7 @@
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/a32c131b-4857-4049-b520-0c2a69979d8b)
 
-
+### [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS%E2%80%90350-Milestone-1)
 
 
 
