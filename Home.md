@@ -46,7 +46,7 @@
 
 * [Linux](https://github.com/DefiantCoder/Tech-Journals/wiki/Linux)
 
-*[Github Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Github Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ### VM's
 
