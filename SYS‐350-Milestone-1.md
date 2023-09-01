@@ -67,6 +67,9 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/860043dd-e816-439c-8c11-4e00cd926a46)
 
+* the ip is different and it's all PAULS FAULT!!!!!!!!!
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/eae7fa2c-2f22-41bd-992a-3a99f322e2bc)
 
 
 
