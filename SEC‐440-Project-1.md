@@ -18,7 +18,6 @@ set interfaces ethernet eth1 address 10.0.5.2/24
 ## Vyos 2 Config
 
 ```
-```
 configure 
 set system login user vyos authentication plaintext-password [password]
 set system login user [adam-adm]
