@@ -16,6 +16,9 @@ sudo usermod -aG wheel <username>
 sudo adduser <username>
 sudo usermod -aG sudo <username>
 
+# Change password
+sudo passwd <username>
+
 ```
 
 ## Ubuntu
