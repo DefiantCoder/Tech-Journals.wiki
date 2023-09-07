@@ -30,7 +30,20 @@ save
 
 ## Xubuntu-wan Config
 
+```
+sudo adduser adam-adm
+sudo usermod -aG sudo adam-adm
+sudo passwd champuser
+```
+
 ## Xubuntu-lan Config
+
+```
+sudo adduser adam-adm
+sudo usermod -aG sudo adam-adm
+sudo passwd champuser
+
+```
 
 ## Web01 Config
 
