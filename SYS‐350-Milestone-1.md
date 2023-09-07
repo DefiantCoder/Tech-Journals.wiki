@@ -1,4 +1,4 @@
-[SEC-350](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS%E2%80%90350-Enterprise-Virtualization)
+[SYS-350](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS%E2%80%90350-Enterprise-Virtualization)
 
 # ESXi Installation
 
