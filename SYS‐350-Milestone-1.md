@@ -82,7 +82,7 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 # Reflection
 =================================
-* I ran into an issue where the created root user could not log into ESXi
+* I ran into an issue where the created root user could not log into ESXi which was due to an IP mess up that occurred for several people including myself
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/1cdb2801-9f89-4a3d-9749-1de89ab64023)
 
