@@ -17,6 +17,17 @@ set interfaces ethernet eth1 address 10.0.5.2/24
 ```
 ## Vyos 2 Config
 
+```
+```
+configure 
+set system login user vyos authentication plaintext-password [password]
+set system login user [adam-adm]
+set system login user [adam-adm] authentication plaintext-password [password]
+set system host-name vyos2-adam
+commit 
+save
+```
+
 ## Xubuntu-wan Config
 
 ## Xubuntu-lan Config
