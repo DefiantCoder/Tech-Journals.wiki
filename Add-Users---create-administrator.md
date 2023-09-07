@@ -30,7 +30,7 @@ sudo usermod -aG sudo <username>
 ```
 * to test that you are sudoed
 ```
-su username
+su <username>
 sudo whoami
 ```
 * If the output is root you have succeeded
