@@ -130,7 +130,7 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/db427f15-907a-4130-b1e6-c6fff51d23f1)
 
-### Configuration
+### pfSense Configuration
 * Power on your new VMs and open a console to begin configuration
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/13b8b26c-7292-4eb6-b9fb-c20772833e30)
@@ -147,7 +147,33 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 * Before rebooting do the following
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/010f3852-1933-4e89-871a-61212ba00044)
 
+* Edit settings of the 350-fwx and remove the ISO
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/663fd04d-4d25-440f-a486-a09972e09c34)
+
+* Then take a snapshot named base by right clicking 350-fwx and choosing snapshots > take a snapshot
+
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/5bee4ed4-1637-4c1b-814e-9bae52d3e679)
+
+* a successful pfSense installation should look as follows
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/c53ecbd0-fc55-4cff-bd5b-c02d2fcf6e95)
+
+* begin configuring your network interface
+
+
+### Xubuntu Configuration
+
+* Begin the installation of xubuntu
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d42e7c02-a5d8-48d6-9530-e0ee156deaac)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/ed01549f-cd5d-46e9-bb6a-8b6fd8040667)
+
+* Create a username and password of your choosing and begin installation
 
 # Reflection
 =================================
