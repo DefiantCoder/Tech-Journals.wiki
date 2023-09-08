@@ -204,7 +204,13 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6b92ce6a-999f-4a44-91cb-ff42c2e74cd1)
 
+* set an admin password and finish the setup 
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/35468669-f18c-4d9c-9812-0d3c6106782f)
+
+## Deliverable 4
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/16f65db0-d8b7-4aad-aa43-e814aeee0a31)
 
 
 # Reflection
