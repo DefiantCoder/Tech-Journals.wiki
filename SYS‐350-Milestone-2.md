@@ -53,14 +53,26 @@ cd /vmfs/volumes/super8-datastore2/isos
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/29028977-6eec-4a58-9218-02b8e87ea133)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/9293046b-1800-411c-9c3c-5c2beb7295b6)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/9c364b9a-757e-45f7-8f30-43f78aa8426f)
+
+* Next to sysprep the vm we will be running the scripts found at `https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1` to do some basic sysprep
+
+* After that step we will navigate to AD-350 in the ESXi host and Actions > guest OS > Install VMware tools
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/31761ab6-e6b5-41bc-9a56-965023986efe)
+
+* We can then navigate to VMware Tools in File explorer and launch `setup64` to install VMware Tools on AD-350 and restart your computer
+
+* Once you restart you will power off AD-350 and then change the network adapter to 350-internal and cd/rom to host device before taking a base snapshot
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/76f84870-c2f8-4671-988d-e354230e9376)
 
 
+* Now that the sysprep is done we can begin to setup AD-350
 
-
-
-
-
-
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6611d8ca-0ce3-4bcb-85cf-372d73f18e1f)
 
 
 
