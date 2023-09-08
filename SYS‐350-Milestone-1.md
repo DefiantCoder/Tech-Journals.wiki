@@ -75,6 +75,15 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 # Datastore Configuration
 
+* To start off we will navigate to storage and rename the two datastores as shown below using our super number to specify that these are super8's datastores.
+
+* Next we will add a directory in **datastore2** called `isos` which will contain the pfsense & xubuntu isos we will upload to the **isos **directory
+
+## Deliverable 2
+
+
+
+
 # VSwitch Creation
 
 # pFsense Firewall & LAN Management workstation Creation
