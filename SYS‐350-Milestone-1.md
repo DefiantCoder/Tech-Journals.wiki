@@ -164,6 +164,12 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 * begin configuring your network interface
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/1989a795-084e-462d-ac63-512fd14fd05a)
+
+* The end result should look as follows
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/5c98658a-8d56-4e20-80d7-56d1ef2d2f47)
+
 
 ### Xubuntu Configuration
 
@@ -174,6 +180,24 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/ed01549f-cd5d-46e9-bb6a-8b6fd8040667)
 
 * Create a username and password of your choosing and begin installation
+
+* Once complete power off, remove the ISO from the cd rom and take a snapshot called base
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/90467b1d-5419-4873-8bab-a0da46e5aa1d)
+
+* Power mgmt1 on and begin the network configuration
+
+
+* Configure mgmt1's network as follows
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/ad8ebe17-5715-4b52-9f02-89a63e61ab18)
+
+* Open a web browser and navigate to pfSense 10.0.17.2 where the final configurations will occur (login using the default pfsense password)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6ca77060-1c3a-46db-bbc1-47da234e8704)
+
+
+
 
 # Reflection
 =================================
