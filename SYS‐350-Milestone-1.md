@@ -196,6 +196,14 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6ca77060-1c3a-46db-bbc1-47da234e8704)
 
+* Configure the setup wizard as shown
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/582bd77c-7a12-46e4-b44f-7c5c783b1071)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/97466567-ae39-498d-9115-bce694828415)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6b92ce6a-999f-4a44-91cb-ff42c2e74cd1)
+
 
 
 
@@ -205,7 +213,7 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/1cdb2801-9f89-4a3d-9749-1de89ab64023)
 
-
+* There were random disconnections of mgmt1 to the network and I am not exactly sure why but if it continues I will consult my professors on the issue.
 
 
 
