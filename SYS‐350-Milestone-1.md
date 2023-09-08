@@ -77,16 +77,76 @@ Once this is complete save and attempt to launch ESXI using the hostname.DNS Suf
 
 * To start off we will navigate to storage and rename the two datastores as shown below using our super number to specify that these are super8's datastores.
 
-* Next we will add a directory in **datastore2** called `isos` which will contain the pfsense & xubuntu isos we will upload to the **isos **directory
+* Next we will add a directory in **datastore2** called `isos` which will contain the pfsense & xubuntu isos we will upload to the **isos** directory
 
 ## Deliverable 2
 
-
-
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/f6f8c841-da07-4a9b-af92-6e7d9223f7f1)
 
 # VSwitch Creation
 
+* By navigating to Networking > Virtual Switches > Add standard virtual switch you can create your own virtual switch
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/0fc176c7-8a52-4351-8f34-96f3a5b41c5b)
+
+* Next navigate to Networking > Port groups > add port group and add the following:
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/84be009e-016e-4220-a6a5-f12217ce7c42)
+
+## Deliverable 3
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/62d4a734-32b3-40bd-91bd-e5fa2c606136)
+
 # pFsense Firewall & LAN Management workstation Creation
+
+### pFsense VM Creation
+
+* Next we will setup our pFsense Firewall by creating a new VM and configuring as shown:
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/131eedc9-01c6-45f1-9d29-bf2de16bc061)
+
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/8aa6a4ed-89bb-40a8-b2ef-9f8978e4f435)
+
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/b72704e8-5c40-4a74-be97-b24085630666)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/8c493219-f21b-4bbb-a329-3cecc4dd0bc2)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/2ac108ea-38af-4d86-aa53-f6d46cc2e63d)
+
+* Once you have configured as shown select finish to create your vm
+
+### Xubuntu Vm Creation
+
+* We will now create a new Xubuntu VM as shown below: 
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/169090a5-528c-4cb7-85a6-3754857552c2)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d345cd2d-fe89-4d1a-8a7b-0be94209204e)
+
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/a7aab147-f8c2-4310-930d-0357c875c3c5)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/db427f15-907a-4130-b1e6-c6fff51d23f1)
+
+### Configuration
+* Power on your new VMs and open a console to begin configuration
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/13b8b26c-7292-4eb6-b9fb-c20772833e30)
+
+* Begin installing pfSense as shown
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/b4473733-c17d-4404-b75a-d1442101b609)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6310d60e-065b-4ef0-8b93-2c6edda036d7)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/f90ed259-8756-495f-8b92-7d9e8c5f8d96)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/9e0bcd37-56b4-4944-bf6f-3431fc3fa5bb)
+
+* Before rebooting do the following
+
 
 
 # Reflection
