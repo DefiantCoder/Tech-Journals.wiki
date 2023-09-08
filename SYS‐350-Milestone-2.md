@@ -24,6 +24,58 @@ cd /vmfs/volumes/super8-datastore2/isos
 
 # AD-350
 
+* Begin your AD-350 server setup
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/96319367-b57f-450f-91f7-d0bc23aa4556)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/ad061563-cf98-4ab7-b8be-021e57f09905)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/a6ca2442-99e8-41ef-870e-2747da73eaac)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/1ac67fb6-7170-4bbe-8127-9f0188df58fa)
+
+* Begin your windows setup with booting from the cd/rom to boot the windows server iso
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/0fa259f4-e773-486d-95c5-bb8e28268742)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6c096e76-eaf7-42bc-ac86-e7e5c06e6289)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/a15af6ba-486b-452c-931c-173f3e1d4c9f)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/391269d0-e7cc-49ec-b5f0-e1c370fa685f)
+
+
+* Once your VM has finished installing use `ctl + Shift + f3` to login without a password and begin your sysprep
+
+* First go into powershell and use `sconfig` to begin your updates. 
+
+* choose option `6` and install `ALL` updates until there are no more (this might take multiple times)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/29028977-6eec-4a58-9218-02b8e87ea133)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
