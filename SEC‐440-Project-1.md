@@ -19,12 +19,43 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
 commit
 save
+```
 
+```
 # DNS setup
 set service dns forwarding allow-from 10.0.5.0/24
 set service dns forwarding listen-address 10.0.5.1
 set service dns forwarding system
 ```
+
+* NAT setup
+
+```
+set nat source rule 10 description "NAT from LAN to WAN"
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
+```
+
+* Port forwarding
+```
+set nat destination rule 20 destination address 10.0.17.109
+set nat destination rule 20 destination port 80
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 10.0.5.100
+set nat destination rule 20 translation port 80
+set nat destination rule 20 description HTTP to WEB01
+
+set nat destination rule 30 destination address 10.0.17.109
+set nat destination rule 30 destination port 22
+set nat destination rule 30 inbound-interface eth0
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.5.100
+set nat destination rule 30 translation port 22
+set nat destination rule 30 description SSH to WEB01
+```
+
 ## Vyos 2 Config
 
 ```
@@ -48,13 +79,42 @@ set system name-server 10.0.17.2
 
 commit
 save
+```
 
+```
 # DNS setup
 set service dns forwarding allow-from 10.0.5.0/24
 set service dns forwarding listen-address 10.0.5.1
 set service dns forwarding system
 ```
 
+* NAT setup
+
+```
+set nat source rule 10 description "NAT from LAN to WAN"
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
+```
+
+* Port forwarding
+```
+set nat destination rule 20 destination address 10.0.17.109
+set nat destination rule 20 destination port 80
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 10.0.5.100
+set nat destination rule 20 translation port 80
+set nat destination rule 20 description HTTP to WEB01
+
+set nat destination rule 30 destination address 10.0.17.109
+set nat destination rule 30 destination port 22
+set nat destination rule 30 inbound-interface eth0
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.5.100
+set nat destination rule 30 translation port 22
+set nat destination rule 30 description SSH to WEB01
+```
 ## Xubuntu-wan Config
 
 ```
