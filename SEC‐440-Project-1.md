@@ -66,8 +66,6 @@ set high-availability vrrp group WAN address 10.0.17.109/24
 
 # For vyos01
 set high-availability vrrp group WAN priority 200
-# For vyos02
-set high-availability vrrp group WAN priority 100
 ```
 
 ```
@@ -78,8 +76,6 @@ set high-availability vrrp group LAN address 10.0.5.1/24
 
 # For vyos01
 set high-availability vrrp group LAN priority 200
-# For vyos02
-set high-availability vrrp group LAN priority 100
 ```
 
 ## Vyos 2 Config
@@ -150,8 +146,6 @@ set high-availability vrrp group WAN vrid 10
 set high-availability vrrp group WAN interface eth0
 set high-availability vrrp group WAN address 10.0.17.109/24
 
-# For vyos01
-set high-availability vrrp group WAN priority 200
 # For vyos02
 set high-availability vrrp group WAN priority 100
 ```
@@ -162,8 +156,6 @@ set high-availability vrrp group LAN vrid 10
 set high-availability vrrp group LAN interface eth1
 set high-availability vrrp group LAN address 10.0.5.1/24
 
-# For vyos01
-set high-availability vrrp group LAN priority 200
 # For vyos02
 set high-availability vrrp group LAN priority 100
 ```
