@@ -8,12 +8,15 @@ set system login user [adam-adm]
 set system login user [adam-adm] authentication plaintext-password [password]
 set system host-name vyos1-adam
 
-# adding addresses
+# Network 1 config
 show interfaces
 set interfaces ethernet eth0 description "WAN"
 set interfaces ethernet eth0 address 10.0.17.19/24 
 set interfaces ethernet eth1 description "LAN"
 set interfaces ethernet eth1 address 10.0.5.2/24
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
 ```
 ## Vyos 2 Config
 
@@ -25,6 +28,16 @@ set system login user [adam-adm] authentication plaintext-password [password]
 set system host-name vyos2-adam
 commit 
 save
+
+# Network 2 config
+show interfaces
+set interfaces ethernet eth0 description "WAN"
+set interfaces ethernet eth0 address 10.0.17.79/24 
+set interfaces ethernet eth1 description "LAN"
+set interfaces ethernet eth1 address 10.0.5.3/24
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
 ```
 
 ## Xubuntu-wan Config
