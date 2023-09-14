@@ -230,3 +230,6 @@ nmtui
 
 
 ### Project 1 Reflection
+project 1 reflections (chronological discussion of what you've done, your trials, tribulations and lessons learned)
+
+This was a good starting project, It had alot of things we have done previously but all mashed together. I will say I had a bit of trouble with the VRRP and some technical issues with curl but overall I think this was a pretty good project.
