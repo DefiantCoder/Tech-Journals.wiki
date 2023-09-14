@@ -39,21 +39,22 @@ set nat source rule 10 translation address masquerade
 
 * Port forwarding
 ```
+set nat destination rule 20 description 'HTTP to WEB01"
 set nat destination rule 20 destination address 10.0.17.109
 set nat destination rule 20 destination port 80
 set nat destination rule 20 inbound-interface eth0
 set nat destination rule 20 protocol tcp
 set nat destination rule 20 translation address 10.0.5.100
 set nat destination rule 20 translation port 80
-set nat destination rule 20 description HTTP to WEB01
 
+set nat destination rule 30 description "SSH to WEB01"
 set nat destination rule 30 destination address 10.0.17.109
 set nat destination rule 30 destination port 22
 set nat destination rule 30 inbound-interface eth0
 set nat destination rule 30 protocol tcp
 set nat destination rule 30 translation address 10.0.5.100
 set nat destination rule 30 translation port 22
-set nat destination rule 30 description SSH to WEB01
+
 ```
 
 ## Vyos 2 Config
@@ -99,21 +100,47 @@ set nat source rule 10 translation address masquerade
 
 * Port forwarding
 ```
+set nat destination rule 20 description 'HTTP to WEB01"
 set nat destination rule 20 destination address 10.0.17.109
 set nat destination rule 20 destination port 80
 set nat destination rule 20 inbound-interface eth0
 set nat destination rule 20 protocol tcp
 set nat destination rule 20 translation address 10.0.5.100
 set nat destination rule 20 translation port 80
-set nat destination rule 20 description HTTP to WEB01
 
+set nat destination rule 30 description "SSH to WEB01"
 set nat destination rule 30 destination address 10.0.17.109
 set nat destination rule 30 destination port 22
 set nat destination rule 30 inbound-interface eth0
 set nat destination rule 30 protocol tcp
 set nat destination rule 30 translation address 10.0.5.100
 set nat destination rule 30 translation port 22
-set nat destination rule 30 description SSH to WEB01
+
+```
+
+* VRRP setup
+```
+# WAN
+set high-availability vrrp group WAN vrid 10
+set high-availability vrrp group WAN interface eth0
+set high-availability vrrp group WAN address 10.0.17.109/24
+
+# For vyos01
+set high-availability vrrp group WAN priority 200
+# For vyos02
+set high-availability vrrp group WAN priority 100
+```
+
+```
+# LAN
+set high-availability vrrp group LAN vrid 10
+set high-availability vrrp group LAN interface eth1
+set high-availability vrrp group LAN address 10.0.5.1/24
+
+# For vyos01
+set high-availability vrrp group LAN priority 200
+# For vyos02
+set high-availability vrrp group LAN priority 100
 ```
 ## Xubuntu-wan Config
 
