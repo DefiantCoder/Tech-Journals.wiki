@@ -9,6 +9,7 @@
 
 ### [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS%E2%80%90350-Milestone-1)
 
+### [Milestone 2](https://github.com/DefiantCoder/Tech-Journals/wiki/SYS%E2%80%90350-Milestone-2)
 
 
 
