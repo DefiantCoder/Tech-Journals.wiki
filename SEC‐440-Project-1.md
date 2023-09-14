@@ -34,6 +34,9 @@ sudo adduser adam-adm
 sudo usermod -aG sudo adam-adm
 sudo passwd champuser
 ```
+### Xubuntu-wan network
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d2911ca1-14b1-4fb9-87e6-59d35326da40)
+
 
 ## Xubuntu-lan Config
 
@@ -43,8 +46,19 @@ sudo usermod -aG sudo adam-adm
 sudo passwd champuser
 
 ```
+### Xubuntu-lan network
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/3159ab79-c23b-4678-bd41-b6795a7c9013)
+
 
 ## Web01 Config
+* Set this VM to your LAN network in vSphere
+
+```
+sudo adduser adam-adm
+sudo passwd adam-adm
+sudo usermod -aG wheel adam-adm
+
+```
 
 ## Redundant WAN & LAN
 
