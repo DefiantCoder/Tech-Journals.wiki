@@ -17,6 +17,13 @@ set interfaces ethernet eth1 address 10.0.5.2/24
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
+commit
+save
+
+# DNS setup
+set service dns forwarding allow-from 10.0.5.0/24
+set service dns forwarding listen-address 10.0.5.1
+set service dns forwarding system
 ```
 ## Vyos 2 Config
 
@@ -38,6 +45,14 @@ set interfaces ethernet eth1 address 10.0.5.3/24
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
+
+commit
+save
+
+# DNS setup
+set service dns forwarding allow-from 10.0.5.0/24
+set service dns forwarding listen-address 10.0.5.1
+set service dns forwarding system
 ```
 
 ## Xubuntu-wan Config
