@@ -217,6 +217,9 @@ nmtui
 
 * Use this site for setup https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7
 
+* A successful result
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/08b87ed7-78a9-47f8-8950-c71737a13341)
+
 ## Redundant WAN & LAN
 
 
