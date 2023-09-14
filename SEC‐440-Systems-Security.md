@@ -19,6 +19,9 @@
 | vrid for vyos-eth0  |  159  |
 | vrrp groupfor vyos-eth0  | wangroup9   |
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/35059d16-6d69-47f7-8f71-9b126507edf0)
+
+
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/b4f040bf-3320-4591-9ad3-8e6e3e0e930d)
 
 
