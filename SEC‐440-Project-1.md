@@ -232,4 +232,4 @@ nmtui
 ### Project 1 Reflection
 project 1 reflections (chronological discussion of what you've done, your trials, tribulations and lessons learned)
 
-This was a good starting project, It had alot of things we have done previously but all mashed together. I will say I had a bit of trouble with the VRRP and some technical issues with curl but overall I think this was a pretty good project.
+This was a good starting project, It had alot of things we have done previously but all mashed together. I will say I had a bit of trouble with the VRRP and some technical issues with curl but overall I think this was a pretty good project. My issue with curl was a simple one that gave me so much trouble, on xubuntu-wan I could not properly download or update but could ping 8.8.8.8, I later found out this was fixed by unchecking and re checking the enable network box on xubuntu. Restarting the box did not fix this issue but the above fix did which was confusing but at least it works now.
