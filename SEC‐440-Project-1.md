@@ -220,7 +220,13 @@ nmtui
 * A successful result
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/08b87ed7-78a9-47f8-8950-c71737a13341)
 
-## Redundant WAN & LAN
+# VyOS 1 & 2 config
+
+* VyOS 1 config
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/aea983ec-e9de-4917-9531-9e247e84ae1d)
+
+* VyOS 2 config
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/80f9d24e-6e56-4ca6-9187-2eaaef3c4d6a)
 
 
 ### Project 1 Reflection
