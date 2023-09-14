@@ -207,12 +207,15 @@ nmtui
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/12a57ee2-1e27-4b9d-b799-12cb38ab2b1b)
 
-# Configure firewall to allow ssh & http
+### Configure firewall to allow ssh & http
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/f5f07dbb-5966-4f2c-bbcb-a4248363dc68)
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/19434fa2-fc74-442c-b649-047a2d6f22c0)
 
+### 2fa
+
+* Use this site for setup https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7
 
 ## Redundant WAN & LAN
 
