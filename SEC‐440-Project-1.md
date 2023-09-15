@@ -228,6 +228,8 @@ nmtui
 * VyOS 2 config
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/80f9d24e-6e56-4ca6-9187-2eaaef3c4d6a)
 
+#  Video
+https://drive.google.com/drive/folders/18TwXi54wntox5frR_I0zZfjgEcuLL3It
 
 ### Project 1 Reflection
 project 1 reflections (chronological discussion of what you've done, your trials, tribulations and lessons learned)
