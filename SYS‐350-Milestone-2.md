@@ -74,9 +74,21 @@ cd /vmfs/volumes/super8-datastore2/isos
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6611d8ca-0ce3-4bcb-85cf-372d73f18e1f)
 
+###  ADDS Setup
 
+```
+Add-WindowsFeature AD-Domain-Services -IncludeManagementTools
 
+Install-ADDSForest -DomainName adam.local -InstallDns
+```
 
+* DNS setup
+
+```
+Add-DnsServerPrimaryZone -NetworkID "10.0.17.0/24" -ReplicationScope "Domain"
+
+Add-DNSServerResourceRecordA -CreatePtr -Name vcenter -IPv4Address 10.0.17.3 -ZoneName adam.local
+```
 
 
 
