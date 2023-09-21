@@ -48,8 +48,45 @@ sudo firewall-cmd --add-service=http --permanent
 sudo firewall-cmd --reload
 ```
 
-# OPT Setup
+# OPT Setup VyOS 1 & 2
 
+```
+# Adding the interface
+configure
+set interfaces ethernet eth2 description OPT
+set interfaces ethernet eth2 address 10.0.6.2/24
+
+# Setting NAT rules
+set nat source rule 30 description "NAT from OPT to WAN"
+set nat source rule 30 outbound-interface eth0
+set nat source rule 30 source address 10.0.6.0/24
+set nat source rule 30 translation address masquerade
+show nat source rule 30
+
+#Configuring DNS forwarding
+set service dns forwarding listen-address 10.0.6.1
+set service dns forwarding allow-from 10.0.6.0/24
+
+ping google.com
+```
+
+### VRRP Setup
+
+```
+set high-availability vrrp group optgroup0 vrid 20
+set high-availability vrrp group optgroup0 interface eth2
+set high-availability vrrp group optgroup0 address 10.0.6.1/24
+```
+
+```
+# For vyos01
+set high-availability vrrp group optgroup0 priority 200
+```
+
+```
+# For vyos02
+set high-availability vrrp group optgroup0 priority 100
+```
 
 ## VyOS Firewall Rule change
 
