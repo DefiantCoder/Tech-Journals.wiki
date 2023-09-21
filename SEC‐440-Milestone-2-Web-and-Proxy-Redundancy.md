@@ -125,7 +125,7 @@ sudo apt install haproxy -y
 
 * navigate to /etc/haproxy/haproxy.conf and add the following on HA1 & HA2 
 
-![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/c00287d7-42cc-4aff-a1bd-55fd75926e87)
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/689ec4ed-d425-4e40-9ed0-a66de7110eb8)
 
 
 
