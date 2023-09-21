@@ -60,7 +60,7 @@ set nat destination rule 30 translation port 22
 * VRRP setup
 ```
 # WAN
-set high-availability vrrp group WAN vrid 10
+set high-availability vrrp group WAN vrid 159
 set high-availability vrrp group WAN interface eth0
 set high-availability vrrp group WAN address 10.0.17.109/24
 
@@ -142,7 +142,7 @@ set nat destination rule 30 translation port 22
 * VRRP setup
 ```
 # WAN
-set high-availability vrrp group WAN vrid 10
+set high-availability vrrp group WAN vrid 159
 set high-availability vrrp group WAN interface eth0
 set high-availability vrrp group WAN address 10.0.17.109/24
 
