@@ -20,8 +20,11 @@ All other config stuff
     * https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
 5. Update NAT, etc to point to HA Proxy VRRP IP
 
-https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu/
-https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
+# Basic Setup
+
+* First we will set web02's network adapter to your LAN network
+* Next we will add another network adapter to vyos1 & vyos2 which will be the OPT Network
+* Finally ha1 & ha2 will be added to the OPT network 
 
 # OPT Setup
 
