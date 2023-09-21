@@ -19,3 +19,15 @@ All other config stuff
 
 https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu/
 https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
+
+# OPT Setup
+
+
+## VyOS Firewall Rule change
+
+# Web02 Setup
+
+# HAProxy
+
+
+# Reflection
