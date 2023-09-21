@@ -8,9 +8,9 @@
 All other config stuff
 3. HAProxy
 *  To load balance web01 + web02
-  * https://www.howtogeek.com/devops/how-to-set-up-an-haproxy-load-balancer-and-why-youd-want-to/
-  * https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-http-load-balancing-on-an-ubuntu-vps
-  * https://www.haproxy.com/blog/haproxy-configuration-basics-load-balance-your-servers
+    * https://www.howtogeek.com/devops/how-to-set-up-an-haproxy-load-balancer-and-why-youd-want-to/
+    * https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-http-load-balancing-on-an-ubuntu-vps
+    * https://www.haproxy.com/blog/haproxy-configuration-basics-load-balance-your-servers
 *  Curl is helpful for testing
 4. Keep alive (make sure its redundant)
 5. Update NAT, etc to point to HA Proxy VRRP IP
