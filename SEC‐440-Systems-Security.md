@@ -18,7 +18,6 @@
 | fs01(lan)/24  |  10.0.5.7  |
 | ha1(OPT) |  10.0.6.11  |
 | ha2(OPT) |  10.0.6.12  |
-| fs01(lan)/24  |  10.0.5.7  |
 | vrid for vyos-eth0  |  159  |
 | vrrp groupfor vyos-eth0  | wangroup9   |
 
