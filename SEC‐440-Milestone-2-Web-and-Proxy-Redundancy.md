@@ -127,6 +127,45 @@ sudo apt install haproxy -y
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/689ec4ed-d425-4e40-9ed0-a66de7110eb8)
 
+## Keepalived setup
 
+```
+apt-get install keepalived
+```
+* create `/etc/keepalived/keepalived.conf` and add the following
+```
+# HAProxy1
+vrrp_instance OPT_1 {
+  state MASTER
+  interface ens160
+  virtual_router_id 30
+  priority 200
+  advert_int 1
+  authentication {
+    auth_type PASS
+    auth_pass <passwd>
+  }
+  virtual_ipaddress {
+    192.168.0.10/24
+  }
+}
+```
 
+```
+# HAProxy2
+vrrp_instance OPT_1 {
+  state MASTER
+  interface ens160
+  virtual_router_id 30
+  priority 100
+  advert_int 1
+  authentication {
+    auth_type PASS
+    auth_pass <passwd>
+  }
+  virtual_ipaddress {
+    192.168.0.10/24
+  }
+}
+```
 # Reflection
