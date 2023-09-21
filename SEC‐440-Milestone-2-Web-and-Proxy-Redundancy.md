@@ -130,7 +130,7 @@ sudo apt install haproxy -y
 ## Keepalived setup
 
 ```
-apt-get install keepalived
+sudo Uapt-get install keepalived
 ```
 * create `/etc/keepalived/keepalived.conf` and add the following
 ```
