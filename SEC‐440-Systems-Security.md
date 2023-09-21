@@ -25,6 +25,8 @@
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/b4f040bf-3320-4591-9ad3-8e6e3e0e930d)
 
 
-### [Project 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Project-1)
+### [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Project-1)
+
+### [Milestone 2](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Milestone-2-Web-and-Proxy-Redundancy)
 
 
