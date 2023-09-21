@@ -13,6 +13,8 @@ All other config stuff
     * https://www.haproxy.com/blog/haproxy-configuration-basics-load-balance-your-servers
 *  Curl is helpful for testing
 4. Keep alive (make sure its redundant)
+    * https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu/
+    * https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
 5. Update NAT, etc to point to HA Proxy VRRP IP
 
 https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu/
