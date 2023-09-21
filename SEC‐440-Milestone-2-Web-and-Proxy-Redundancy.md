@@ -116,4 +116,12 @@ hostnamectl set-hostname ha1-adam
 hostnamectl set-hostname ha2-adam
 ```
 ## HA Proxy
+
+```
+sudo apt update
+sudo apt install haproxy -y
+```
+
+
+
 # Reflection
