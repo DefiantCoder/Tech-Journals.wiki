@@ -73,9 +73,9 @@ ping google.com
 ### VRRP Setup
 
 ```
-set high-availability vrrp group optgroup0 vrid 20
-set high-availability vrrp group optgroup0 interface eth2
-set high-availability vrrp group optgroup0 address 10.0.6.1/24
+set high-availability vrrp group OPT vrid 20
+set high-availability vrrp group OPT interface eth2
+set high-availability vrrp group OPT address 10.0.6.1/24
 ```
 
 ```
