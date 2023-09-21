@@ -26,12 +26,33 @@ All other config stuff
 * Next we will add another network adapter to vyos1 & vyos2 which will be the OPT Network
 * Finally ha1 & ha2 will be added to the OPT network 
 
+# Web02 Setup
+```
+sudo adduser adam-adm
+sudo passwd adam-adm
+sudo usermod -aG wheel adam-adm=
+sudo passwd root
+
+nmtui
+```
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/4df51ae7-098d-48a8-88cc-4c4e42436e7b)
+
+## Web02 Apache Setup
+```
+sudo yum update
+yum install httpd
+systemctl start httpd
+systemctl enable httpd.service
+firewall-cmd --add-service=http --permanent
+firewall-cmd --reload
+```
+
 # OPT Setup
 
 
 ## VyOS Firewall Rule change
 
-# Web02 Setup
 
 # HAProxy
 
