@@ -116,11 +116,16 @@ hostnamectl set-hostname ha1-adam
 hostnamectl set-hostname ha2-adam
 ```
 ## HA Proxy
+* * To begin this setup we need to install ha
 
 ```
 sudo apt update
 sudo apt install haproxy -y
 ```
+
+* navigate to /etc/haproxy/haproxy.conf and add the following on HA1 & HA2 
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/c00287d7-42cc-4aff-a1bd-55fd75926e87)
 
 
 
