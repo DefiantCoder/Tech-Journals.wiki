@@ -41,11 +41,11 @@ nmtui
 ## Web02 Apache Setup
 ```
 sudo yum update
-yum install httpd
+sudo yum install httpd
 systemctl start httpd
 systemctl enable httpd.service
-firewall-cmd --add-service=http --permanent
-firewall-cmd --reload
+sudo firewall-cmd --add-service=http --permanent
+sudo firewall-cmd --reload
 ```
 
 # OPT Setup
