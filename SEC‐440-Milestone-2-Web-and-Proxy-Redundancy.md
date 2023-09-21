@@ -91,7 +91,12 @@ set high-availability vrrp group optgroup0 priority 100
 ## VyOS Firewall Rule change
 
 
-# HAProxy
+# HAProxy setup
+
+adduser adam-adm
+sudo usermod -aG sudo adam-adm
+
+sudo passwd champuser
 
 
 # Reflection
