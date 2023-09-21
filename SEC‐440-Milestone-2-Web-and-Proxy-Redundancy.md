@@ -54,7 +54,10 @@ sudo firewall-cmd --reload
 # Adding the interface
 configure
 set interfaces ethernet eth2 description OPT
+###### vyos 1
 set interfaces ethernet eth2 address 10.0.6.2/24
+###### vyos 2
+set interfaces ethernet eth2 address 10.0.6.3/24
 
 # Setting NAT rules
 set nat source rule 30 description "NAT from OPT to WAN"
@@ -93,10 +96,24 @@ set high-availability vrrp group optgroup0 priority 100
 
 # HAProxy setup
 
+## HA 1 & 2 setup
+```
 adduser adam-adm
 sudo usermod -aG sudo adam-adm
 
 sudo passwd champuser
+```
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/7ce76259-59c7-4ed9-b4b1-326279a65755)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6ea88899-354d-492b-b4d6-7acb21b6bcdb)
 
+```
+sudo netplan try
+
+# HA 1
+hostnamectl set-hostname ha1-adam
+# HA 2
+hostnamectl set-hostname ha2-adam
+```
+## HA Proxy
 # Reflection
