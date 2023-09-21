@@ -27,6 +27,9 @@ sudo passwd <username>
 adduser <username> 
 # adds user to admin group
 sudo usermod -aG sudo <username>
+
+# change users password
+sudo passwd <username>
 ```
 * to test that you are sudoed
 ```
