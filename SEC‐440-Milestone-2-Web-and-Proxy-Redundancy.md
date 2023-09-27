@@ -175,6 +175,14 @@ vrrp_instance OPT_1 {
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/206c5b07-340a-4db4-bf6e-85d7494fd1ba)
 
+# Proof Sheet
+
+```
+
+```
+
+
+
 
 # Reflection
 
