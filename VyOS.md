@@ -61,6 +61,10 @@ show interfaces
 ```
 show service
 ```
+# Export Configuration
+```
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+```
 
 # Sets the Interfaces IP address
 ```
