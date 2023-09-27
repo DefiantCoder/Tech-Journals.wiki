@@ -177,3 +177,5 @@ vrrp_instance OPT_1 {
 
 
 # Reflection
+
+This Lab was unique in that we had to develop an action plan before doing the lab, something we will have to do in the workplace, but we have had little practice doing it. Learning to setup HAProxy as well as keepalived was an interesting experience but will surely be useful in the future. Overall this was a good lab that did give me a few difficulties but was overall usefull.
