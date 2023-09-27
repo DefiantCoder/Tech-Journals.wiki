@@ -127,6 +127,8 @@ sudo apt install haproxy -y
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/689ec4ed-d425-4e40-9ed0-a66de7110eb8)
 
+* make sure to restart HAProxy after this step
+
 ## Keepalived setup
 
 ```
