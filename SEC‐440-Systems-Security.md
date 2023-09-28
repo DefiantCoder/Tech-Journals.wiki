@@ -18,8 +18,12 @@
 | fs01(lan)/24  |  10.0.5.7  |
 | ha1(OPT) |  10.0.6.11  |
 | ha2(OPT) |  10.0.6.12  |
+| u1 (LAN) |10.0.6.201  |
+| u2 (LAN) |10.0.6.202  |
+| u3 (LAN) |10.0.6.203  |
 | vrid for vyos-eth0  |  159  |
 | vrrp groupfor vyos-eth0  | wangroup9   |
+
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/35059d16-6d69-47f7-8f71-9b126507edf0)
 
