@@ -31,7 +31,9 @@
 
 ### [Milestone 2](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Milestone-2-Web-and-Proxy-Redundancy)
 
-### []()
+### [Milestone 3](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Milestone-3-Web-Application-and-Database-Redundancy)
+
+### [Assignment 5-1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440--Availability-and-Redundancy-Security-Reflection)
 
 
 
