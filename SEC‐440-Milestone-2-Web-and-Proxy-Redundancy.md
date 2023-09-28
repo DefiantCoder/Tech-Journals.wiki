@@ -134,6 +134,12 @@ sudo apt install haproxy -y
 ```
 sudo Uapt-get install keepalived
 ```
+Navigate to `/etc/default/haproxy` and add at the bottom
+```
+ENABLED=1
+```
+
+
 * create `/etc/keepalived/keepalived.conf` and add the following
 ```
 # HAProxy1
