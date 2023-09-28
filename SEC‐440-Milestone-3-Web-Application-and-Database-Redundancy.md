@@ -13,3 +13,31 @@
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/e2b6b2bb-b6f2-4744-8b08-46afe0689c0c)
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d89abcea-99d6-4e43-99bc-303d09d04db6)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Reflection: 
