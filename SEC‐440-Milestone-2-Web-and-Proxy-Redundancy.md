@@ -148,7 +148,7 @@ vrrp_instance OPT_1 {
     auth_pass <passwd>
   }
   virtual_ipaddress {
-    192.168.0.10/24
+    10.0.6.10/24
   }
 }
 ```
@@ -156,7 +156,7 @@ vrrp_instance OPT_1 {
 ```
 # HAProxy2
 vrrp_instance OPT_1 {
-  state MASTER
+  state BACKUP
   interface ens160
   virtual_router_id 30
   priority 100
@@ -166,7 +166,7 @@ vrrp_instance OPT_1 {
     auth_pass <passwd>
   }
   virtual_ipaddress {
-    192.168.0.10/24
+    10.0.6.10/24
   }
 }
 ```
