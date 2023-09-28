@@ -18,7 +18,7 @@
 
 [MariaDB guide](https://cloudinfrastructureservices.co.uk/how-to-setup-mariadb-clustering-on-ubuntu-20-04/)
 
-* First we must install MariaDB
+* First we must install MariaDB on all three boxes
 
 ```
 sudo apt update
@@ -30,6 +30,7 @@ systemctl status mariadb
 ```
 sudo mysql_secure_installation
 
+#####
 Enter current password for root (enter for none):
 Switch to unix_socket authentication [Y/n] n
 Change the root password? [Y/n] Y
@@ -39,10 +40,38 @@ Remove anonymous users? [Y/n] Y
 Disallow root login remotely? [Y/n] Y
 Remove test database and access to it? [Y/n] Y
 Reload privilege tables now? [Y/n] Y
-
 ```
 
+## Galera Cluster Config
 
+* next navigate to  /etc/mysql/mariadb.conf.d/60-galera.cnf
+
+```
+[galera]
+# Mandatory settings
+wsrep_on                 = ON
+wsrep_provider           = /usr/lib/galera/libgalera_smm.so
+wsrep_node_name='u1-adam'
+wsrep_node_address="10.0.5.201
+wsrep_cluster_name       = "AdamDB Galera Cluster"
+wsrep_cluster_address    = "gcomm://10.0.5.201,10.0.5.202,10.0.5.203"
+binlog_format            = row
+default_storage_engine   = InnoDB
+innodb_autoinc_lock_mode = 2
+
+# Allow server to accept connections on all interfaces.
+bind-address = 0.0.0.0
+
+# Optional settings
+wsrep_slave_threads            = 4
+wsrep_sst_method=rsync
+innodb_flush_log_at_trx_commit = 0
+
+# By default, MariaDB error logs are sent to journald, which can be hard to digest sometimes.
+# The following line will save error messages to a plain file.
+log_error = /var/log/mysql/error.log
+
+```
 
 
 
