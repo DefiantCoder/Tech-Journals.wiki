@@ -6,4 +6,4 @@
 
 * Next we will configure the network for each box
 
-![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/042f194c-f0ba-486e-9849-583afb2c01f2)
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/645517f9-066b-4281-b4b3-6b19fe5a3969)
