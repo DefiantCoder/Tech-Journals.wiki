@@ -74,6 +74,7 @@ show status like 'wsrep_cluster_size';
 
 * Next we will install mysql
 
+```
 sudo mysql_secure_installation
 
 #####
