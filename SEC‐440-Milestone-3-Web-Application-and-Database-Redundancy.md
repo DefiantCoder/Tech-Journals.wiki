@@ -26,22 +26,6 @@ sudo apt install mariadb-server -y
 
 systemctl status mariadb
 ```
-
-```
-sudo mysql_secure_installation
-
-#####
-Enter current password for root (enter for none):
-Switch to unix_socket authentication [Y/n] n
-Change the root password? [Y/n] Y
-New password:
-Re-enter new password:
-Remove anonymous users? [Y/n] Y
-Disallow root login remotely? [Y/n] Y
-Remove test database and access to it? [Y/n] Y
-Reload privilege tables now? [Y/n] Y
-```
-
 ## Galera Cluster Config
 
 * next navigate to  /etc/mysql/mariadb.conf.d/60-galera.cnf
@@ -74,6 +58,25 @@ innodb_flush_log_at_trx_commit = 0
 log_error = /var/log/mysql/error.log
 
 ```
+
+
+
+
+```
+sudo mysql_secure_installation
+
+#####
+Enter current password for root (enter for none):
+Switch to unix_socket authentication [Y/n] n
+Change the root password? [Y/n] Y
+New password:
+Re-enter new password:
+Remove anonymous users? [Y/n] Y
+Disallow root login remotely? [Y/n] Y
+Remove test database and access to it? [Y/n] Y
+Reload privilege tables now? [Y/n] Y
+```
+
 
 
 
