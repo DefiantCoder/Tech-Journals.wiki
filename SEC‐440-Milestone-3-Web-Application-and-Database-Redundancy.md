@@ -51,8 +51,10 @@ Reload privilege tables now? [Y/n] Y
 # Mandatory settings
 wsrep_on                 = ON
 wsrep_provider           = /usr/lib/galera/libgalera_smm.so
-wsrep_node_name='u1-adam'
-wsrep_node_address="10.0.5.201
+# The node name & node address changes to reflect each node: u2 .202 , u3 .203 
+wsrep_node_name          ='u1-adam'
+wsrep_node_address       ="10.0.5.201"
+# The cluster name & address stays the same for all nodes
 wsrep_cluster_name       = "AdamDB Galera Cluster"
 wsrep_cluster_address    = "gcomm://10.0.5.201,10.0.5.202,10.0.5.203"
 binlog_format            = row
