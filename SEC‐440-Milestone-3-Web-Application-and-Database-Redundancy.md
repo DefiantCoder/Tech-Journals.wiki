@@ -63,7 +63,7 @@ log_error = /var/log/mysql/error.log
 
 ```
 sudo mysql -u root
-``
+```
 * in MariaDB run this command you are looking for your cluster size to be 3
 ```
 
