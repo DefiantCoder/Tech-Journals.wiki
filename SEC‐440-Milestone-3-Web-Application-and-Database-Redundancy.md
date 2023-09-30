@@ -59,10 +59,21 @@ log_error = /var/log/mysql/error.log
 
 ```
 
-
-
+* To test for success run the following
 
 ```
+sudo mysql -u root
+``
+* in MariaDB run this command you are looking for your cluster size to be 3
+```
+
+```
+show status like 'wsrep_cluster_size';
+
+```
+
+* Next we will install mysql
+
 sudo mysql_secure_installation
 
 #####
