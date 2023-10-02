@@ -87,10 +87,23 @@ Disallow root login remotely? [Y/n] Y
 Remove test database and access to it? [Y/n] Y
 Reload privilege tables now? [Y/n] Y
 ```
+## HAproxy update
 
+* Our next step is updating haproxy to facilitate our new database and will be done by adding the following lines to the bottom of `/etc/haproxy/haproxy.cfg`
 
+```
+frontend db
+	bind *:3306
+	mode tcp
+	default_backend dbpool
+backend dbpool
+	balance roundrobin
+	mode tcp
+	server db01 10.0.5.201:3306 check
+	server db02 10.0.5.202:3306 check
+	server db03 10.0.5.203:3306 check
 
-
+```
 
 
 
@@ -112,3 +125,7 @@ Reload privilege tables now? [Y/n] Y
 
 
 # Reflection: 
+
+One issue I ran into was I stopped mariadb at the wrong time breaking it and after troubleshooting I had to restore my base snapshot and go through configuration again to fix this issue. This did remind me to snapshot often to prevent long rollbacks due to issues.
+
+
