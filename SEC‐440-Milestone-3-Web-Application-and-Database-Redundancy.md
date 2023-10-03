@@ -1,5 +1,11 @@
 [440 home](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Systems-Security)
 
+
+
+*` ss -tlpn` to show listening sockets (whether 3306 is listening on 0.0.0.0)
+* `nc -zv  ip_address port` (can be used to determine whether a host can connect to another host on a particular port)
+* Use the logs in `/var/logs` for troubleshooting!
+
 # u1, u2, and u3 Setup
 
 * In vSphere set u1 u2 & u3 to the LAN network
