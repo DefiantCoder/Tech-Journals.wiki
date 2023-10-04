@@ -143,7 +143,9 @@ mysql -h <db_address> -u <db_user> -p
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/2ef6717e-7d30-4534-b88d-f24c3f7acd2c)
 
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/cf1deee7-5753-4b0c-a92b-80e21c34f001)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/48004a98-dcf4-4646-ba60-743b9b37e85a)
 
 
 
