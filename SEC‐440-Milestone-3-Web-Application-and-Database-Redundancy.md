@@ -1,6 +1,6 @@
 [440 home](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Systems-Security)
 
-
+# database: 440db  user: adam
 
 *` ss -tlpn` to show listening sockets (whether 3306 is listening on 0.0.0.0)
 * `nc -zv  ip_address port` (can be used to determine whether a host can connect to another host on a particular port)
@@ -111,8 +111,33 @@ backend dbpool
 
 ```
 
+# New Database Creation
+
+* On u1 run the following:
+```
+mysql -u root -p
+```
+```
+# This is run in mariadb
+
+# Create the database
+CREATE DATABASE <dbName> CHARACTER SET UTF8;
+# Create a wildcard user in the database 
+CREATE USER '<username>'@'%' IDENTIFIED BY '<passwd>';
+# Give all privileges on your chosen database to the specified wildcard user
+GRANT ALL PRIVILEGES ON <dbName>.* TO <username>@'%';
+FLUSH PRIVILEGES;
+
+exit
+```
+* On ha1 install mariadb-client and run the following command to test that you can access your database
+
+```
+sudo apt install mariadb-client
 
 
+mysql -h <db_address> -u <db_user> -p
+```
 
 
 
