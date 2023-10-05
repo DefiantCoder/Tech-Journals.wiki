@@ -140,6 +140,9 @@ mysql -h <db_address> -u <db_user> -p
 ```
 
 
+
+
+
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/2ef6717e-7d30-4534-b88d-f24c3f7acd2c)
 
 
