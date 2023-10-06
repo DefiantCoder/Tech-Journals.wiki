@@ -157,6 +157,6 @@ mysql -h <db_address> -u <db_user> -p
 
 # Reflection: 
 
-One issue I ran into was I stopped mariadb at the wrong time breaking it and after troubleshooting I had to restore my base snapshot and go through configuration again to fix this issue. This did remind me to snapshot often to prevent long rollbacks due to issues.
+One issue I ran into was I stopped mariadb at the wrong time breaking it and after troubleshooting I had to restore my base snapshot and go through configuration again to fix this issue. This did remind me to snapshot often to prevent long rollbacks due to issues. I ran into many issues around php, the strangest one was it was outputting a random number instead of my database, no troubleshooting fixed the issue so at a classmate's recommendation I ran my code through chat GPT to fix it. This new code was tried to no avail so I went back to trying my old php file which all of the sudden worked. Throughout this time I had restarted my httpd many times and even cleared my chrome cache but for some reason switching to this new php file then returning to my old file fixed my issue. 
 
 
