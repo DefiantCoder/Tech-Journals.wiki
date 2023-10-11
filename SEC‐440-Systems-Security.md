@@ -39,6 +39,6 @@
 
 ### [Assignment 5-1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440--Availability-and-Redundancy-Security-Reflection)
 
-
+### [Milestone 4](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440--Milestone-4-AWS-Prep)
 
 
