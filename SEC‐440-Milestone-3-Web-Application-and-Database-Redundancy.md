@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/1nw1yw5jBI7SB7Q9_ROrmvEfOnYlTCwUh/view?usp=drive_link)[440 home](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Systems-Security)
+Journals/wiki/SEC%E2%80%90440-Systems-Security)
 
 # database: 440db  user: adam
 
