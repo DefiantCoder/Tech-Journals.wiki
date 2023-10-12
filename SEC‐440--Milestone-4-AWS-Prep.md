@@ -67,16 +67,22 @@ chmod 400 my-key-pair.pem
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d83b0d28-1310-4fcd-928e-41b5e2ea3a84)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/c7a2b096-fb0c-4dcf-aa26-e37b79dd3e05)
 
 ### Submit Screenshot showing successful web connection to your AWS server from a system on SEC-440-LAN
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/1ebe0ba1-dcad-4e90-8989-d37f4724f200)
 
-![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/c7a2b096-fb0c-4dcf-aa26-e37b79dd3e05)
+* Getting your windows password
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/c7721531-5390-4ba9-b82b-8ece8bd0f77e)
 
 
 ### Submit Screenshot showing successful RDP connection to your AWS server from a system on SEC-440-LAN
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/22c65bcf-2a79-4a3f-8744-d1f3e56c2c4e)
 
-Submit: Screenshot showing instance terminated in EC2 console
+### Submit: Screenshot showing instance terminated in EC2 console
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/0cb8476c-3e71-455e-9b7e-6ab0af6060f0)
 
