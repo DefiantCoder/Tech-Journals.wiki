@@ -15,6 +15,8 @@
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6273ec96-00c3-451c-9189-2746ee04b1ee)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/06892902-a7c1-4f11-8de4-b3ccd3167ed7)
+
 
 *To save the private key in a format that can be used with OpenSSH, choose pem. To save the private key in a format that can be used with PuTTY, choose ppk.D
 
