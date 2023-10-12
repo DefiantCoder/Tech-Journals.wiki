@@ -88,3 +88,4 @@ chmod 400 my-key-pair.pem
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/0cb8476c-3e71-455e-9b7e-6ab0af6060f0)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/bcae1ca2-a03c-4326-a0d5-8eab926b8bbd)
