@@ -51,15 +51,27 @@ chmod 400 my-key-pair.pem
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/b3609d31-c2d0-4d72-baba-144292309c0f)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/897239f2-1273-4d84-bf2a-ab126a86c888)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/7eec6d01-da2e-4fd5-8f55-42a796fcec3d)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/7666be1c-6061-475c-b414-bcf338695b4d)
 
 
 ### Submit Screenshot: Showing instance running in EC2 Console
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/179d7868-a944-41fe-8d03-104b242bdddd)
+
 
 ### Submit: Screenshot showing successful connection
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d83b0d28-1310-4fcd-928e-41b5e2ea3a84)
+
 
 ### Submit Screenshot showing successful web connection to your AWS server from a system on SEC-440-LAN
+
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/c7a2b096-fb0c-4dcf-aa26-e37b79dd3e05)
 
 
 ### Submit Screenshot showing successful RDP connection to your AWS server from a system on SEC-440-LAN
