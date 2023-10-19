@@ -62,8 +62,30 @@ wg set wg0 peer <your_xubuntu_pub_key> allowed-ips 10.0.102.2/32 endpoint 10.0.5
 wg set wg0 peer <your_aws_pub_key> allowed-ips 10.0.101.1/32 endpoint 52.206.35.254:51900
 ```
 
+* Now we will save our wirguard config using the following command on both systems
+
+```
+wg showconf wg0 | tee /etc/wireguard/wg0.conf
+```
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/63678b3f-8cfb-4a71-bd08-06ce807bd290)
 
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/69d5875a-7ab0-4a69-bb5c-d28c798fa4ce)
+
+
+* Wireguard commands
+```
+#Start wireguard with
+wg-quick up wg0
+
+#Stop wireguard with 
+wg-quick down wg0
+
+#Show wireguard status with 
+wg show
+
+```
 
 
 
