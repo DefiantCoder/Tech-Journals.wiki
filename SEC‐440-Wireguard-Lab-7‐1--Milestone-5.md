@@ -51,7 +51,7 @@ Finally we run the following to setup the endpoings
 
 ```
 # On AWS
-wg set wg0 peer <your_pub_key> allowed-ips 10.0.102.2/32 endpoint 10.0.5.6:51900
+wg set wg0 peer <your_xubuntu_pub_key> allowed-ips 10.0.102.2/32 endpoint 10.0.5.6:51900
 
 
 ```
@@ -59,7 +59,7 @@ wg set wg0 peer <your_pub_key> allowed-ips 10.0.102.2/32 endpoint 10.0.5.6:51900
 
 ```
 # On xUbuntu-lan
-wg set wg0 peer <your_pub_key> allowed-ips 10.0.101.1/32 endpoint 10.0.5.6:51900
+wg set wg0 peer <your_aws_pub_key> allowed-ips 10.0.101.1/32 endpoint 52.206.35.254:51900
 ```
 
 
