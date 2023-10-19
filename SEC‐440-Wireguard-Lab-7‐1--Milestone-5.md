@@ -87,15 +87,24 @@ wg show
 
 ```
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/db72f9e7-9a47-4ce3-9b14-f1d75887ec3c)
+
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/f9e18db6-933b-4294-91f8-78d8a28084cb)
 
 
 
 
 
 
+### Proof 1
 
 
 
+### Proof 2
+
+
+### Proof 3
 
 
 
