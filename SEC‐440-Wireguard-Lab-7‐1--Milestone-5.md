@@ -1,24 +1,66 @@
 [440 Home](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Systems-Security)
 
-* Ubuntu Box: IP adddress 107.23.144.165
+* Ubuntu Box: 52.206.35.254
 * user: ubuntu
-* ubuntu@107.23.144.165
+* ubuntu@52.206.35.254
+
+* Create your Ubuntu instance and connect to it using xubuntu lan
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/9e470c59-18eb-412a-bba4-5bcf593f33e7)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/179b7454-0588-4586-96e6-2582e75ee078)
+
+* Install wireguard
+```
+sudo apt-get update 
+sudo apt-get install wireguard 
+```
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/23b93eac-286c-41bf-9e82-740a66c6b57b)
 
 
+* To make our keys first navigate to `/etc/wireguard` as root and run the following on BOTH systems
+```
+wg genkey | sudo tee /etc/wireguard/private.key
+sudo chmod go= /etc/wireguard/private.key
+sudo cat /etc/wireguard/private.key | wg pubkey | sudo tee /etc/wireguard/pub.key
+```
 
 
+* Next you will run the following on the Ubuntu AWS
+```
+ip link add dev wg0 type wireguard
+ip address add dev wg0 10.0.101.1/24
+wg set wg0 private-key /etc/wireguard/private.key
+wg set wg0 listen-port 51900
+ip link set wg0 up
+wg
+```
+
+* Next you will run the following on the xUbuntu LAN
+```
+ip link add dev wg0 type wireguard
+ip address add dev wg0 10.0.101.2/24
+wg set wg0 private-key /etc/wireguard/private.key
+wg set wg0 listen-port 51900
+ip link set wg0 up
+wg
+```
 
 
+Finally we run the following to setup the endpoings
+
+```
+# On AWS
+wg set wg0 peer <your_pub_key> allowed-ips 10.0.102.2/32 endpoint 10.0.5.6:51900
 
 
+```
 
 
-
-
-
-
-
-
+```
+# On xUbuntu-lan
+wg set wg0 peer <your_pub_key> allowed-ips 10.0.101.1/32 endpoint 10.0.5.6:51900
+```
 
 
 
