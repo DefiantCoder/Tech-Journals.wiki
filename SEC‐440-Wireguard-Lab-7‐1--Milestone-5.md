@@ -99,6 +99,7 @@ wg show
 
 ### Proof 1
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/5710c798-60ce-4c5d-8774-ad8629c48b8c)
 
 
 ### Proof 2
