@@ -104,6 +104,7 @@ wg show
 
 ### Proof 2
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/9ac62a52-525b-4d17-9385-7c8846179ea1)
 
 ### Proof 3
 
