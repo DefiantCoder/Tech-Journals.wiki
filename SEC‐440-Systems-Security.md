@@ -43,6 +43,6 @@
 
 ### [Milestone 5](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Wireguard-Lab-7%E2%80%901--Milestone-5)
 
-###
+### [Milestone 6](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-6-Federated-Identity-Lab-SEC%E2%80%90440)
 
 ### [Milestone 7](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-7-Windows-Admin-Center-SEC%E2%80%90440)
