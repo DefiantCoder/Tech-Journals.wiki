@@ -79,6 +79,8 @@
 
 
 ### Windows
+* [Useful Windows Command](https://github.com/DefiantCoder/Tech-Journals/wiki/Useful-windows-commands)
+
 * [SSH with Powershell](https://github.com/DefiantCoder/Tech-Journals/wiki/SSH-through-Powershell)
 
 * [Adding Windows Machine to Domain](https://github.com/DefiantCoder/Tech-Journals/wiki/Adding-Windows-Machine-to-Domain)
