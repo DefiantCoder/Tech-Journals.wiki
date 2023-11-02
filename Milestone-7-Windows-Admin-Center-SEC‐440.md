@@ -31,6 +31,8 @@
 
 * Using the following guides you can fix WinRM and RDP into wks1
 
+----------- Important Note login as ADAM/adam-adm for success -------------------
+
 https://server-essentials.com/support/windows-admin-center-connection-error-winrm-cannot-complete-the-operation
 
 https://woshub.com/enable-winrm-management-gpo/
