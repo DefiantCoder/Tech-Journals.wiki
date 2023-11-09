@@ -14,3 +14,32 @@
    * switcheduser
    * guestuser
    * restrictedduser
+
+## Deliverable 2
+```
+ps -efZ | grep sshd
+```
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/a2e8894a-566b-4109-b32b-237589c9d82f)
+
+
+## Deliverable 3
+
+* The SELinux type for our index.html is `httpd_sys_content_t`
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/02f65920-b343-44a9-9f85-85989319e00f)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
