@@ -48,3 +48,5 @@
 ### [Milestone 7](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-7-Windows-Admin-Center-SEC%E2%80%90440)
 
 ### [Milestone 8](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-8-Kerberos-Deep-Dive-SEC%E2%80%90440)
+
+### [Milestone 9](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-9-SELinux-Deepdive-SEC%E2%80%90440)
