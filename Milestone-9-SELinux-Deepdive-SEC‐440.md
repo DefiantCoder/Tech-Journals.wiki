@@ -57,9 +57,22 @@ ps -efZ | grep sshd
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d67bef1d-6ed9-4f01-a927-88e1278e4300)
 
+* Permission is denied due to moving the file instead of copying it. This leads to SELinux location and permissions not matching up with the new location which raises flags and is denied by SELinux
+
+## Deliverable 7
+
+[restorecon resource](https://www.oreilly.com/library/view/centos-quick-start/9781789344875/cc8fda7a-4bd6-4f67-9bc9-6abbc65e9c3a.xhtml#:~:text=Using%20the%20restorecon%20command%20is,set%20in%20the%20SELinux%20policy)
+
+* I found the following log showing permission denied when attempting to access userhost.txt
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/8052a276-ab04-4f32-b627-5c93c49fec17)
+
+* By running` ls -Z` and specifying the file we can see the location issue of user_home and using `restorecon -rv` and specifying the file we can update the SELinux context to the new location now allowing it to properly funcion 
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/ee691ae2-d9e3-4e65-8837-33a5b997041c)
 
 
-
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/aca68b85-51ae-4deb-a265-cfbab1c9c466)
 
 
 
