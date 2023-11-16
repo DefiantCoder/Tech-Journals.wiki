@@ -74,6 +74,12 @@ ps -efZ | grep sshd
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/aca68b85-51ae-4deb-a265-cfbab1c9c466)
 
+### Deliverable 8
+
+* First navigate to `/etc/httpd/conf.d/userdir.conf` 
+  * enable UserDir
+  * uncomment `UserDir public_html_`
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6db35d13-30af-4431-84b3-36aa9c18fec1)
 
 
 
