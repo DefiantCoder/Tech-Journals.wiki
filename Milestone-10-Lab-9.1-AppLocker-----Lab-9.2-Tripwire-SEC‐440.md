@@ -2,6 +2,8 @@
 
 [Google Doc Link](https://docs.google.com/document/d/1Okcynnpwr52LPm9TUgOnQAc4dinDb9al4OcFTDM7oMQ/edit)
 
+[Tripwire](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-10-Lab-9.1-AppLocker-----Lab-9.2-Tripwire-SEC%E2%80%90440#tripwire)
+
 #  AppLocker
 
 ## AD OU and GPO
