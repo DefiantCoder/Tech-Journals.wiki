@@ -33,20 +33,22 @@
 
 ### [Milestone 1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Project-1)
 
-### [Milestone 2](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Milestone-2-Web-and-Proxy-Redundancy)
+### [Milestone 2 Web & Proxy Redundancy](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Milestone-2-Web-and-Proxy-Redundancy)
 
-### [Milestone 3](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Milestone-3-Web-Application-and-Database-Redundancy)
+### [Milestone 3 Web Application & Database Redundancy](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Milestone-3-Web-Application-and-Database-Redundancy)
 
 ### [Assignment 5-1](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440--Availability-and-Redundancy-Security-Reflection)
 
-### [Milestone 4](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440--Milestone-4-AWS-Prep)
+### [Milestone 4 AWS Prep](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440--Milestone-4-AWS-Prep)
 
-### [Milestone 5](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Wireguard-Lab-7%E2%80%901--Milestone-5)
+### [Milestone 5 Wireguard](https://github.com/DefiantCoder/Tech-Journals/wiki/SEC%E2%80%90440-Wireguard-Lab-7%E2%80%901--Milestone-5)
 
-### [Milestone 6](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-6-Federated-Identity-Lab-SEC%E2%80%90440)
+### [Milestone 6 Federated Identity](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-6-Federated-Identity-Lab-SEC%E2%80%90440)
 
-### [Milestone 7](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-7-Windows-Admin-Center-SEC%E2%80%90440)
+### [Milestone 7 Windows Admin Center](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-7-Windows-Admin-Center-SEC%E2%80%90440)
 
-### [Milestone 8](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-8-Kerberos-Deep-Dive-SEC%E2%80%90440)
+### [Milestone 8 Kerberos](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-8-Kerberos-Deep-Dive-SEC%E2%80%90440)
 
-### [Milestone 9](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-9-SELinux-Deepdive-SEC%E2%80%90440)
+### [Milestone 9 SELinux](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-9-SELinux-Deepdive-SEC%E2%80%90440)
+
+### [Milestone 10 AppLocker + Tripwire](https://github.com/DefiantCoder/Tech-Journals/wiki/Milestone-10-Lab-9.1-AppLocker-----Lab-9.2-Tripwire-SEC%E2%80%90440)
