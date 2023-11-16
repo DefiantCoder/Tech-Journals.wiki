@@ -85,7 +85,26 @@ ps -efZ | grep sshd
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/5780efd9-55d4-4a44-975a-0eca6f3f188e)
 
 * Proof of home directory index
+
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/a3456106-7e92-4a31-9d63-60c94baf0abe)
+
+### Deliverable 9
+
+[SSH port change + SELinux allow guide](https://computingforgeeks.com/change-ssh-port-centos-rhel-fedora-with-selinux/?expand_article=1)
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/0acc9a04-da01-46d6-b6c2-eb4deea05b74)
+
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/05fc249e-f24f-40e2-a15a-1181ad1495de)
+
+
+
+
+
+
+
+
+
 
 
 
