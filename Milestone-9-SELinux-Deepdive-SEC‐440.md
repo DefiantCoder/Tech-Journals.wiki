@@ -97,12 +97,27 @@ ps -efZ | grep sshd
 
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/05fc249e-f24f-40e2-a15a-1181ad1495de)
 
+### Deliverable 10
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/847bf3d3-7954-45de-af97-800396af1b85)
 
 
+### Deliverable 11
+
+```
+sudo semanage login -a -s guest_u guestuser
+
+sudo semanage login -m -s guest_u guestuser
+
+sudo semanage login -l
+
+```
+
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/d35b2c61-e5c4-4727-8d0e-00a9dfa0e0e9)
 
 
-
-
+### Deliverable 12
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/e74f832f-80f9-41ea-b201-3a3c74747641)
 
 
 
