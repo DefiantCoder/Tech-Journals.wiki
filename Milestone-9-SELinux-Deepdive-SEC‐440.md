@@ -75,13 +75,17 @@ ps -efZ | grep sshd
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/aca68b85-51ae-4deb-a265-cfbab1c9c466)
 
 ### Deliverable 8
+[Enable UserDir](https://www.unixmen.com/linux-basics-enable-apache-userdir-centos-7rhel-7/)
 
 * First navigate to `/etc/httpd/conf.d/userdir.conf` 
   * enable UserDir
   * uncomment `UserDir public_html_`
 ![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/6db35d13-30af-4431-84b3-36aa9c18fec1)
 
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/5780efd9-55d4-4a44-975a-0eca6f3f188e)
 
+* Proof of home directory index
+![image](https://github.com/DefiantCoder/Tech-Journals/assets/90061680/a3456106-7e92-4a31-9d63-60c94baf0abe)
 
 
 
